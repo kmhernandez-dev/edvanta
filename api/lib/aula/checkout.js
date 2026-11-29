@@ -18,6 +18,7 @@ import { precioDelCertificado } from '../precio-certificado.js';
 import {
   CATEGORIA_CURSO, CATEGORIA_DIGITAL, DESCRIPTOR, impuestosMP, itemMP, pagadorMP,
 } from '../mp-preferencia.js';
+import { cuerpoDeOrden, payPalActivo, precioUsd } from '../paypal.js';
 
 export const PREFIJO_CERTIFICADO = 'certificado-';
 const ID_CERTIFICADO = /^certificado-(\d{1,12})$/;
@@ -38,7 +39,11 @@ export async function pagoDelCertificado(db, userId, curso, matricula = null, ct
   const precio = oferta.precio;
   if (precio <= 0) return { requerido: false, precio: 0, estado: 'sin_costo' };
   // El precio de lista y el plazo solo viajan cuando hay una oferta real.
-  const extra = !oferta.lista ? {} : { lista: oferta.lista, descuentoPct: oferta.descuentoPct, conDescuento: oferta.conDescuento, venceEl: oferta.venceEl };
+  const extra = {
+    ...(!oferta.lista ? {} : { lista: oferta.lista, descuentoPct: oferta.descuentoPct, conDescuento: oferta.conDescuento, venceEl: oferta.venceEl }),
+    // PayPal cobra en dólares (lib/paypal.js); el botón sale solo si está configurado.
+    ...(payPalActivo() ? { paypal: { activo: true, usd: precioUsd(precio) } } : {}),
+  };
   if (matricula?.assignment_id) return { requerido: false, precio, ...extra, estado: 'institucion' };
   const fila = await one(
     db,
@@ -204,12 +209,89 @@ export async function iniciarPago(db, user, rawItems, { crearPreferencia, siteUr
 }
 
 /**
+ * Pago del curso con PayPal, en dólares (lib/paypal.js). Mismas reglas
+ * que Mercado Pago: precio del servidor y aceptación expresa de los
+ * términos. Por ahora solo cursos con certificado (las guías se venden
+ * en pesos con Mercado Pago o en Hotmart).
+ */
+export async function iniciarPagoPayPal(db, user, rawItems, { paypal, siteUrl, volverA, pais = null, aceptaTerminos = false, ip = null, env = process.env } = {}) {
+  if (!paypal) {
+    throw new AulaError(503, 'paypal_inactivo', 'El pago con PayPal aún no está activo. Usa Mercado Pago o escríbenos por WhatsApp.');
+  }
+  const { items, certificados, productos } = await resolverCarrito(db, user, rawItems, { pais });
+  if (productos.length || !certificados.length) {
+    throw badRequest('Con PayPal, por ahora, solo se pagan cursos con certificado.', { field: 'items' });
+  }
+  if (aceptaTerminos !== true) {
+    throw badRequest('Para comprar el curso, acepta los términos y que el acceso empiece de inmediato.', { field: 'aceptaTerminos' });
+  }
+  const referencia = randomUUID();
+  const volver = rutaSegura(volverA);
+  const url = (estado) => `${siteUrl}${volver}${volver.includes('?') ? '&' : '?'}paypal=${estado}`;
+  const itemsUsd = items.map((i) => ({ ...i, usd: precioUsd(i.unit_price, env) }));
+  const orden = await paypal.crearOrden(
+    cuerpoDeOrden({ referencia, items: itemsUsd, returnUrl: url('retorno'), cancelUrl: url('cancelado') }),
+    { idempotencia: referencia },
+  );
+  if (!orden?.id || !orden?.aprobarUrl) throw new AulaError(502, 'paypal_error', 'PayPal no respondió. Intenta de nuevo en unos minutos.');
+
+  const aceptacion = `Términos ${VERSION_TERMINOS} aceptados el ${new Date().toISOString()}: ${TEXTO_ACEPTACION}`;
+  await db.tx(async (tx) => {
+    for (const c of certificados) {
+      const usdDelCurso = itemsUsd.find((i) => i.id === `${PREFIJO_CERTIFICADO}${c.courseId}`)?.usd ?? null;
+      const fila = await one(
+        tx,
+        `INSERT INTO aula_certificate_payments (user_id, course_id, status, source, amount, currency_id, external_reference, provider_payment_id, note)
+         VALUES ($1, $2, 'pendiente', 'paypal', $3, 'USD', $4, $5, $6)
+         RETURNING id`,
+        [user.id, c.courseId, usdDelCurso, referencia, `orden:${orden.id}`, aceptacion.slice(0, 500)],
+      );
+      await audit(tx, {
+        actor: user, action: 'pago.aceptacion', entityType: 'certificado', entityId: fila?.id ?? null, courseId: c.courseId,
+        summary: `Compra del curso con PayPal (USD ${usdDelCurso}): ${TEXTO_ACEPTACION}`.slice(0, 500),
+        after: { version: VERSION_TERMINOS, referencia, proveedor: 'paypal' }, ip,
+      });
+    }
+  });
+  const total = itemsUsd.reduce((s, i) => s + i.usd * i.quantity, 0);
+  return { aprobarUrl: orden.aprobarUrl, ordenId: orden.id, referencia, total, moneda: 'USD' };
+}
+
+/**
+ * Al volver de PayPal (o por el webhook): captura la orden y, si quedó
+ * COMPLETED, aprueba el curso. Solo la persona dueña del pago puede
+ * capturar desde el aula (`userId`); el webhook no lo pasa.
+ */
+export async function confirmarPagoPayPal(db, { paypal, ordenId, userId = null, resumen = null } = {}) {
+  if (!paypal && !resumen) throw new AulaError(503, 'paypal_inactivo', 'El pago con PayPal aún no está activo.');
+  const id = String(ordenId || '').trim();
+  if (!resumen && !/^[A-Z0-9]{8,40}$/i.test(id)) throw badRequest('Orden de PayPal no válida.', { field: 'ordenId' });
+  if (userId != null) {
+    const propia = await one(db, "SELECT 1 FROM aula_certificate_payments WHERE user_id = $1 AND source = 'paypal' AND provider_payment_id = $2 LIMIT 1", [userId, `orden:${id}`]);
+    const yaAprobada = !propia && await one(db, "SELECT 1 FROM aula_certificate_payments WHERE user_id = $1 AND source = 'paypal' AND note LIKE $2 LIMIT 1", [userId, `%${id}%`]);
+    if (!propia && !yaAprobada) throw notFound('No encontramos ese pago de PayPal en tu cuenta.');
+  }
+  const r = resumen || await paypal.capturarOrden(id);
+  if (r.estado !== 'COMPLETED' || !r.referencia) return { estado: r.estado || 'desconocido', aprobados: [] };
+  const aprobados = await aprobarPagosDeCertificados(db, {
+    externalReference: r.referencia, fuente: 'paypal', proveedorPagoId: r.capturaId,
+  });
+  await db.query(
+    "UPDATE aula_certificate_payments SET note = LEFT(COALESCE(note, '') || $2, 500) WHERE external_reference = $1 AND source = 'paypal' AND COALESCE(note, '') NOT LIKE '%orden PayPal%'",
+    [r.referencia, ` · orden PayPal ${id || ''} · captura ${r.capturaId || ''}`],
+  );
+  return { estado: 'COMPLETED', aprobados };
+}
+
+/**
  * Aprueba los certificados de un pago confirmado por Mercado Pago. Si no
  * encuentra pendientes por la referencia (por ejemplo, porque falló el
  * guardado al iniciar), usa los datos que viajaron en el pago. Un segundo
  * pago del mismo certificado queda anulado para revisar su devolución.
  */
-export async function aprobarPagosDeCertificados(db, { externalReference = null, paymentId = null, metadata = null, now = new Date() } = {}) {
+export async function aprobarPagosDeCertificados(db, {
+  externalReference = null, paymentId = null, metadata = null, now = new Date(), fuente = 'mercadopago', proveedorPagoId = null,
+} = {}) {
   return db.tx(async (tx) => {
     let filas = externalReference
       ? await many(
@@ -236,15 +318,15 @@ export async function aprobarPagosDeCertificados(db, { externalReference = null,
         await tx.query(
           `UPDATE aula_certificate_payments
               SET status = $2, payment_id = $3, approved_at = CASE WHEN $2 = 'aprobado' THEN $4::timestamptz ELSE approved_at END,
-                  note = $5, updated_at = $4
+                  note = $5, updated_at = $4, provider_payment_id = COALESCE($6, provider_payment_id)
             WHERE id = $1`,
-          [f.id, previo ? 'anulado' : 'aprobado', paymentId, now, previo ? 'Pago duplicado: ya había un pago aprobado. Revisar devolución.' : null],
+          [f.id, previo ? 'anulado' : 'aprobado', paymentId, now, previo ? 'Pago duplicado: ya había un pago aprobado. Revisar devolución.' : null, proveedorPagoId],
         );
       } else if (!previo) {
         await tx.query(
-          `INSERT INTO aula_certificate_payments (user_id, course_id, status, source, external_reference, payment_id, approved_at)
-           VALUES ($1, $2, 'aprobado', 'mercadopago', $3, $4, $5)`,
-          [f.user_id, f.course_id, externalReference, paymentId, now],
+          `INSERT INTO aula_certificate_payments (user_id, course_id, status, source, external_reference, payment_id, approved_at, provider_payment_id)
+           VALUES ($1, $2, 'aprobado', $6, $3, $4, $5, $7)`,
+          [f.user_id, f.course_id, externalReference, paymentId, now, fuente, proveedorPagoId],
         );
       }
       if (!previo) aprobados.push({ userId: Number(f.user_id), courseId: Number(f.course_id) });

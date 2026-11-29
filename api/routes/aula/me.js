@@ -8,8 +8,10 @@ import {
 } from '../../lib/aula/learning.js';
 import { participantResources } from '../../lib/aula/resources.js';
 import { certificadoDelCurso, emitirCertificado } from '../../lib/aula/certificados.js';
-import { iniciarPago } from '../../lib/aula/checkout.js';
+import { confirmarPagoPayPal, iniciarPago, iniciarPagoPayPal } from '../../lib/aula/checkout.js';
 import { crearPreferenciaMercadoPago } from '../../lib/pagos.js';
+import { crearClientePayPal } from '../../lib/paypal.js';
+import { avisarCertificadosPagados } from '../../lib/aula/aviso-pago.js';
 import { paisDeSolicitud } from '../../lib/precio-certificado.js';
 import { resolverSlug } from '../../lib/slugs-publicos.js';
 import { enviarCorreoEmbudo } from '../../lib/aula/correos-embudo.js';
@@ -52,6 +54,26 @@ export function meRouter(deps = {}) {
       aceptaTerminos: req.body?.aceptaTerminos === true, ip: req.ip || null,
     });
     res.status(201).json(pago);
+  }));
+
+  // ── Pago del curso con PayPal (USD, lib/paypal.js) ────────────
+  // Sin PAYPAL_CLIENT_ID/SECRET el cliente es null y responde 503.
+  const clientePayPal = () => (deps.paypal !== undefined ? deps.paypal : crearClientePayPal());
+  router.post('/paypal/orden', route(async (req, res) => {
+    const siteUrl = process.env.SITE_URL || deps.siteUrl || 'https://edvanta.co';
+    const pago = await iniciarPagoPayPal(req.aula.db, req.aula.user, req.body?.items, {
+      paypal: clientePayPal(), siteUrl, volverA: req.body?.volverA, pais: paisDeSolicitud(req),
+      aceptaTerminos: req.body?.aceptaTerminos === true, ip: req.ip || null,
+    });
+    res.status(201).json(pago);
+  }));
+  // Al volver de PayPal (?paypal=retorno&token=<orden>): captura y aprueba.
+  router.post('/paypal/capturar', route(async (req, res) => {
+    const r = await confirmarPagoPayPal(req.aula.db, { paypal: clientePayPal(), ordenId: req.body?.ordenId, userId: req.aula.user.id });
+    if (r.aprobados.length) {
+      try { await avisarCertificadosPagados(req.aula.db, r.aprobados, { mailer: deps.mailer || null }); } catch (e) { console.error('[paypal] correo:', e.message); }
+    }
+    res.json({ estado: r.estado, aprobados: r.aprobados.length });
   }));
 
   // Cursos asignados al participante (sin los retirados).

@@ -312,6 +312,7 @@ Backend runtime:
 - `MP_ACCESS_TOKEN` (`TEST-…` test, `APP_USR-…` production; `/api/health` shows `mercado_pago_modo`)
 - `MP_WEBHOOK_SECRET` (Mercado Pago app > Webhooks > Configurar notificaciones; validates `x-signature`)
 - `MP_IVA_CERO` (optional, `si` = send IVA 0 in preferences; tax decision for the owner)
+- `PAYPAL_ENV` (`sandbox` | `live`), `PAYPAL_CLIENT_ID`, `PAYPAL_CLIENT_SECRET`, `PAYPAL_WEBHOOK_ID`, `PAYPAL_USD_OFERTA` (15), `PAYPAL_USD_LISTA` (50). These enable PayPal for courses in USD (`api/lib/paypal.js`, `/api/aula/me/paypal/*`, `/api/paypal-webhook`). The button is hidden while the client id or secret is missing.
 - `RESEND_API_KEY`
 - `FROM_EMAIL`
 - `NOTIFY_EMAIL`

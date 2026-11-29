@@ -92,8 +92,23 @@ const pesos = (n) => new Intl.NumberFormat('es-CO', { style: 'currency', currenc
 function PagoDelCertificado({ pago, courseId }) {
   const { pathname } = useLocation();
   const [pagando, setPagando] = useState(false);
+  const [pagandoPayPal, setPagandoPayPal] = useState(false);
   const [error, setError] = useState(null);
   if (!pago?.requerido || pago.estado === 'pagado') return null;
+  // PayPal cobra en dólares (api/lib/paypal.js): solo si está configurado.
+  const pagarPayPal = async () => {
+    setPagandoPayPal(true);
+    setError(null);
+    try {
+      if (!(await pedirAceptacion())) { setPagandoPayPal(false); return; }
+      const res = await post('/me/paypal/orden', { items: [{ id: `certificado-${courseId}` }], volverA: pathname, aceptaTerminos: true });
+      if (res.aprobarUrl) window.location.href = res.aprobarUrl;
+      else throw new Error('No se pudo abrir PayPal. Intenta de nuevo.');
+    } catch (err) {
+      setError(err);
+      setPagandoPayPal(false);
+    }
+  };
   const pagar = async () => {
     setPagando(true);
     setError(null);
@@ -131,6 +146,14 @@ function PagoDelCertificado({ pago, courseId }) {
       )}
       {error && <p role="alert" className="text-sm font-semibold text-[var(--aula-danger)]">{error.message}</p>}
       <Button icon={CreditCard} onClick={pagar} loading={pagando} loadingLabel="Abriendo Mercado Pago…">Pagar mi certificado</Button>
+      {pago.paypal?.activo && (
+        <>
+          <Button variant="secondary" onClick={pagarPayPal} loading={pagandoPayPal} loadingLabel="Abriendo PayPal…">
+            Pagar con PayPal · USD {pago.paypal.usd}
+          </Button>
+          <p className="text-xs text-[var(--aula-muted)]">Fuera de Colombia puedes pagar con PayPal, en dólares.</p>
+        </>
+      )}
     </div>
   );
 }
@@ -182,6 +205,26 @@ export default function CertificadoCurso() {
     const t = setTimeout(() => estado.reload(), 4000);
     return () => clearTimeout(t);
   }, [volvioDePagar]); // eslint-disable-line react-hooks/exhaustive-deps
+  // Al volver de PayPal (?paypal=retorno&token=<orden>) se captura el pago aquí.
+  const consulta = new URLSearchParams(search);
+  const volvioDePayPal = consulta.get('paypal');
+  const ordenPayPal = consulta.get('token');
+  const [confirmandoPayPal, setConfirmandoPayPal] = useState(volvioDePayPal === 'retorno' && Boolean(ordenPayPal));
+  useEffect(() => {
+    if (volvioDePayPal !== 'retorno' || !ordenPayPal) return;
+    let vivo = true;
+    post('/me/paypal/capturar', { ordenId: ordenPayPal })
+      .then((r) => {
+        if (!vivo) return;
+        if (r.estado === 'COMPLETED') toast.success('¡Pago recibido! Ya tienes el curso completo y tu certificado.');
+        else toast.error('PayPal aún no confirma el pago. Si ya pagaste, recarga en unos minutos.');
+        estado.reload();
+        reload?.();
+      })
+      .catch(() => vivo && toast.error('No pudimos confirmar el pago con PayPal. Si ya pagaste, escríbenos por WhatsApp.'))
+      .finally(() => vivo && setConfirmandoPayPal(false));
+    return () => { vivo = false; };
+  }, [volvioDePayPal, ordenPayPal]); // eslint-disable-line react-hooks/exhaustive-deps
   const debePago = Boolean(d?.pago?.requerido && d.pago.estado !== 'pagado');
 
   return (
@@ -198,6 +241,12 @@ export default function CertificadoCurso() {
           {estado.loading && !d && <LoadingBlock rows={3} label="Cargando tu certificado" />}
           {estado.error && <ErrorState error={estado.error} onRetry={estado.reload} />}
 
+          {confirmandoPayPal && (
+            <Alert tone="info" title="Confirmando tu pago con PayPal" className="mb-5">Un momento, estamos confirmando el pago.</Alert>
+          )}
+          {volvioDePayPal === 'cancelado' && debePago && (
+            <Alert tone="info" title="No se completó el pago" className="mb-5">Cancelaste el pago en PayPal. Puedes intentarlo de nuevo cuando quieras.</Alert>
+          )}
           {volvioDePagar === 'exitoso' && debePago && (
             <Alert tone="success" title="Recibimos tu pago" className="mb-5">
               Mercado Pago lo está confirmando. En unos minutos aparecerá como pagado y podrás emitir tu certificado.
