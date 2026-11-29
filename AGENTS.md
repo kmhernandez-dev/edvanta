@@ -309,7 +309,9 @@ Backend runtime:
 - `SITE_URL`
 - `API_URL`
 - `DATABASE_URL`
-- `MP_ACCESS_TOKEN`
+- `MP_ACCESS_TOKEN` (`TEST-…` test, `APP_USR-…` production; `/api/health` shows `mercado_pago_modo`)
+- `MP_WEBHOOK_SECRET` (Mercado Pago app > Webhooks > Configurar notificaciones; validates `x-signature`)
+- `MP_IVA_CERO` (optional, `si` = send IVA 0 in preferences; tax decision for the owner)
 - `RESEND_API_KEY`
 - `FROM_EMAIL`
 - `NOTIFY_EMAIL`
@@ -338,12 +340,35 @@ curl https://edvanta.co/api/health/db
 
 If these return 503, inspect Coolify service status, Traefik labels/domains, web/api logs, database connectivity and Cloudflare origin IP.
 
+### Production access: restricted SSH (env vars, deploy, logs)
+
+The owner has a restricted SSH access to production (no shell). On her machine it is the alias `edvanta` in `~/.ssh/config`; host, user and key path are in her local `~/.claude/CLAUDE.md`. They are not in this repo on purpose.
+
+| Command | What it does |
+|---|---|
+| `ssh edvanta help` | help |
+| `ssh edvanta vars` | variable names (values cannot be read) |
+| `echo -n 'VALUE' \| ssh edvanta set NAME` | create or update a variable; the value goes by **stdin**, never as an argument |
+| `ssh edvanta unset NAME` | delete a variable |
+| `ssh edvanta deploy` | redeploy; required after changing variables |
+| `ssh edvanta status` | latest deployments and container health |
+| `ssh edvanta logs api\|web [n]` | last log lines (max 2000) |
+
+Rules:
+- Run `vars` before changing anything and tell the owner if an existing variable will be overwritten.
+- Never print secret values.
+- After `set`/`unset`, run `deploy`, then poll `status` every ~30 s until `finished` and `healthy`. On `failed`, read `logs api` and `logs web` and explain the error.
+- Finish by checking https://edvanta.co and `logs api 50`.
+- Never touch `DATABASE_URL`, `JWT_SECRET`, `MP_ACCESS_TOKEN` or `SERVICE_*` without the owner's explicit confirmation.
+- Real keys (Mercado Pago, Hotmart, Resend…) are pasted by the owner. Agents do not copy them from dashboards.
+- This access does not change code. Code goes to GitHub, and every push to `main` also deploys.
+
 ## Known Production Gaps
 
 - `api/routes/create-preference.js` still has `PEGA_AQUI_EL_LINK` placeholders unless the owner has replaced them.
 - `api/lib/free-guides.js` may have empty URLs.
 - `src/config/links.js` may contain placeholder Hotmart/form/social links.
-- Mercado Pago webhook signature validation is not implemented.
+- Mercado Pago webhook signature validation is implemented (`api/lib/mp-preferencia.js`, SDK `WebhookSignatureValidator`), but it only works once `MP_WEBHOOK_SECRET` is set in production.
 - Frontend `npm audit` reports Vite/esbuild dev-server advisory; plan a Vite upgrade and test.
 - Edvanta Contigo Plus, the individual consultation, bookings and the professional network are not active. They are UI proposals with demo prices and interest forms.
 - Contigo does not have its own consent/audit/RLS schema yet; private tools reuse the existing FST/Supabase flow.

@@ -171,6 +171,12 @@ app.get('/api/health', (_req, res) => {
     },
     database: process.env.DATABASE_URL ? 'configured' : 'missing',
     mercado_pago: process.env.MP_ACCESS_TOKEN ? 'configured' : 'missing',
+    // Solo el modo, nunca la clave: TEST-… es de prueba, APP_USR-… cobra de verdad.
+    mercado_pago_modo: !process.env.MP_ACCESS_TOKEN ? 'missing'
+      : process.env.MP_ACCESS_TOKEN.startsWith('TEST-') ? 'prueba'
+        : process.env.MP_ACCESS_TOKEN.startsWith('APP_USR-') ? 'produccion' : 'desconocido',
+    mercado_pago_webhook_firma: process.env.MP_WEBHOOK_SECRET ? 'configured' : 'missing',
+    mercado_pago_iva_cero: /^(si|sí|1|true)$/i.test(String(process.env.MP_IVA_CERO || '').trim()) ? 'si' : 'no',
     resend: process.env.RESEND_API_KEY ? 'configured' : 'missing',
     // Ventas de guías: sin el hottok, Hotmart no puede avisar las compras.
     hotmart_webhook: process.env.HOTMART_HOTTOK ? 'configured' : 'missing',

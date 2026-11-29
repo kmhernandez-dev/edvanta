@@ -13,6 +13,7 @@ import { fromWithName, sendEmail } from '../lib/resend.js';
 import { enviarCorreoEmbudo } from '../lib/aula/correos-embudo.js';
 import { cartaCorreo, enlace, esc, nota, parrafo, recuadro } from '../lib/aula/correo-diseno.js';
 import { getDownload } from './create-preference.js';
+import { firmaDelAviso } from '../lib/mp-preferencia.js';
 
 export async function mpWebhookRoute(req, res) {
   try {
@@ -26,6 +27,15 @@ export async function mpWebhookRoute(req, res) {
       paymentId = body.data?.id || body.resource || paymentId;
     }
 
+    // Firma de Mercado Pago (x-signature, HMAC-SHA256): con MP_WEBHOOK_SECRET
+    // configurada, un aviso firmado que no cuadra se rechaza. Los avisos sin
+    // firma (formato IPN) siguen, porque el pago se vuelve a pedir a la API.
+    const firma = firmaDelAviso({ headers: req.headers || {}, dataId: url.searchParams.get('data.id') });
+    if (firma && !firma.valida) {
+      console.warn(JSON.stringify({ level: 'warn', msg: 'Aviso de Mercado Pago con firma inválida', motivo: firma.motivo, requestId: req.headers?.['x-request-id'] || null }));
+      return res.status(401).send('firma inválida');
+    }
+
     if (type && type !== 'payment') return res.status(200).send('ok');
     if (!paymentId) return res.status(200).send('ok');
 
@@ -35,8 +45,10 @@ export async function mpWebhookRoute(req, res) {
     const accessToken = process.env.MP_ACCESS_TOKEN;
     if (!accessToken) return res.status(200).send('ok');
 
+    // Mercado Pago espera la respuesta en 22 s: la consulta no puede colgarse.
     const payRes = await fetch(`https://api.mercadopago.com/v1/payments/${pid}`, {
       headers: { Authorization: `Bearer ${accessToken}` },
+      signal: AbortSignal.timeout(10000),
     });
     if (!payRes.ok) {
       console.error('[webhook] MP responded', payRes.status);

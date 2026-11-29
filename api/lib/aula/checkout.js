@@ -15,6 +15,9 @@ import { many, one } from './db.js';
 import { AulaError, badRequest, notFound, normalizeEmail } from './http.js';
 import { getServerProduct } from '../catalog.js';
 import { precioDelCertificado } from '../precio-certificado.js';
+import {
+  CATEGORIA_CURSO, CATEGORIA_DIGITAL, DESCRIPTOR, impuestosMP, itemMP, pagadorMP,
+} from '../mp-preferencia.js';
 
 export const PREFIJO_CERTIFICADO = 'certificado-';
 const ID_CERTIFICADO = /^certificado-(\d{1,12})$/;
@@ -89,22 +92,27 @@ export async function resolverCarrito(db, user, rawItems, ctx = {}) {
       );
       const pago = await pagoDelCertificado(db, user.id, curso, matricula ? { assigned_at: matricula.assigned_at } : null, ctx);
       if (pago.estado === 'pagado') throw new AulaError(409, 'certificado_pagado', `Ya pagaste el certificado de «${curso.title}». Quítalo del carrito.`);
-      items.push({
+      items.push(itemMP({
         id,
         // Desde el 20-nov-2026 este pago abre el curso completo y su
         // certificado (acceso-pago.js).
-        title: `Curso completo con certificado · ${curso.title}`.slice(0, 250),
+        title: `Curso completo con certificado · ${curso.title}`,
+        description: `Acceso al curso completo «${curso.title}» en el aula de Edvanta y certificado de aprobación.`,
+        categoria: CATEGORIA_CURSO,
         quantity: 1,
         unit_price: pago.precio,
         currency_id: 'COP',
-      });
+      }));
       certificados.push({ courseId: Number(curso.id), precio: pago.precio });
       continue;
     }
     const producto = getServerProduct(id);
     if (!producto) throw badRequest(`Producto no disponible: ${id || '(sin id)'}`, { field: 'items' });
     const qty = Math.min(10, Math.max(1, parseInt(raw?.qty, 10) || 1));
-    items.push({ id: producto.id, title: producto.name, quantity: qty, unit_price: producto.price, currency_id: producto.currency_id });
+    items.push(itemMP({
+      id: producto.id, title: producto.name, description: producto.description, categoria: CATEGORIA_DIGITAL,
+      quantity: qty, unit_price: producto.price, currency_id: producto.currency_id,
+    }));
     for (let i = 0; i < qty; i += 1) productos.push(producto.id);
   }
   return { items, certificados, productos };
@@ -148,7 +156,10 @@ export async function iniciarPago(db, user, rawItems, { crearPreferencia, siteUr
     back_urls: { success: url('exitoso'), failure: url('fallido'), pending: url('pendiente') },
     auto_return: 'approved',
     external_reference: externalReference,
-    statement_descriptor: 'EDVANTA',
+    statement_descriptor: DESCRIPTOR,
+    // Datos del comprador e IVA: calidad de la integración (mp-preferencia.js).
+    ...(pagadorMP({ email: user.email, nombre: user.first_name, apellido: user.last_name }) ? { payer: pagadorMP({ email: user.email, nombre: user.first_name, apellido: user.last_name }) } : {}),
+    ...(impuestosMP() ? { taxes: impuestosMP() } : {}),
     metadata: {
       product_ids: productos,
       certificados: certificados.map((c) => c.courseId),
