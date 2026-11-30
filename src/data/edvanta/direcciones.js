@@ -18,6 +18,8 @@
  * ============================================================
  */
 
+import { SLUGS_REEMPLAZADOS } from '../guiasMaterias.js';
+
 export const DIRECCIONES_ANTIGUAS = [
   // Herramientas: nombres en inglés o abreviados
   { antigua: '/herramientas/cv-builder', nueva: '/herramientas/creador-de-hoja-de-vida', tipo: 'herramienta' },
@@ -81,6 +83,8 @@ export const DIRECCIONES_ANTIGUAS = [
   { antigua: '/rutas/datos-y-power-bi', nueva: '/rutas/datos-para-la-industria-farmaceutica', tipo: 'ruta' },
   { antigua: '/rutas/seguridad-ambiente-y-sostenibilidad', nueva: '/articulos/cursos-de-seguridad-y-salud-en-el-trabajo-sst-gratis', tipo: 'ruta' },
   { antigua: '/rutas/proyectos-y-mejora-de-procesos', nueva: '/articulos/cursos-de-gestion-de-proyectos-con-certificado', tipo: 'ruta' },
+  // Piezas de plantilla de materias reemplazadas por su guía (guiasMaterias.js).
+  ...[...SLUGS_REEMPLAZADOS].map(([vieja, guia]) => ({ antigua: `/articulos/${vieja}`, nueva: `/articulos/${guia}`, tipo: 'artículo' })),
 ];
 
 /*

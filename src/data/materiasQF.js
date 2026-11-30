@@ -504,8 +504,8 @@ export const MATERIAS_QF = [
     "nombre": "Farmacología General",
     "area": "Ciencias farmacéuticas",
     "descripcion": "Farmacocinética, farmacodinamia, receptores, interacciones y reacciones adversas.",
-    "rutaQueEs": "/articulos/materia-farmacologia-general-que-es",
-    "rutaRecursos": "/articulos/materia-farmacologia-general-recursos",
+    "rutaQueEs": "/articulos/farmacologia-general-guia-de-estudio",
+    "rutaRecursos": "/articulos/farmacologia-general-guia-de-estudio",
     "articulos": [
       {
         "slug": "materia-farmacologia-general-como-estudiar",

@@ -8,6 +8,9 @@ import {
   FECHA, MATERIAS, mdPathCursoEstudiante, mdPathMateria, normalizar, perfilesCursos,
 } from './lib/estudiantes-1000-datos.mjs';
 import { construirCuerpo } from './lib/estudiantes-1000-angulos.mjs';
+import { GUIAS_MATERIAS } from '../src/data/guiasMaterias.js';
+
+const GUIA_DE = new Map(GUIAS_MATERIAS.map((g) => [g.materia.slug, g.slug]));
 import { escribirTanda } from './lib/articulos-compactos.mjs';
 
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -195,8 +198,9 @@ const materias = MATERIAS.map((m) => {
     nombre: m.nombre,
     area: m.area,
     descripcion: m.descripcion,
-    rutaQueEs: `/articulos/${propios.find((a) => a.tipo.endsWith('-que-es'))?.slug || ''}`,
-    rutaRecursos: `/articulos/${propios.find((a) => a.tipo.endsWith('-recursos'))?.slug || ''}`,
+    // Si la materia ya tiene guía escrita a mano (guiasMaterias.js), sus rutas llevan a ella.
+    rutaQueEs: `/articulos/${GUIA_DE.get(m.slug) || propios.find((a) => a.tipo.endsWith('-que-es'))?.slug || ''}`,
+    rutaRecursos: `/articulos/${GUIA_DE.get(m.slug) || propios.find((a) => a.tipo.endsWith('-recursos'))?.slug || ''}`,
     articulos: propios.map((a) => ({ slug: a.slug, titulo: a.title })),
   };
 });

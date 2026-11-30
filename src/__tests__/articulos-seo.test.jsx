@@ -19,7 +19,8 @@ describe('SEO de los artículos', () => {
     // + 500 de cursos recomendados (blogCursos500.js, 26-nov-2026).
     // + 1000 de vademécum, cursos y comunidades (vademecumArticulos1000.js, 26-nov-2026).
     // + 1000 de estudiantes y materias (estudiantesArticulos1000.js, 26-nov-2026).
-    expect(articulos).toHaveLength(3140);
+    // − 10 piezas de Farmacología General reemplazadas por su guía (+1): guiasMaterias.js.
+    expect(articulos).toHaveLength(3131);
     expect(Object.keys(SEO_ARTICULOS)).toHaveLength(390);
     for (const a of articulos) {
       const seo = SEO_ARTICULOS[a.slug] || {

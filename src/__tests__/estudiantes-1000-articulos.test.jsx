@@ -4,6 +4,7 @@ import { describe, expect, it } from 'vitest';
 import { ESTUDIANTES_ARTICULOS_1000 } from '../data/estudiantesArticulos1000';
 import { MATERIAS_QF } from '../data/materiasQF';
 import { articulos } from '../data/articulos';
+import { SLUGS_REEMPLAZADOS } from '../data/guiasMaterias.js';
 import { EXAMENES } from '../data/examenes/index.js';
 import { MONOGRAFIAS, GRUPOS_VADEMECUM } from '../data/vademecum/index.js';
 import { COMUNIDADES } from '../data/comunidadesSalud.js';
@@ -39,7 +40,8 @@ describe('1000 artículos para estudiantes y materias de Química Farmacéutica'
     const porFuente = { 'curso-estudiante': 0, materia: 0 };
     for (const a of ESTUDIANTES_ARTICULOS_1000) {
       porFuente[a.fuente] += 1;
-      expect(publicados.has(a.slug), a.slug).toBe(true);
+      // Las piezas que una guía de materia reemplazó redirigen a ella.
+      expect(publicados.has(a.slug) || SLUGS_REEMPLAZADOS.has(a.slug), a.slug).toBe(true);
       const md = leer(a);
       expect(md.length, a.slug).toBeGreaterThanOrEqual(3000);
       expect(md, a.slug).toMatch(/## Preguntas frecuentes/);

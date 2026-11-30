@@ -68,7 +68,7 @@ describe('direcciones · redirecciones fijas', () => {
 
   it('las escuelas y las páginas renombradas llevan a la nueva también dentro del sitio', () => {
     const app = readFileSync(path.join(raiz, 'src', 'App.jsx'), 'utf8');
-    expect(app).toMatch(/DIRECCIONES_ANTIGUAS\.filter\(\(d\) => d\.tipo === 'escuela' \|\| d\.tipo === 'página'\)/);
+    expect(app).toMatch(/DIRECCIONES_ANTIGUAS\.filter\(\(d\) => d\.tipo === 'escuela' \|\| d\.tipo === 'página' \|\| d\.tipo === 'artículo'\)/);
     // Ninguna escuela conserva el nombre recortado.
     for (const e of ESCUELAS) expect(e.slug.split('-').length, e.slug).toBeGreaterThan(1);
   });

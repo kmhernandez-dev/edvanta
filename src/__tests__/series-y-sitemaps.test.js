@@ -5,6 +5,7 @@ import { articulos } from '../data/articulos.js';
 import { BLOG_CURSOS_500 } from '../data/blogCursos500.js';
 import { VADEMECUM_ARTICULOS_1000 } from '../data/vademecumArticulos1000.js';
 import { ESTUDIANTES_ARTICULOS_1000 } from '../data/estudiantesArticulos1000.js';
+import { SLUGS_REEMPLAZADOS } from '../data/guiasMaterias.js';
 import { MONOGRAFIAS } from '../data/vademecum/index.js';
 import { COMUNIDADES } from '../data/comunidadesSalud.js';
 import { crearSeries, htmlDeSerie } from '../lib/articulosRelacionados.js';
@@ -17,7 +18,7 @@ const leer = (...p) => readFileSync(join(RAIZ, ...p), 'utf8');
 // pertenece a una serie con su página pilar.
 describe('series de artículos y sitemaps por colección', () => {
   const serieDe = crearSeries(articulos);
-  const generados = [...BLOG_CURSOS_500, ...VADEMECUM_ARTICULOS_1000.filter((a) => a.fuente !== 'hub'), ...ESTUDIANTES_ARTICULOS_1000];
+  const generados = [...BLOG_CURSOS_500, ...VADEMECUM_ARTICULOS_1000.filter((a) => a.fuente !== 'hub'), ...ESTUDIANTES_ARTICULOS_1000].filter((a) => !SLUGS_REEMPLAZADOS.has(a.slug));
 
   it('cada artículo generado tiene su serie con página pilar real', () => {
     const cursos = new Set(Object.keys(JSON.parse(leer('api', 'data', 'articulos-de-cursos.json'))));

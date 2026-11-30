@@ -548,7 +548,7 @@ export default function App() {
 
         {/* Escuelas y páginas que cambiaron de nombre: la vieja lleva a la
             nueva también al navegar dentro del sitio (nginx responde el 301). */}
-        {DIRECCIONES_ANTIGUAS.filter((d) => d.tipo === 'escuela' || d.tipo === 'página').map((d) => (
+        {DIRECCIONES_ANTIGUAS.filter((d) => d.tipo === 'escuela' || d.tipo === 'página' || d.tipo === 'artículo').map((d) => (
           <Route key={d.antigua} path={d.antigua} element={<RedirigeA to={d.nueva} />} />
         ))}
 
