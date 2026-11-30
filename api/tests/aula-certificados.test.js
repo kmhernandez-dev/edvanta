@@ -160,7 +160,7 @@ describe('certificados · emisión y verificación', () => {
     expect(otraVez.data.error.code).toBe('certificado_revocado');
 
     const { rows } = await t.db.query(`SELECT action FROM aula_audit_log WHERE entity_type = 'certificado' ORDER BY id`);
-    expect(rows.map((r) => r.action)).toEqual(['certificado.emitir', 'certificado.revocar']);
+    expect(rows.map((r) => r.action)).toEqual(['certificado.emitir', 'certificado.documento', 'certificado.revocar']);
   });
 
   it('quien no tiene el curso no puede consultarlo ni pedirlo', async () => {

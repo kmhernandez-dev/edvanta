@@ -112,6 +112,16 @@ export async function recomputeEnrollment(db, enrollmentId, { now = new Date() }
       pct, completedAt, finalScore,
     ],
   );
+  // Acaba de completar el curso: si el certificado está pagado (o no se
+  // cobra), se emite solo y llega el correo (certificado-automatico.js).
+  if (status === 'completado' && e.progress_status !== 'completado') {
+    try {
+      const { emitirYAvisar } = await import('./certificado-automatico.js');
+      await emitirYAvisar(db, Number(e.user_id), Number(e.course_id), { now });
+    } catch (err) {
+      console.error(JSON.stringify({ level: 'error', msg: 'No se pudo emitir el certificado al completar', enrollmentId: e.id, error: err.message }));
+    }
+  }
   return {
     status, lessonsDone, lessonsRequired: req.requiredLessonIds.length, progressPct: pct, completedAt,
     finalScore, pending: ped?.pending || [], requirements, provisional: ped?.provisional || false,

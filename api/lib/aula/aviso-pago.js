@@ -5,11 +5,19 @@
  */
 import { fromWithName, sendEmail } from '../resend.js';
 import { enviarCorreoEmbudo } from './correos-embudo.js';
+import { emitirYAvisar } from './certificado-automatico.js';
 
 export async function avisarCertificadosPagados(aulaDb, aprobados, { mailer = null, siteUrl = process.env.SITE_URL || 'https://edvanta.co' } = {}) {
   const sitio = String(siteUrl).replace(/\/+$/, '');
   const correo = mailer || { send: ({ to, subject, html }) => sendEmail({ to, subject, html, from: fromWithName('Edvanta') || undefined }) };
   for (const a of aprobados || []) {
+    // Si el curso ya está completo, el certificado se emite ahora y el
+    // correo es el del certificado emitido (certificado-automatico.js).
+    try {
+      if (await emitirYAvisar(aulaDb, a.userId, a.courseId, { mailer: correo, siteUrl: sitio })) continue;
+    } catch (e) {
+      console.error(JSON.stringify({ level: 'error', msg: 'No se pudo emitir el certificado al pagar', userId: a.userId, courseId: a.courseId, error: e.message }));
+    }
     const { rows } = await aulaDb.query(
       `SELECT u.email, u.first_name, c.id AS course_id, c.title,
               (SELECT ps.slug FROM public_slugs ps WHERE ps.entity = 'aula' AND ps.entity_id = c.id AND ps.is_current LIMIT 1) AS slug

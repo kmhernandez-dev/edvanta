@@ -502,6 +502,14 @@ async function start() {
             hint: 'Revisa que AULA_STORAGE_DIR exista y sea escribible, y que la migración 029 se haya aplicado.',
           }));
         }
+        // Certificados pagados de cursos completos que nadie emitió: se emiten ya.
+        try {
+          const { emitirPagadosPendientes } = await import('./lib/aula/certificado-automatico.js');
+          const r = await emitirPagadosPendientes(aulaDb, { log: (x) => console.error(JSON.stringify({ level: 'error', ns: 'aula', ...x })) });
+          console.log(JSON.stringify({ level: 'info', ns: 'aula', msg: 'Certificados pagados pendientes', ...r }));
+        } catch (e) {
+          console.error(JSON.stringify({ level: 'error', ns: 'aula', msg: 'No se revisaron los certificados pagados pendientes', error: e.message }));
+        }
       }, { esperar: true });
     } catch (e) {
       // NO matamos el proceso: el healthcheck reporta unhealthy pero

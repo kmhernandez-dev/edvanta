@@ -13,6 +13,8 @@
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { seedUser, startTestApp } from './helpers.js';
 import { aprobarPagosDeCertificados, iniciarPago } from '../lib/aula/checkout.js';
+import { avisarCertificadosPagados } from '../lib/aula/aviso-pago.js';
+import { emitirPagadosPendientes } from '../lib/aula/certificado-automatico.js';
 
 describe('certificados con costo', () => {
   let t;
@@ -106,6 +108,55 @@ describe('certificados con costo', () => {
     expect((await c.get(`/me/courses/${curso.id}/certificate`)).data.pago.requerido).toBe(false);
     const otraCompra = await c.post('/me/checkout', { aceptaTerminos: true, items: [{ id: `certificado-${curso.id}` }] });
     expect(otraCompra.status).toBe(409);
+  });
+
+  it('se emite solo al pagar un curso ya completado, con su correo y código (pedido de Karla, 30-nov)', async () => {
+    const enviados = [];
+    const mailer = { send: async (m) => { enviados.push(m); return true; } };
+    const { c } = await participante('nora@correo.co');
+    await c.post(`/me/catalog/${curso.id}/enroll`, {});
+    await completar(c);
+    // Completo sin pago: todavía no hay certificado.
+    expect((await c.get(`/me/courses/${curso.id}/certificate`)).data.certificado).toBeNull();
+    const pago = await c.post('/me/checkout', { aceptaTerminos: true, items: [{ id: `certificado-${curso.id}` }] });
+    const aprobados = await aprobarPagosDeCertificados(t.db, { externalReference: pago.data.externalReference, paymentId: 4001 });
+    await avisarCertificadosPagados(t.db, aprobados, { mailer, siteUrl: 'https://edvanta.co' });
+    const cert = (await c.get(`/me/courses/${curso.id}/certificate`)).data.certificado;
+    expect(cert).toMatchObject({ estado: 'vigente', titular: 'Laura Gómez' });
+    expect(cert.codigo).toMatch(/^EDV-/);
+    expect(enviados).toHaveLength(1);
+    expect(enviados[0].subject).toMatch(/ya está emitido/);
+    expect(enviados[0].html).toContain(cert.codigo);
+  });
+
+  it('se emite solo al completar un curso ya pagado; sin pago, completar no lo emite', async () => {
+    const pagado = await participante('olga@correo.co');
+    await pagado.c.post(`/me/catalog/${curso.id}/enroll`, {});
+    const pago = await pagado.c.post('/me/checkout', { aceptaTerminos: true, items: [{ id: `certificado-${curso.id}` }] });
+    await aprobarPagosDeCertificados(t.db, { externalReference: pago.data.externalReference, paymentId: 5001 });
+    expect((await pagado.c.get(`/me/courses/${curso.id}/certificate`)).data.certificado).toBeNull();
+    await completar(pagado.c);
+    expect((await pagado.c.get(`/me/courses/${curso.id}/certificate`)).data.certificado?.codigo).toMatch(/^EDV-/);
+
+    const sinPagar = await participante('paula@correo.co');
+    await sinPagar.c.post(`/me/catalog/${curso.id}/enroll`, {});
+    await completar(sinPagar.c);
+    expect((await sinPagar.c.get(`/me/courses/${curso.id}/certificate`)).data.certificado).toBeNull();
+  });
+
+  it('la pasada al arrancar emite los certificados pagados de cursos completos que nadie pidió', async () => {
+    const { u, c } = await participante('rita@correo.co');
+    await c.post(`/me/catalog/${curso.id}/enroll`, {});
+    // Antes del cambio: completó y pagó, pero el certificado no se emitió.
+    await completar(c);
+    await t.db.query(
+      "INSERT INTO aula_certificate_payments (user_id, course_id, status, source, amount, approved_at) VALUES ($1, $2, 'aprobado', 'mercadopago', 60000, NOW())",
+      [u.id, curso.id],
+    );
+    expect((await c.get(`/me/courses/${curso.id}/certificate`)).data.certificado).toBeNull();
+    const r = await emitirPagadosPendientes(t.db, { mailer: { send: async () => true } });
+    expect(r.emitidos).toBeGreaterThanOrEqual(1);
+    expect((await c.get(`/me/courses/${curso.id}/certificate`)).data.certificado?.codigo).toMatch(/^EDV-/);
   });
 
   it('un segundo pago del mismo certificado queda anulado y el webhook usa los datos del pago si no hay pendientes', async () => {

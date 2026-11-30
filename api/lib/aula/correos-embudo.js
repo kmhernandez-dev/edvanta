@@ -319,6 +319,31 @@ export const PLANTILLAS = {
     },
   }),
 
+  // El certificado se emitió solo: curso completado y pagado (certificado-automatico.js).
+  'certificado-emitido': ({ nombre, curso, codigo = '', siteUrl, cursoUrl = siteUrl, verificarUrl = `${siteUrl}/certificados${codigo ? `/${codigo}` : ''}` }) => ({
+    asunto: `Tu certificado de ${curso} ya está emitido`,
+    pre: `Código ${codigo}: compártelo y agrégalo a LinkedIn.`,
+    encabezado: ['Certificado emitido', esc(curso)],
+    cuerpo: [
+      saludo(primerNombre(nombre)),
+      parrafo(`Felicitaciones: completaste ${destacado(esc(curso))} y tu certificado de aprobación de Edvanta ya está emitido.`),
+      recuadro([etiqueta('Código de verificación'), subtitulo(esc(codigo))].join('')),
+      lista([
+        `${destacado('Verifícalo y compártelo:')} cualquiera puede comprobarlo con el código o el QR en edvanta.co/certificados.`,
+        `${destacado('Descárgalo')} desde la pestaña del certificado, en el aula.`,
+        `${destacado('Agrégalo a LinkedIn')} en «Licencias y certificaciones», con el código como ID de la credencial.`,
+      ]),
+      boton('Ver mi certificado', conUtm(verificarUrl, 'ciclo', 'certificado-emitido')),
+      parrafo(`¿Quieres que tu número de documento aparezca en el certificado? Escríbenos por WhatsApp y lo agregamos. <a href="${esc(conUtm(cursoUrl, 'ciclo', 'certificado-emitido-aula'))}" style="color:#1F4FB0;">Ir a mi curso</a>.`),
+      pdOferta(siteUrl, 'certificado-emitido'),
+    ].join(''),
+    despedida: 'Con orgullo,',
+    opciones: {
+      certificado: { titulo: 'Suma otro certificado', texto: 'Sigue con otro curso de tu área y agrega un certificado más a tu perfil profesional.', accion: 'Ver más cursos', url: `${siteUrl}/cursos` },
+      whatsapp: { url: wa(`Hola, soy ${primerNombre(nombre)}. Recibí mi certificado de ${curso} y tengo una pregunta.`) },
+    },
+  }),
+
   'certificado-pagado': ({ nombre, curso, cursoUrl, siteUrl }) => {
     // Quien acaba de comprar es quien más compra: la guía de su tema, si la hay.
     const r = recomendacionDeArea(curso);
