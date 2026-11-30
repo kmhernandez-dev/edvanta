@@ -82,3 +82,7 @@ Para cada una, a mano y con revisión de Karla: responder la búsqueda en el pri
 
 - Semanal en Search Console: impresiones y clics por plantilla, y «Descubierta: actualmente sin indexar».
 - La recuperación de un core update suele verse en el siguiente core update (meses), no en días. Mientras tanto, la señal buena es que suban las páginas reforzadas y baje el número de páginas sin indexar.
+
+## Avance
+
+- 30-nov · Fase 0 aplicada con el sí de Karla (3580e11): los 2.500 artículos del 26-nov quedan `noindex,follow` y fuera del sitemap (`esLoteMasivo()` en `src/lib/seo/indexabilidad.js`); el sitemap de artículos pasa de ~3.150 a 653 URL. Las clases ya no repiten las 4 preguntas del curso en su FAQPage (se siguen viendo en la página). Verificado en producción. Congelamiento de lotes avisado a la sesión principal.
