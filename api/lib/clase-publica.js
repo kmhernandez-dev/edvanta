@@ -311,7 +311,9 @@ export function datosDeClase(datos, { canonical, cursoUrl, inicio }) {
       { '@type': 'ListItem', position: 4, name: datos.clase.titulo, item: canonical },
     ],
   };
-  return [pagina, recurso, migas, faqDeClase(exp, canonical, queSigueDeClase(datos))].filter(Boolean);
+  // Solo las preguntas de repaso propias de la clase: las del curso son iguales
+  // en las 1.583 clases y no van como FAQ (plan de recuperación, 30-nov).
+  return [pagina, recurso, migas, faqDeExperiencia(exp, canonical)].filter(Boolean);
 }
 
 // ── Lo que sigue en el curso ────────────────────────────────
@@ -364,20 +366,6 @@ export function queSigueDeClase(datos) {
     'No. Los cursos de Edvanta son educación informal según el Decreto 1075 de 2015: certifican lo que estudiaste, pero no otorgan títulos profesionales ni certificados de aptitud ocupacional.',
   ]);
   return { intro, enUnidad, despues: despues.map((u) => ({ nombre: u.nombre, clases: u.clases.length, ruta: u.clases[0].ruta })), preguntas, conCertificado };
-}
-
-/** Une las preguntas de repaso de la clase y las del curso en un solo FAQPage. */
-function faqDeClase(exp, canonical, sigue) {
-  const base = faqDeExperiencia(exp, canonical) || {
-    '@context': 'https://schema.org', '@type': 'FAQPage', '@id': `${canonical}#preguntas`, mainEntity: [],
-  };
-  return {
-    ...base,
-    mainEntity: [
-      ...base.mainEntity,
-      ...sigue.preguntas.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
-    ],
-  };
 }
 
 /** HTML de «Lo que sigue en el curso». */

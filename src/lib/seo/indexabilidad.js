@@ -48,9 +48,25 @@ export function esGuiaDeCursosDePlantilla(articulo = {}) {
   return String(articulo.mdPath || '').includes('/industria-cursos/') && !articulo.contenidoPropio;
 }
 
+/**
+ * Lotes generados por plantilla el 26-nov (2.500 artículos, 500 por carpeta).
+ * Fuera de Google tras el core update de noviembre (plan de recuperación,
+ * seo/plan-recuperacion-core-update.md, aprobado por Karla el 30-nov): las
+ * URL siguen respondiendo, con noindex,follow y fuera del sitemap, hasta
+ * decidir por carpeta si se unen en guías propias o se retiran.
+ */
+export const CARPETAS_DE_LOTE_MASIVO = ['vademecum', 'materias-qf', 'estudiantes-cursos', 'cursos-recomendados', 'cursos-comunidades'];
+
+export function esLoteMasivo(articulo = {}) {
+  const ruta = String(articulo.mdPath || '');
+  return !articulo.contenidoPropio
+    && CARPETAS_DE_LOTE_MASIVO.some((c) => ruta.includes(`/articulos_edvanta/${c}/`));
+}
+
 export function puedeIndexarse(articulo = {}) {
   if (esNoticiaDePlantilla(articulo)) return false;
   if (esGuiaDeCursosDePlantilla(articulo)) return false;
+  if (esLoteMasivo(articulo)) return false;
   return !esContenidoDeSalud(articulo) || tieneRevisionClinica(articulo);
 }
 
