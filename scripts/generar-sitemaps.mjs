@@ -129,7 +129,10 @@ for (const [archivo, lista] of segmentos) {
 
 const fecha = new Date().toISOString().slice(0, 10);
 const entradas = [
-  ...segmentos.map(([archivo, lista]) => ({ loc: `${SITIO}/${archivo}`, lastmod: maxFecha(lista) })),
+  // Un sitemap vacío (p. ej. las colecciones en noindex por el plan de
+  // recuperación, 30-nov) se escribe igual, para que no dé 404 si Search
+  // Console lo tiene enviado, pero no se anuncia en el índice.
+  ...segmentos.filter(([, lista]) => lista.length).map(([archivo, lista]) => ({ loc: `${SITIO}/${archivo}`, lastmod: maxFecha(lista) })),
   { loc: `${SITIO}/sitemap-cursos.xml`, lastmod: fecha },
   { loc: `${SITIO}/sitemap-profesional.xml`, lastmod: fecha },
 ];
