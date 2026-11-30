@@ -27,6 +27,11 @@ export async function mpWebhookRoute(req, res) {
       paymentId = body.data?.id || body.resource || paymentId;
     }
 
+    // Solo interesan los avisos de pagos. Los demás (merchant_order, etc.) se
+    // contestan 200 antes de revisar la firma: no hacen nada y su firma se
+    // arma con otro id, así que antes llenaban el registro de 401.
+    if (type && type !== 'payment') return res.status(200).send('ok');
+
     // Firma de Mercado Pago (x-signature, HMAC-SHA256): con MP_WEBHOOK_SECRET
     // configurada, un aviso firmado que no cuadra se rechaza. Los avisos sin
     // firma (formato IPN) siguen, porque el pago se vuelve a pedir a la API.
@@ -36,7 +41,6 @@ export async function mpWebhookRoute(req, res) {
       return res.status(401).send('firma inválida');
     }
 
-    if (type && type !== 'payment') return res.status(200).send('ok');
     if (!paymentId) return res.status(200).send('ok');
 
     const pid = Number(paymentId);
@@ -77,6 +81,21 @@ export async function mpWebhookRoute(req, res) {
         has_download: !!(d?.url && d.url !== 'PEGA_AQUI_EL_LINK'),
       };
     });
+    // Certificados del aula: que la orden diga qué se compró (antes quedaba
+    // sin productos y no se reconocía en /admin/orders).
+    const cursosCert = (Array.isArray(payment?.metadata?.certificados) ? payment.metadata.certificados : [])
+      .map(Number).filter((n) => Number.isInteger(n) && n > 0);
+    if (cursosCert.length) {
+      try {
+        const { rows } = await query('SELECT id, title FROM aula_courses WHERE id = ANY($1::bigint[])', [cursosCert]);
+        const titulo = new Map(rows.map((r) => [Number(r.id), r.title]));
+        for (const c of cursosCert) {
+          items.push({ id: `certificado-${c}`, name: `Certificado: ${titulo.get(c) || `curso ${c}`}`, has_download: false });
+        }
+      } catch (e) {
+        console.error('[webhook] Nombres de certificados:', e.message);
+      }
+    }
     const downloadableIds = items.filter((i) => i.has_download).map((i) => i.id);
 
     try {
@@ -172,6 +191,7 @@ export async function mpWebhookRoute(req, res) {
     try {
       const aprobados = await aprobarPagosDeCertificados(fromPgPool(pool), {
         externalReference, paymentId: pid, metadata: payment?.metadata || null,
+        monto: payment.transaction_amount || null,
       });
       if (aprobados.length) console.log(`[webhook] ${aprobados.length} certificado(s) pagado(s) con el pago ${pid}`);
       // Emite el certificado si el curso ya está completo; si no, avisa que

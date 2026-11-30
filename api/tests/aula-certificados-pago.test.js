@@ -177,8 +177,22 @@ describe('certificados con costo', () => {
     const porMetadatos = await aprobarPagosDeCertificados(t.db, {
       externalReference: 'referencia-desconocida', paymentId: 3001,
       metadata: { aula_user_id: otra.u.id, certificados: [Number(curso.id)] },
+      monto: 60000,
     });
     expect(porMetadatos).toEqual([{ userId: Number(otra.u.id), courseId: Number(curso.id) }]);
+    // Guarda lo cobrado: antes quedaba sin valor y los ingresos daban $0.
+    const fila = await t.db.query(
+      "SELECT amount FROM aula_certificate_payments WHERE user_id = $1 AND course_id = $2 AND status = 'aprobado'",
+      [otra.u.id, curso.id],
+    );
+    expect(Number(fila.rows[0].amount)).toBe(60000);
+
+    // Y la administración lo ve, uno por uno, en Assist → Ventas.
+    const ventas = await a.get('/admin/assist/ventas?dias=30');
+    expect(ventas.status).toBe(200);
+    const suyo = ventas.data.pagos.find((x) => x.correo === 'sofia@correo.co');
+    expect(suyo).toMatchObject({ estado: 'aprobado', monto: 60000, referencia: '3001', certificado: null, cursoCompleto: false });
+    expect(ventas.data.pagos.some((x) => x.estado === 'anulado')).toBe(true);
   });
 
   it('la administración registra un pago por otro medio y lo ve en la lista', async () => {

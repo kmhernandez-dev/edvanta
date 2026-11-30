@@ -739,7 +739,50 @@ export async function resumenDeVentas(db, { dias: periodo = 30, now = new Date()
     recuperadas,
     correos,
     serie,
+    pagos: await pagosDeCertificados(db, p),
   };
+}
+
+/**
+ * Cada pago de certificado del periodo, uno por fila: quién, qué curso,
+ * cuánto, por dónde y si el certificado ya salió. Pedido de Karla
+ * (30-nov-2026): pagó y la administración no le mostraba su pago.
+ */
+async function pagosDeCertificados(db, [desde, hasta]) {
+  const filas = await many(
+    db,
+    `SELECT p.id, p.status, p.source, p.amount, p.currency_id, p.payment_id, p.provider_payment_id,
+            p.created_at, p.approved_at, p.note,
+            u.id AS user_id, u.email, u.first_name, u.last_name, c.id AS course_id, c.title,
+            e.effective_status, cert.code AS certificado, cert.status AS certificado_estado
+       FROM aula_certificate_payments p
+       JOIN aula_users u ON u.id = p.user_id
+       JOIN aula_courses c ON c.id = p.course_id
+       LEFT JOIN aula_enrollments_v e ON e.user_id = p.user_id AND e.course_id = p.course_id AND e.withdrawn_at IS NULL
+       LEFT JOIN aula_certificates cert ON cert.enrollment_id = e.id AND cert.status <> 'pendiente'
+      WHERE p.status IN ('aprobado', 'anulado') AND COALESCE(p.approved_at, p.updated_at) >= $1 AND COALESCE(p.approved_at, p.updated_at) <= $2
+      ORDER BY COALESCE(p.approved_at, p.updated_at) DESC
+      LIMIT 200`,
+    [desde, hasta],
+  );
+  return filas.map((f) => ({
+    id: Number(f.id),
+    estado: f.status,
+    origen: f.source,
+    monto: f.amount == null ? null : Number(f.amount),
+    moneda: f.currency_id,
+    referencia: f.payment_id != null ? String(f.payment_id) : (f.provider_payment_id || null),
+    aprobadoEl: f.approved_at,
+    nota: f.note,
+    personaId: Number(f.user_id),
+    nombre: `${f.first_name || ''} ${f.last_name || ''}`.trim(),
+    correo: f.email,
+    cursoId: Number(f.course_id),
+    curso: f.title,
+    cursoCompleto: f.effective_status === 'completado',
+    certificado: f.certificado || null,
+    certificadoEstado: f.certificado_estado || null,
+  }));
 }
 
 /* ── Notas ───────────────────────────────────────────────────── */

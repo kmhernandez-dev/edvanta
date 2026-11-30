@@ -291,6 +291,7 @@ export async function confirmarPagoPayPal(db, { paypal, ordenId, userId = null, 
  */
 export async function aprobarPagosDeCertificados(db, {
   externalReference = null, paymentId = null, metadata = null, now = new Date(), fuente = 'mercadopago', proveedorPagoId = null,
+  monto = null,
 } = {}) {
   return db.tx(async (tx) => {
     let filas = externalReference
@@ -307,6 +308,12 @@ export async function aprobarPagosDeCertificados(db, {
       if (!userId || !cursos.length) return [];
       filas = cursos.map((courseId) => ({ id: null, user_id: userId, course_id: courseId }));
     }
+    // Lo que de verdad cobró Mercado Pago. Con un certificado, ese es su
+    // valor; con varios, cada fila conserva su precio y, si no lo tiene
+    // (aprobado por los metadatos), se reparte el total.
+    const pagado = Number(monto) > 0 ? Number(monto) : null;
+    const unaFila = filas.length === 1;
+    const montoDeFila = pagado == null ? null : (unaFila ? pagado : Math.round(pagado / filas.length));
     const aprobados = [];
     for (const f of filas) {
       const previo = await one(
@@ -318,15 +325,17 @@ export async function aprobarPagosDeCertificados(db, {
         await tx.query(
           `UPDATE aula_certificate_payments
               SET status = $2, payment_id = $3, approved_at = CASE WHEN $2 = 'aprobado' THEN $4::timestamptz ELSE approved_at END,
-                  note = $5, updated_at = $4, provider_payment_id = COALESCE($6, provider_payment_id)
+                  note = $5, updated_at = $4, provider_payment_id = COALESCE($6, provider_payment_id),
+                  amount = CASE WHEN $7::numeric IS NULL THEN amount WHEN $8::boolean THEN $7::numeric ELSE COALESCE(amount, $7::numeric) END
             WHERE id = $1`,
-          [f.id, previo ? 'anulado' : 'aprobado', paymentId, now, previo ? 'Pago duplicado: ya había un pago aprobado. Revisar devolución.' : null, proveedorPagoId],
+          [f.id, previo ? 'anulado' : 'aprobado', paymentId, now, previo ? 'Pago duplicado: ya había un pago aprobado. Revisar devolución.' : null, proveedorPagoId,
+            montoDeFila, unaFila],
         );
       } else if (!previo) {
         await tx.query(
-          `INSERT INTO aula_certificate_payments (user_id, course_id, status, source, external_reference, payment_id, approved_at, provider_payment_id)
-           VALUES ($1, $2, 'aprobado', $6, $3, $4, $5, $7)`,
-          [f.user_id, f.course_id, externalReference, paymentId, now, fuente, proveedorPagoId],
+          `INSERT INTO aula_certificate_payments (user_id, course_id, status, source, external_reference, payment_id, approved_at, provider_payment_id, amount)
+           VALUES ($1, $2, 'aprobado', $6, $3, $4, $5, $7, $8)`,
+          [f.user_id, f.course_id, externalReference, paymentId, now, fuente, proveedorPagoId, montoDeFila],
         );
       }
       if (!previo) aprobados.push({ userId: Number(f.user_id), courseId: Number(f.course_id) });
