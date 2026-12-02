@@ -181,8 +181,18 @@ const pendientes = [];
 const problemas = [];
 const resumenCursos = [];
 
+// Cursos con clases escritas a mano en contenido/experiencias (2-dic-2026):
+// nunca se generan por plantilla, aunque falte el id en INTOCABLES.
+const ESCRITOS_A_MANO = new Set();
+for (const carpeta of readdirSync(path.join(raiz, 'contenido', 'experiencias'), { withFileTypes: true })) {
+  const indice = path.join(raiz, 'contenido', 'experiencias', carpeta.name, 'index.mjs');
+  if (!carpeta.isDirectory() || !existsSync(indice)) continue;
+  const m = /export const CURSO = '([^']+)'/.exec(readFileSync(indice, 'utf8'));
+  if (m) ESCRITOS_A_MANO.add(m[1]);
+}
+
 for (const curso of cursos) {
-  if (INTOCABLES.has(curso.id)) continue;
+  if (INTOCABLES.has(curso.id) || ESCRITOS_A_MANO.has(curso.title)) continue;
   const familia = familiaDe(curso);
   const pack = PACKS.get(curso.title);
   const us = unidadesPorCurso.get(curso.id) || [];
