@@ -1,0 +1,744 @@
+{
+ "fecha": "2026-12-02",
+ "base": "https://edvanta.co",
+ "robots": {
+  "estado": 200,
+  "senales": [
+   "search=yes,ai-train=no,use=reference"
+  ],
+  "sitemaps": [
+   "https://edvanta.co/sitemap-index.xml"
+  ]
+ },
+ "bots": [
+  {
+   "nombre": "Googlebot",
+   "uso": "Google y AI Overviews",
+   "tipo": "busqueda",
+   "regla": "permitido",
+   "estado": 200,
+   "bloqueado": false
+  },
+  {
+   "nombre": "Bingbot",
+   "uso": "Bing, Copilot y la búsqueda de ChatGPT",
+   "tipo": "busqueda",
+   "regla": "permitido",
+   "estado": 200,
+   "bloqueado": false
+  },
+  {
+   "nombre": "OAI-SearchBot",
+   "uso": "búsqueda de ChatGPT",
+   "tipo": "busqueda",
+   "regla": "permitido",
+   "estado": 200,
+   "bloqueado": false
+  },
+  {
+   "nombre": "ChatGPT-User",
+   "uso": "ChatGPT abre una página que pidió alguien",
+   "tipo": "busqueda",
+   "regla": "permitido",
+   "estado": 200,
+   "bloqueado": false
+  },
+  {
+   "nombre": "Claude-SearchBot",
+   "uso": "búsqueda de Claude",
+   "tipo": "busqueda",
+   "regla": "permitido",
+   "estado": 200,
+   "bloqueado": false
+  },
+  {
+   "nombre": "Claude-User",
+   "uso": "Claude abre una página que pidió alguien",
+   "tipo": "busqueda",
+   "regla": "permitido",
+   "estado": 200,
+   "bloqueado": false
+  },
+  {
+   "nombre": "PerplexityBot",
+   "uso": "índice de búsqueda de Perplexity",
+   "tipo": "busqueda",
+   "regla": "permitido",
+   "estado": 403,
+   "bloqueado": true
+  },
+  {
+   "nombre": "Perplexity-User",
+   "uso": "Perplexity abre una página que pidió alguien",
+   "tipo": "busqueda",
+   "regla": "permitido",
+   "estado": 200,
+   "bloqueado": false
+  },
+  {
+   "nombre": "Applebot",
+   "uso": "Siri, Spotlight y Apple Intelligence",
+   "tipo": "busqueda",
+   "regla": "permitido",
+   "estado": 200,
+   "bloqueado": false
+  },
+  {
+   "nombre": "DuckAssistBot",
+   "uso": "respuestas de DuckDuckGo",
+   "tipo": "busqueda",
+   "regla": "permitido",
+   "estado": 200,
+   "bloqueado": false
+  },
+  {
+   "nombre": "GPTBot",
+   "uso": "entrenamiento de OpenAI",
+   "tipo": "entrenamiento",
+   "regla": "Disallow: /",
+   "estado": 403,
+   "bloqueado": true
+  },
+  {
+   "nombre": "ClaudeBot",
+   "uso": "entrenamiento de Anthropic",
+   "tipo": "entrenamiento",
+   "regla": "Disallow: /",
+   "estado": 403,
+   "bloqueado": true
+  },
+  {
+   "nombre": "CCBot",
+   "uso": "Common Crawl (entrenamiento)",
+   "tipo": "entrenamiento",
+   "regla": "Disallow: /",
+   "estado": 403,
+   "bloqueado": true
+  },
+  {
+   "nombre": "Bytespider",
+   "uso": "entrenamiento de ByteDance",
+   "tipo": "entrenamiento",
+   "regla": "Disallow: /",
+   "estado": 403,
+   "bloqueado": true
+  },
+  {
+   "nombre": "meta-externalagent",
+   "uso": "entrenamiento de Meta",
+   "tipo": "entrenamiento",
+   "regla": "Disallow: /",
+   "estado": 200,
+   "bloqueado": true
+  },
+  {
+   "nombre": "Google-Extended",
+   "uso": "Gemini y Vertex (solo token de robots.txt)",
+   "tipo": "entrenamiento",
+   "regla": "Disallow: /",
+   "estado": "—",
+   "bloqueado": true
+  },
+  {
+   "nombre": "Applebot-Extended",
+   "uso": "entrenamiento de Apple (solo token de robots.txt)",
+   "tipo": "entrenamiento",
+   "regla": "Disallow: /",
+   "estado": "—",
+   "bloqueado": true
+  }
+ ],
+ "llms": {
+  "estado": 200,
+  "kb": 97,
+  "enlaces": 344,
+  "titulo": "Edvanta"
+ },
+ "sitemaps": [
+  {
+   "url": "/sitemap-paginas.xml",
+   "estado": 200,
+   "urls": 186,
+   "fechaComun": "2026-12-02",
+   "pctFechaComun": 100
+  },
+  {
+   "url": "/sitemap-salud.xml",
+   "estado": 200,
+   "urls": 600,
+   "fechaComun": "2026-12-02",
+   "pctFechaComun": 100
+  },
+  {
+   "url": "/sitemap-brasil.xml",
+   "estado": 200,
+   "urls": 16,
+   "fechaComun": "2026-12-02",
+   "pctFechaComun": 100
+  },
+  {
+   "url": "/sitemap-herramientas.xml",
+   "estado": 200,
+   "urls": 10,
+   "fechaComun": "2026-12-02",
+   "pctFechaComun": 100
+  },
+  {
+   "url": "/sitemap-articulos.xml",
+   "estado": 200,
+   "urls": 654,
+   "fechaComun": "2026-12-02",
+   "pctFechaComun": 100
+  },
+  {
+   "url": "/sitemap-articulos-comunidades.xml",
+   "estado": 200,
+   "urls": 10,
+   "fechaComun": "2026-12-02",
+   "pctFechaComun": 100
+  },
+  {
+   "url": "/sitemap-cursos.xml",
+   "estado": 200,
+   "urls": 1822,
+   "fechaComun": "2026-11-19",
+   "pctFechaComun": 70
+  },
+  {
+   "url": "/sitemap-profesional.xml",
+   "estado": 200,
+   "urls": 72,
+   "fechaComun": "2026-10-29",
+   "pctFechaComun": 44
+  }
+ ],
+ "paginas": [
+  {
+   "plantilla": "Inicio",
+   "url": "https://edvanta.co/",
+   "estado": 200,
+   "ms": 127,
+   "cache": "DYNAMIC",
+   "titulo": "Edvanta | Educación farmacéutica para profesionales, pacientes e instituciones",
+   "descripcion": "Cursos en vivo y virtuales, guías y servicios de formación farmacéutica: cinco escuelas para profesionales de la salud, Edvanta Contigo para pacientes y propuestas para instituciones.",
+   "robots": "index, follow, max-image-preview:large",
+   "canonical": "https://edvanta.co/",
+   "hreflang": [],
+   "ogImage": "https://edvanta.co/img/og-edvanta.png",
+   "lang": "es-CO",
+   "h1": [
+    "Estudia online y certifica tus conocimientos"
+   ],
+   "jsonLd": 1,
+   "tipos": [
+    "Organization",
+    "PostalAddress",
+    "Place",
+    "WebSite"
+   ],
+   "sinContexto": 0,
+   "invalidos": 0,
+   "autor": false,
+   "fechaMod": false,
+   "revisor": false,
+   "palabras": 932,
+   "internos": 141,
+   "externos": 0,
+   "autoridad": 0,
+   "primerParrafo": 48,
+   "faq": false,
+   "preguntas": 0,
+   "tablas": 0,
+   "fechaVisible": false
+  },
+  {
+   "plantilla": "Artículo de salud",
+   "url": "https://edvanta.co/articulos/cefalexina-para-que-sirve",
+   "estado": 200,
+   "ms": 135,
+   "cache": "DYNAMIC",
+   "titulo": "Cefalexina: para qué sirve, dosis y efectos secundarios",
+   "descripcion": "Para qué sirve la cefalexina, cómo se toma, efectos secundarios, alergia a la penicilina e interacción con la metformina. Información educativa.",
+   "robots": "index,follow",
+   "canonical": "https://edvanta.co/articulos/cefalexina-para-que-sirve",
+   "hreflang": [],
+   "ogImage": "https://edvanta.co/img/publicos/pacientes.webp",
+   "lang": "es-CO",
+   "h1": [
+    "Cefalexina: para qué sirve, cómo se toma y efectos secundarios"
+   ],
+   "jsonLd": 2,
+   "tipos": [
+    "Organization",
+    "PostalAddress",
+    "Place",
+    "WebSite",
+    "MedicalWebPage",
+    "ImageObject",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "sinContexto": 0,
+   "invalidos": 0,
+   "autor": true,
+   "fechaMod": true,
+   "revisor": true,
+   "palabras": 1779,
+   "internos": 17,
+   "externos": 6,
+   "autoridad": 5,
+   "primerParrafo": 21,
+   "faq": true,
+   "preguntas": 9,
+   "tablas": 3,
+   "fechaVisible": true
+  },
+  {
+   "plantilla": "Artículo regulatorio",
+   "url": "https://edvanta.co/articulos/como-consultar-registro-sanitario-invima",
+   "estado": 200,
+   "ms": 135,
+   "cache": "DYNAMIC",
+   "titulo": "Cómo consultar el registro sanitario INVIMA de un medicamento",
+   "descripcion": "Paso a paso para verificar en el INVIMA si un medicamento, suplemento o producto natural tiene registro sanitario vigente, y qué hacer si no lo tiene.",
+   "robots": "index,follow",
+   "canonical": "https://edvanta.co/articulos/como-consultar-registro-sanitario-invima",
+   "hreflang": [],
+   "ogImage": "https://edvanta.co/img/escuelas/regulatorios.webp",
+   "lang": "es-CO",
+   "h1": [
+    "Cómo consultar el registro sanitario INVIMA de un medicamento o suplemento"
+   ],
+   "jsonLd": 2,
+   "tipos": [
+    "Organization",
+    "PostalAddress",
+    "Place",
+    "WebSite",
+    "MedicalWebPage",
+    "ImageObject",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "sinContexto": 0,
+   "invalidos": 0,
+   "autor": true,
+   "fechaMod": true,
+   "revisor": true,
+   "palabras": 694,
+   "internos": 12,
+   "externos": 6,
+   "autoridad": 5,
+   "primerParrafo": 26,
+   "faq": true,
+   "preguntas": 3,
+   "tablas": 0,
+   "fechaVisible": true
+  },
+  {
+   "plantilla": "Monografía del vademécum",
+   "url": "https://edvanta.co/vademecum/orlistat",
+   "estado": 200,
+   "ms": 138,
+   "cache": "DYNAMIC",
+   "titulo": "Orlistat: farmacología, interacciones y atención al paciente",
+   "descripcion": "Orlistat 120 mg: farmacoquímica de la β-lactona, mecanismo, farmacocinética, interacciones, reacciones adversas, ensayo XENDOS y atención farmacéutica.",
+   "robots": "index,follow",
+   "canonical": "https://edvanta.co/vademecum/orlistat",
+   "hreflang": [],
+   "ogImage": "https://edvanta.co/img/og-edvanta.png",
+   "lang": "es-CO",
+   "h1": [
+    "Orlistat: farmacología, farmacocinética y atención farmacéutica en obesidad"
+   ],
+   "jsonLd": 3,
+   "tipos": [
+    "Organization",
+    "PostalAddress",
+    "Place",
+    "WebSite",
+    "MedicalWebPage",
+    "Substance",
+    "MedicalCode",
+    "Person",
+    "BreadcrumbList",
+    "ListItem"
+   ],
+   "sinContexto": 0,
+   "invalidos": 0,
+   "autor": false,
+   "fechaMod": false,
+   "revisor": true,
+   "palabras": 2002,
+   "internos": 95,
+   "externos": 0,
+   "autoridad": 0,
+   "primerParrafo": 17,
+   "faq": false,
+   "preguntas": 0,
+   "tablas": 7,
+   "fechaVisible": true
+  },
+  {
+   "plantilla": "Ficha de curso propio",
+   "url": "https://edvanta.co/curso-de-registro-sanitario-de-medicamentos-ante-el-invima",
+   "estado": 200,
+   "ms": 327,
+   "cache": "DYNAMIC",
+   "titulo": "Curso de registro sanitario INVIMA online con certificado",
+   "descripcion": "Curso de registro sanitario INVIMA online para obtener el registro sanitario nuevo de medicamentos en Colombia: concepto, vigencia. Con certificado.",
+   "robots": "index, follow, max-image-preview:large",
+   "canonical": "https://edvanta.co/curso-de-registro-sanitario-de-medicamentos-ante-el-invima",
+   "hreflang": [],
+   "ogImage": "https://edvanta.co/img/og-edvanta.png",
+   "lang": "es-CO",
+   "h1": [
+    "Curso de Registro Sanitario de Medicamentos ante el INVIMA"
+   ],
+   "jsonLd": 4,
+   "tipos": [
+    "Organization",
+    "PostalAddress",
+    "Place",
+    "WebSite",
+    "Course",
+    "Offer",
+    "CourseInstance",
+    "Syllabus",
+    "BreadcrumbList",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "sinContexto": 0,
+   "invalidos": 0,
+   "autor": false,
+   "fechaMod": false,
+   "revisor": false,
+   "palabras": 1199,
+   "internos": 66,
+   "externos": 0,
+   "autoridad": 0,
+   "primerParrafo": 24,
+   "faq": true,
+   "preguntas": 9,
+   "tablas": 0,
+   "fechaVisible": false
+  },
+  {
+   "plantilla": "Clase abierta",
+   "url": "https://edvanta.co/curso-de-autocuidado-de-la-tiroides/clase/bienvenida-como-usar-este-curso",
+   "estado": 200,
+   "ms": 426,
+   "cache": "DYNAMIC",
+   "titulo": "Bienvenida: cómo usar este curso | Edvanta",
+   "descripcion": "Bienvenida: cómo usar este curso. Clase del Curso de Autocuidado de la tiroides, verificada por una química farmacéutica.",
+   "robots": "index, follow, max-image-preview:large",
+   "canonical": "https://edvanta.co/curso-de-autocuidado-de-la-tiroides/clase/bienvenida-como-usar-este-curso",
+   "hreflang": [],
+   "ogImage": "https://edvanta.co/api/cursos-edvanta/2/portada",
+   "lang": "es-CO",
+   "h1": [
+    "Bienvenida: cómo usar este curso"
+   ],
+   "jsonLd": 5,
+   "tipos": [
+    "Organization",
+    "PostalAddress",
+    "Place",
+    "WebSite",
+    "WebPage",
+    "Person",
+    "ImageObject",
+    "LearningResource",
+    "Course",
+    "CreativeWork",
+    "BreadcrumbList",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "sinContexto": 0,
+   "invalidos": 0,
+   "autor": false,
+   "fechaMod": false,
+   "revisor": true,
+   "palabras": 1506,
+   "internos": 17,
+   "externos": 6,
+   "autoridad": 3,
+   "primerParrafo": 30,
+   "faq": true,
+   "preguntas": 0,
+   "tablas": 0,
+   "fechaVisible": false
+  },
+  {
+   "plantilla": "Catálogo de cursos",
+   "url": "https://edvanta.co/cursos",
+   "estado": 200,
+   "ms": 193,
+   "cache": "DYNAMIC",
+   "titulo": "Cursos online de farmacia, calidad y regulatorios | Edvanta",
+   "descripcion": "Cursos online para químicos farmacéuticos, regentes y equipos de salud: calidad, BPM, asuntos regulatorios, farmacología y más. Propios y seleccionados.",
+   "robots": "index, follow, max-image-preview:large",
+   "canonical": "https://edvanta.co/cursos",
+   "hreflang": [],
+   "ogImage": "https://edvanta.co/img/og-edvanta.png",
+   "lang": "es-CO",
+   "h1": [
+    "Cursos online de farmacia, calidad y asuntos regulatorios"
+   ],
+   "jsonLd": 4,
+   "tipos": [
+    "Organization",
+    "PostalAddress",
+    "Place",
+    "WebSite",
+    "CollectionPage",
+    "ItemList",
+    "ListItem",
+    "BreadcrumbList"
+   ],
+   "sinContexto": 0,
+   "invalidos": 0,
+   "autor": false,
+   "fechaMod": false,
+   "revisor": false,
+   "palabras": 3330,
+   "internos": 244,
+   "externos": 0,
+   "autoridad": 0,
+   "primerParrafo": 73,
+   "faq": false,
+   "preguntas": 0,
+   "tablas": 0,
+   "fechaVisible": false
+  },
+  {
+   "plantilla": "Hub de carreras",
+   "url": "https://edvanta.co/carreras",
+   "estado": 200,
+   "ms": 131,
+   "cache": "DYNAMIC",
+   "titulo": "Carreras farmacéuticas en Colombia | Edvanta",
+   "descripcion": "Carreras, maestrías, especializaciones, diplomados, empleo, prácticas y herramientas para el profesional farmacéutico en Colombia.",
+   "robots": "index, follow, max-image-preview:large",
+   "canonical": "https://edvanta.co/carreras",
+   "hreflang": [],
+   "ogImage": "https://edvanta.co/img/og-edvanta.png",
+   "lang": "es-CO",
+   "h1": [
+    "Carreras farmacéuticas en Colombia"
+   ],
+   "jsonLd": 3,
+   "tipos": [
+    "Organization",
+    "PostalAddress",
+    "Place",
+    "WebSite",
+    "CollectionPage",
+    "BreadcrumbList",
+    "ListItem"
+   ],
+   "sinContexto": 0,
+   "invalidos": 0,
+   "autor": false,
+   "fechaMod": false,
+   "revisor": false,
+   "palabras": 143,
+   "internos": 16,
+   "externos": 0,
+   "autoridad": 0,
+   "primerParrafo": 0,
+   "faq": false,
+   "preguntas": 0,
+   "tablas": 0,
+   "fechaVisible": false
+  },
+  {
+   "plantilla": "Contigo (pacientes)",
+   "url": "https://edvanta.co/contigo",
+   "estado": 200,
+   "ms": 110,
+   "cache": "DYNAMIC",
+   "titulo": "Edvanta Contigo | Acompañamiento educativo en salud",
+   "descripcion": "Comprende tu tratamiento, organiza tu cuidado y encuentra profesionales que puedan ayudarte.",
+   "robots": "index, follow, max-image-preview:large",
+   "canonical": "https://edvanta.co/contigo",
+   "hreflang": [],
+   "ogImage": "https://edvanta.co/img/fotos/pacientes-taller.webp",
+   "lang": "es-CO",
+   "h1": [
+    "Tu salud merece un espacio que te acompañe"
+   ],
+   "jsonLd": 3,
+   "tipos": [
+    "Organization",
+    "PostalAddress",
+    "Place",
+    "WebSite",
+    "CollectionPage",
+    "BreadcrumbList",
+    "ListItem"
+   ],
+   "sinContexto": 0,
+   "invalidos": 0,
+   "autor": false,
+   "fechaMod": false,
+   "revisor": false,
+   "palabras": 547,
+   "internos": 62,
+   "externos": 0,
+   "autoridad": 0,
+   "primerParrafo": 36,
+   "faq": false,
+   "preguntas": 0,
+   "tablas": 0,
+   "fechaVisible": false
+  },
+  {
+   "plantilla": "Edvanta Brasil",
+   "url": "https://edvanta.co/br",
+   "estado": 200,
+   "ms": 127,
+   "cache": "DYNAMIC",
+   "titulo": "Edvanta Brasil | Educação farmacêutica em português",
+   "descripcion": "Artigos, cursos e guias em português para farmacêuticos, estudantes, pacientes e instituições no Brasil.",
+   "robots": "index, follow, max-image-preview:large",
+   "canonical": "https://edvanta.co/br",
+   "hreflang": [
+    "pt-BR",
+    "es-CO"
+   ],
+   "ogImage": "https://edvanta.co/img/og-edvanta.png",
+   "lang": "pt-BR",
+   "h1": [
+    "Educação farmacêutica para aprender, aplicar e avançar."
+   ],
+   "jsonLd": 3,
+   "tipos": [
+    "Organization",
+    "PostalAddress",
+    "Place",
+    "WebSite",
+    "CollectionPage",
+    "BreadcrumbList",
+    "ListItem"
+   ],
+   "sinContexto": 0,
+   "invalidos": 0,
+   "autor": false,
+   "fechaMod": false,
+   "revisor": false,
+   "palabras": 146,
+   "internos": 22,
+   "externos": 0,
+   "autoridad": 0,
+   "primerParrafo": 20,
+   "faq": false,
+   "preguntas": 0,
+   "tablas": 0,
+   "fechaVisible": false
+  }
+ ],
+ "hallazgos": [
+  {
+   "nivel": "mal",
+   "donde": "Rastreadores",
+   "texto": "PerplexityBot (índice de búsqueda de Perplexity) recibe HTTP 403: no puede leer ni citar a Edvanta"
+  },
+  {
+   "nivel": "ojo",
+   "donde": "Inicio (/)",
+   "texto": "título de 78 caracteres (máx. 60)"
+  },
+  {
+   "nivel": "ojo",
+   "donde": "Inicio (/)",
+   "texto": "descripción de 183 caracteres (máx. 155)"
+  },
+  {
+   "nivel": "ojo",
+   "donde": "Artículo de tanda generada",
+   "texto": "no encontré una URL en sitemap-articulos-cursos.xml"
+  },
+  {
+   "nivel": "ojo",
+   "donde": "Monografía del vademécum (/vademecum/orlistat)",
+   "texto": "JSON-LD sin author (E-E-A-T)"
+  },
+  {
+   "nivel": "ojo",
+   "donde": "Monografía del vademécum (/vademecum/orlistat)",
+   "texto": "JSON-LD sin dateModified"
+  },
+  {
+   "nivel": "ojo",
+   "donde": "Monografía del vademécum (/vademecum/orlistat)",
+   "texto": "primer párrafo de 17 palabras (la respuesta citable va en 25-80)"
+  },
+  {
+   "nivel": "ojo",
+   "donde": "Monografía del vademécum (/vademecum/orlistat)",
+   "texto": "sin enlaces a fuentes oficiales o académicas"
+  },
+  {
+   "nivel": "ojo",
+   "donde": "Clase abierta (/curso-de-autocuidado-de-la-tiroides/clase/bienvenida-como-usar-este-curso)",
+   "texto": "JSON-LD sin author (E-E-A-T)"
+  },
+  {
+   "nivel": "ojo",
+   "donde": "Clase abierta (/curso-de-autocuidado-de-la-tiroides/clase/bienvenida-como-usar-este-curso)",
+   "texto": "JSON-LD sin dateModified"
+  },
+  {
+   "nivel": "ojo",
+   "donde": "Clase abierta (/curso-de-autocuidado-de-la-tiroides/clase/bienvenida-como-usar-este-curso)",
+   "texto": "sin fecha visible de actualización o revisión"
+  },
+  {
+   "nivel": "ojo",
+   "donde": "Hub de carreras (/carreras)",
+   "texto": "solo 143 palabras sin JavaScript"
+  },
+  {
+   "nivel": "ojo",
+   "donde": "Edvanta Brasil (/br)",
+   "texto": "solo 146 palabras sin JavaScript"
+  },
+  {
+   "nivel": "ojo",
+   "donde": "llms.txt",
+   "texto": "pesa 97 KB: la guía de llms.txt pide un índice breve; lo largo va en llms-full.txt"
+  },
+  {
+   "nivel": "ojo",
+   "donde": "/sitemap-paginas.xml",
+   "texto": "100 % de lastmod con la misma fecha (2026-12-02): Google deja de confiar en lastmod si no refleja cambios reales"
+  },
+  {
+   "nivel": "ojo",
+   "donde": "/sitemap-salud.xml",
+   "texto": "100 % de lastmod con la misma fecha (2026-12-02): Google deja de confiar en lastmod si no refleja cambios reales"
+  },
+  {
+   "nivel": "ojo",
+   "donde": "/sitemap-articulos.xml",
+   "texto": "100 % de lastmod con la misma fecha (2026-12-02): Google deja de confiar en lastmod si no refleja cambios reales"
+  }
+ ]
+}
