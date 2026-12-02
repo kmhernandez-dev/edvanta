@@ -27,4 +27,7 @@ describe('cursos reescritos a mano', () => {
   it('Manipulación de Alimentos se indexa completo (migración 196)', () => {
     expect(claseIndexable('/curso-de-manipulacion-de-alimentos/clase/estado-de-salud-del-manipulador')).toBe(true);
   });
+  it('Gestión Documental de Trámites ante el INVIMA se indexa completo (migración 197)', () => {
+    expect(claseIndexable('/curso-de-gestion-documental-de-tramites-ante-el-invima/clase/tarifas-vigentes-del-invima-manual-tarifario-2026-y-uvb')).toBe(true);
+  });
 });
