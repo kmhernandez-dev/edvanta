@@ -508,7 +508,7 @@ export default [
     duracion: 30,
     gancho: {
       titulo: '«Por manipulación del cliente»',
-      texto: 'Entre enero de 2023 y noviembre de 2024, un fabricante recibió varias quejas por moho, puntos negros y decoloración en sus productos. Sin evidencia que lo respaldara, atribuyó la causa a la manipulación de los clientes y concluyó que no hacía falta actuar. Después, el muestreo ambiental de sus áreas encontró especies de *Penicillium*, *Fusarium* y *Aspergillus*. Así lo describe una **carta de advertencia** de la FDA de mayo de 2025. Leer estas cartas es la forma más directa de aprender de los errores de otros.',
+      texto: 'Entre enero de 2023 y noviembre de 2024, un fabricante recibió varias quejas por moho, puntos negros y decoloración en sus productos. Sin evidencia que lo respaldara, atribuyó la causa a la manipulación de los clientes y concluyó que no hacía falta actuar. En agosto de 2024, dentro de ese mismo periodo, el muestreo ambiental de sus áreas encontró especies de *Penicillium*, *Fusarium* y *Aspergillus*. Así lo describe una **carta de advertencia** de la FDA de mayo de 2025. Leer estas cartas es la forma más directa de aprender de los errores de otros.',
     },
     objetivos: [
       'Explicar qué es una carta de advertencia de la FDA y cómo leerla.',
