@@ -22,3 +22,9 @@ describe('cursos revisados el 2-dic-2026', () => {
     expect(claseIndexable('/curso-de-farmacoterapia-del-asma-y-la-epoc/clase/asma-de-dificil-control-vs-asma-grave-evaluacion-y-opciones')).toBe(true);
   });
 });
+
+describe('cursos reescritos a mano', () => {
+  it('Manipulación de Alimentos se indexa completo (migración 196)', () => {
+    expect(claseIndexable('/curso-de-manipulacion-de-alimentos/clase/estado-de-salud-del-manipulador')).toBe(true);
+  });
+});

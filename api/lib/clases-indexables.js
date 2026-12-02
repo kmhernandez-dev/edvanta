@@ -34,6 +34,8 @@ export const CURSOS_ESCRITOS_A_MANO = new Set([
   'curso-de-farmacoterapia-del-asma-y-la-epoc',
   // Pacientes
   'curso-de-autocuidado-de-la-tiroides',
+  // Reescritos a mano desde el 2-dic-2026 (curación curso por curso)
+  'curso-de-manipulacion-de-alimentos', // migración 196; 15 clases verificadas en el sitio
 ]);
 
 /** Clases de plantilla que Google ya mostraba (GSC, 3 meses al 2-dic-2026). */
