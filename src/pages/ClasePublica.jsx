@@ -186,6 +186,7 @@ export default function ClasePublica() {
       keywords: exp.keywords,
       jsonLdId: `clase-${d.clase.id}`,
       jsonLd: d.seo.jsonLd,
+      robots: d.seo.robots || 'index,follow',
     } : {
       title: titulo.length <= 60 ? titulo : `${d.clase.titulo} | Edvanta`,
       description: descripcion(exp),

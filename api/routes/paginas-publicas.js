@@ -37,6 +37,7 @@ import {
   clasePublica, clasesPublicas, cuerpoDeClase, datosDeClase, descripcionDeClase, enlazarTemario, imagenDeClase,
   resumenDeClase, rutaDeClase, rutasDeClasesAbiertas, tituloDeClase,
 } from '../lib/clase-publica.js';
+import { claseIndexable } from '../lib/clases-indexables.js';
 import { REVISION_DE_CLASES } from '../lib/revision-de-clases.js';
 import { EMISOR, verificarCertificado } from '../lib/aula/certificados.js';
 import { cuerpoDeCurso, datosDeCurso, faqDeCurso } from '../lib/html-de-ficha.js';
@@ -291,6 +292,7 @@ export function crearRutasPublicas({ db, sitio = '', obtenerPlantilla = async ()
         tipo: 'article',
         jsonLd: datosDeClase(datos, { canonical, cursoUrl: absoluta(`/${datos.curso.slug}`), inicio: absoluta('/') }),
         cuerpo: cuerpoDeClase(datos),
+        indexar: claseIndexable(ruta),
       });
       return aplicacion(res, 200, html);
     } catch (e) {
@@ -315,7 +317,9 @@ export function crearRutasPublicas({ db, sitio = '', obtenerPlantilla = async ()
       // El mismo título, descripción y datos estructurados que el HTML del servidor.
       const ruta = rutaDeClase(datos.curso.slug, datos.clase.slug);
       const urls = { canonical: absoluta(ruta), cursoUrl: absoluta(`/${datos.curso.slug}`), inicio: absoluta('/') };
-      return res.json({ ok: true, data: resumenDeClase(datos, urls) });
+      const data = resumenDeClase(datos, urls);
+      if (data.seo) data.seo.robots = claseIndexable(ruta) ? 'index,follow' : 'noindex,follow';
+      return res.json({ ok: true, data });
     } catch (e) {
       console.error(JSON.stringify({ level: 'error', msg: 'clase publica', error: e.message }));
       return res.status(500).json({ ok: false, error: 'No pudimos cargar la clase' });
@@ -615,7 +619,9 @@ export function crearRutasPublicas({ db, sitio = '', obtenerPlantilla = async ()
       for (const c of conClases) {
         const fecha = c.fecha && new Date(c.fecha) > revisadas ? c.fecha : revisadas;
         for (const clase of await clasesPublicas(db, c.id, c.snapshot)) {
-          rows.push({ ruta: rutaDeClase(c.slug, clase.slug), fecha });
+          const ruta = rutaDeClase(c.slug, clase.slug);
+          // Solo las clases que se indexan (api/lib/clases-indexables.js).
+          if (claseIndexable(ruta)) rows.push({ ruta, fecha });
         }
       }
       const dia = (f) => (f ? new Date(f).toISOString().slice(0, 10) : null);
