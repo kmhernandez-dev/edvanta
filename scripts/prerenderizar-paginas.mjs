@@ -643,6 +643,13 @@ for (const r of RUTAS_FIJAS) {
       ...(r.mainEntity ? { mainEntity: r.mainEntity } : {}),
       ...(r.reviewedBy ? { reviewedBy: r.reviewedBy } : {}),
       ...(r.relatedLink?.length ? { relatedLink: r.relatedLink } : {}),
+      // Páginas con fecha (vademécum, comunidades, casos…): autor y fecha de
+      // actualización para E-E-A-T; también la usa el sitemap como lastmod
+      // (chequeo GEO/SEO, 2-dic-2026). La revisora va en reviewedBy.
+      ...(r.fecha ? {
+        dateModified: String(r.fecha).slice(0, 10),
+        author: r.autor || { '@type': 'Organization', name: 'Edvanta', url: SITIO },
+      } : {}),
     },
     migas([[inicio, `${SITIO}${inicioUrl}`], [seccion, `${SITIO}${r.seccionUrl || '/'}`], [h1, canonical]]),
   ];

@@ -56,6 +56,12 @@ const canonicalDe = (html, ruta) => {
 
 const porUrl = new Map();
 
+/** La fecha más reciente que la página declara en su JSON-LD (dateModified). */
+function fechaDePagina(html) {
+  const fechas = [...String(html).matchAll(/"dateModified":"(\d{4}-\d{2}-\d{2})/g)].map((m) => m[1]).sort();
+  return fechas.at(-1) || null;
+}
+
 for (const { absoluto, relativo } of archivos) {
   const html = readFileSync(absoluto, 'utf8');
   const robots = /<meta name="robots" content="([^"]+)"/i.exec(html)?.[1] || '';
@@ -64,7 +70,11 @@ for (const { absoluto, relativo } of archivos) {
   const loc = canonicalDe(html, ruta);
   if (loc === `${SITIO}/` && ruta !== '/') continue;
   if (loc.endsWith('/404')) continue;
-  const lastmod = statSync(absoluto).mtime.toISOString().slice(0, 10);
+  // lastmod = la fecha real de la página (dateModified de su JSON-LD). Antes
+  // era la fecha del archivo: el día del build en el 100 % de las URL, y
+  // Google deja de confiar en un lastmod que no refleja cambios (chequeo
+  // GEO/SEO, 2-dic-2026). Sin fecha propia, la URL va sin lastmod.
+  const lastmod = fechaDePagina(html);
   if (!porUrl.has(loc)) porUrl.set(loc, { loc, lastmod });
 }
 
