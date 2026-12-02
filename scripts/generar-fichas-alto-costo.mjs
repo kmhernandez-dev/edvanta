@@ -217,7 +217,7 @@ const cabecera = `/**
 `;
 writeFileSync(REGISTRO, `${cabecera}export const ARTICULOS_ALTO_COSTO = ${JSON.stringify(entradas, null, 2)};\n`);
 // Bloque de public/llms.txt: solo fichas con revisión clínica registrada.
-const LLMS = 'public/llms.txt';
+const LLMS = 'public/llms-full.txt';
 const INICIO = '<!-- alto-costo:inicio (scripts/generar-fichas-alto-costo.mjs) -->';
 const FIN = '<!-- alto-costo:fin -->';
 const revisadas = entradas.filter((e) => REVISION_CLINICA[e.slug]);
