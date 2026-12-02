@@ -130,7 +130,11 @@ describe('vademécum', () => {
       expect(html).toContain('<li id="ref-1">');
       expect(html).toMatch(/<sup><a href="#ref-\d+">\[/);
       const ld = jsonLdDePagina(p);
-      expect(ld['@type'], p.slug).toBe(p.tipo === 'grupo' ? 'DrugClass' : 'Drug');
+      // 30-nov-2026: «Drug» es también Product para Google (fragmento de
+      // producto no válido sin precio): la monografía va como Substance.
+      expect(ld['@type'], p.slug).toBe(p.tipo === 'grupo' ? 'DrugClass' : 'Substance');
+      if (p.tipo !== 'grupo') expect(ld.additionalType).toBe('https://schema.org/Drug');
+      expect(JSON.stringify(ld), p.slug).not.toMatch(/"@type":"(Drug|Product)"/);
     }
   });
 

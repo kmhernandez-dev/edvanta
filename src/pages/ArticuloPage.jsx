@@ -654,7 +654,7 @@ export default function ArticuloPage() {
 
       {art.image && (
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-          <img src={art.image} alt={art.imageAlt || art.title} width="1200" height="600" loading="eager" decoding="async" className="aspect-[16/8] w-full rounded-2xl object-cover shadow-[0_18px_44px_rgba(23,34,59,.12)]" onError={(e) => { e.currentTarget.style.display = 'none'; }} />
+          <img src={art.image} alt={art.imageAlt || art.title} width="1200" height="600" loading="eager" fetchpriority="high" decoding="async" className="aspect-[16/8] w-full rounded-2xl object-cover shadow-[0_18px_44px_rgba(23,34,59,.12)]" onError={(e) => { e.currentTarget.style.display = 'none'; }} />
         </div>
       )}
 

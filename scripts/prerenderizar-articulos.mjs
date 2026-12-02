@@ -79,7 +79,9 @@ function conMeta(html, { title, description, canonical, image, imageAlt = '', ty
     .replace(/(<meta name="twitter:title" content=")[^"]*(")/, `$1${t}$2`)
     .replace(/(<meta name="twitter:description" content=")[^"]*(")/, `$1${d}$2`)
     .replace(/(<meta name="twitter:image" content=")[^"]*(")/, `$1${image}$2`)
-    .replace('</head>', `${alt ? `<meta property="og:image:alt" content="${alt}" />\n    <meta name="twitter:image:alt" content="${alt}" />\n  ` : ''}</head>`);
+    // La portada es el LCP en móvil: se pide desde el HTML, sin esperar a la
+    // aplicación (Core Web Vitals: LCP 2,9 s en 127 artículos, 30-nov-2026).
+    .replace('</head>', `${alt ? `<meta property="og:image:alt" content="${alt}" />\n    <meta name="twitter:image:alt" content="${alt}" />\n  ` : ''}${image && !image.endsWith('/og-edvanta.png') ? `<link rel="preload" as="image" href="${esc(image)}" fetchpriority="high" />\n  ` : ''}</head>`);
 }
 
 function conJsonLd(html, datos) {
@@ -176,6 +178,7 @@ for (const art of articulos) {
     <p>${esc(art.category)}</p>
     <h1>${esc(art.title)}</h1>
     <p>${esc(art.description)}</p>
+    ${art.image ? `<img src="${esc(art.image)}" alt="${esc(art.imageAlt || art.title)}" width="1200" height="600" fetchpriority="high" decoding="async" style="width:100%;height:auto" />` : ''}
     <p><a href="${esAutoraKarla(art) ? '/autores/karla-hernandez' : '/equipo-editorial'}">${esc(autor)}</a>${art.revisor ? ` · Revisado por ${art.revisorUrl ? `<a href="${esc(art.revisorUrl)}" rel="noopener">${esc(art.revisor)}</a>` : esc(art.revisor)}${tieneRevisionClinica(art) ? ` el ${esc(fecha(art.reviewedAt || art.reviewed_at || art.fechaRevision))}` : ' · fecha de revisión pendiente'}` : ''} · Actualizado el ${esc(fecha(art.updated || art.date))}</p>
     <div class="ed-prose">${markdownAHtml(limpiarMarkdown(md))}</div>
     ${comunidad ? `<section><h2>Grupo de apoyo de ${esc(cortoDeComunidad(comunidad))}</h2><p>Grupo de apoyo gratis por WhatsApp para ${esc(paraDeComunidad(comunidad))} y sus cuidadores.</p><p>${esc(comunidad.intro[0])}</p><ul>${comunidad.queEncuentras.map((t) => `<li>${esc(t)}</li>`).join('')}</ul><p><a href="${esc(comunidad.ruta)}">Grupo de apoyo de ${esc(cortoDeComunidad(comunidad))}</a> · <a href="${esc(comunidad.whatsapp)}">Entrar por WhatsApp</a>${comunidad.curso ? ` · <a href="${esc(comunidad.curso.ruta)}">Curso: ${esc(comunidad.curso.nombre)}</a>` : ''}${comunidad.guiaPro ? ` · <a href="${esc(comunidad.guiaPro.ruta)}">Guía: ${esc(comunidad.guiaPro.nombre)}</a>` : ''}${comunidad.guia?.publico === 'pacientes' ? ` · <a href="${esc(comunidad.guia.ruta)}">Guía para pacientes: ${esc(comunidad.guia.nombre)}</a>` : ''}</p><p>Contenido educativo. No diagnostica ni prescribe.</p></section>` : ''}

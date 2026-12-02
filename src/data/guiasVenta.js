@@ -609,10 +609,13 @@ export function datosDeGuia(guia, { canonical, sitio = 'https://edvanta.co' }) {
     url: canonical,
     seller: { '@type': 'Organization', name: marca.nombre },
   } : null;
+  // Un ebook con precio es también un producto: así Google puede mostrar su
+  // precio. Solo con portada: la ficha de comerciante exige «image» y sin
+  // ella Search Console la marcaba no válida (30-nov-2026).
+  const producto = Boolean(oferta && !curso && guia.portada);
   return {
     '@context': 'https://schema.org',
-    // Un ebook con precio es también un producto: así Google puede mostrar su precio.
-    '@type': curso ? 'Course' : (oferta ? ['Book', 'Product'] : 'Book'),
+    '@type': curso ? 'Course' : (producto ? ['Book', 'Product'] : 'Book'),
     name: guia.titulo,
     description: guia.bajada,
     inLanguage: 'es',
@@ -621,7 +624,7 @@ export function datosDeGuia(guia, { canonical, sitio = 'https://edvanta.co' }) {
     author: { '@type': 'Person', name: 'Karla Melissa Hernández Salcedo', jobTitle: 'Química Farmacéutica Clínica' },
     publisher: { '@type': 'Organization', name: 'Edvanta', url: sitio },
     ...(curso ? { provider: { '@type': 'Organization', name: marca.nombre } } : { bookFormat: 'https://schema.org/EBook' }),
-    ...(oferta && !curso ? { brand: { '@type': 'Brand', name: marca.nombre } } : {}),
+    ...(producto ? { brand: { '@type': 'Brand', name: marca.nombre } } : {}),
     ...(oferta ? { offers: oferta } : {}),
   };
 }

@@ -33,11 +33,11 @@ export default function SiteFooter() {
           <div>
             {/* El logo completo (arco + nombre), el mismo del encabezado. */}
             <img
-              src={`/img/logo-edvanta.png?v=${logoVersion}`}
+              src={`/img/logo-edvanta.webp?v=${logoVersion}`}
               alt="Edvanta"
               className="h-14 w-auto"
-              width="931"
-              height="512"
+              width="320"
+              height="176"
               loading="lazy"
             />
             <p className="mt-4 max-w-sm text-sm leading-6 text-edvanta-muted">

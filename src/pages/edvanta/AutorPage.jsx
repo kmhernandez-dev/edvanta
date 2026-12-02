@@ -37,7 +37,9 @@ export default function AutorPage() {
           name: 'Karla Melissa Hernández Salcedo | Autora y revisora clínica',
           description: 'Perfil de Karla Melissa Hernández Salcedo, química farmacéutica clínica y revisora de Edvanta.',
           inLanguage: 'es-CO',
-          dateModified: AUTORA_PERFIL.actualizado,
+          // Fecha y hora con zona (Search Console marcaba «2026-11-07» como
+          // valor de fecha y hora no válido, 30-nov-2026).
+          dateModified: `${AUTORA_PERFIL.actualizado}T00:00:00-05:00`,
           // La persona completa dentro de mainEntity (Search Console no
           // aceptaba la sola referencia @id).
           mainEntity: {
