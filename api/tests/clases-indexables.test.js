@@ -33,4 +33,8 @@ describe('cursos reescritos a mano', () => {
   it('Gestión Documental de Trámites ante el INVIMA se indexa completo (migración 197)', () => {
     expect(claseIndexable('/curso-de-gestion-documental-de-tramites-ante-el-invima/clase/tarifas-vigentes-del-invima-manual-tarifario-2026-y-uvb')).toBe(true);
   });
+  it('Desviaciones y CAPA se indexa completo (migración 199)', () => {
+    expect(claseIndexable('/curso-de-gestion-de-desviaciones-y-capa/clase/introduccion-al-curso-por-que-las-desviaciones-y-el-capa-son')).toBe(true);
+    expect(claseIndexable('/curso-de-gestion-de-desviaciones-y-capa/clase/los-5-porques')).toBe(true);
+  });
 });
