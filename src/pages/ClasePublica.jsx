@@ -72,7 +72,7 @@ function Revision({ revision = REVISION_DE_CLASES }) {
     <p className="cp-revision">
       <BadgeCheck size={17} aria-hidden="true" />
       <span>Verificada por <Link to={revision.perfil}>{revision.nombre}</Link>, {revision.profesion.toLowerCase()}</span>
-      <span className="cp-revision__fecha">· Última revisión: <time dateTime={revision.fecha}>{fechaLarga(revision.fecha)}</time></span>
+      <span className="cp-revision__fecha">· Revisada el <time dateTime={revision.fecha}>{fechaLarga(revision.fecha)}</time></span>
     </p>
   );
 }

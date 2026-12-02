@@ -274,6 +274,9 @@ export function datosDeClase(datos, { canonical, cursoUrl, inicio }) {
     breadcrumb: { '@id': `${canonical}#migas` },
     reviewedBy: personaRevisora(sitio),
     lastReviewed: REVISION_DE_CLASES.fecha,
+    // E-E-A-T (chequeo GEO/SEO, 2-dic-2026): quién publica y cuándo cambió.
+    author: { '@type': 'Organization', name: 'Edvanta', url: inicio },
+    dateModified: REVISION_DE_CLASES.fecha,
     primaryImageOfPage: imagen ? { '@type': 'ImageObject', url: imagen } : undefined,
     relatedLink: relacionadas.length ? relacionadas : undefined,
   };
@@ -381,7 +384,7 @@ export function htmlDeQueSigue(sigue, curso) {
 
 /** Verificación: quién revisó la clase y cuándo. */
 export function htmlDeRevision(revision = REVISION_DE_CLASES) {
-  return `<p class="revision">Verificada por <a href="${esc(revision.perfil)}">${esc(revision.nombre)}</a>, ${esc(revision.profesion.toLowerCase())} · Última revisión: <time datetime="${esc(revision.fecha)}">${esc(fechaLarga(revision.fecha))}</time></p>`;
+  return `<p class="revision">Verificada por <a href="${esc(revision.perfil)}">${esc(revision.nombre)}</a>, ${esc(revision.profesion.toLowerCase())} · Revisada el <time datetime="${esc(revision.fecha)}">${esc(fechaLarga(revision.fecha))}</time></p>`;
 }
 
 /** El video con su crédito: canal, YouTube y la licencia estándar de YouTube. */
