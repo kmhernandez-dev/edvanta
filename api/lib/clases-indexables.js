@@ -29,6 +29,9 @@ export const CURSOS_ESCRITOS_A_MANO = new Set([
   'curso-de-farmacoterapia-de-la-diabetes',
   'curso-de-farmacoterapia-de-la-hipertension-arterial',
   'curso-de-farmacoterapia-de-la-insuficiencia-cardiaca',
+  // 15 de sus clases mostraban el curso de alimentos; la migración 195 las
+  // restauró y la revisión del 2-dic confirmó las 38 en el sitio.
+  'curso-de-farmacoterapia-del-asma-y-la-epoc',
   // Pacientes
   'curso-de-autocuidado-de-la-tiroides',
 ]);

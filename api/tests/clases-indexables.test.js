@@ -14,11 +14,11 @@ describe('clases que se indexan (fase 1 del plan de recuperación)', () => {
 });
 
 describe('cursos revisados el 2-dic-2026', () => {
-  it('los 13 cursos sin texto de plantilla se indexan completos', () => {
+  it('los 14 cursos sin texto de plantilla se indexan completos', () => {
     expect(claseIndexable('/curso-de-buenas-practicas-de-manufactura-bpm/clase/x')).toBe(true);
     expect(claseIndexable('/curso-de-farmacoterapia-de-la-diabetes/clase/x')).toBe(true);
   });
-  it('Asma y EPOC espera a que se verifique la restauración de sus 15 clases', () => {
-    expect(claseIndexable('/curso-de-farmacoterapia-del-asma-y-la-epoc/clase/asma-de-dificil-control-vs-asma-grave-evaluacion-y-opciones')).toBe(false);
+  it('Asma y EPOC entra con sus 15 clases restauradas (migración 195)', () => {
+    expect(claseIndexable('/curso-de-farmacoterapia-del-asma-y-la-epoc/clase/asma-de-dificil-control-vs-asma-grave-evaluacion-y-opciones')).toBe(true);
   });
 });
