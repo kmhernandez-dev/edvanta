@@ -22,7 +22,7 @@ export default function WebinarsIndex() {
   const [publico, setPublico] = useState('todos');
 
   useEffect(() => updatePageSeo({
-    title: 'Webinars para químicos farmacéuticos | Edvanta',
+    title: 'Webinars de Edvanta: ciclo y próximas sesiones | Edvanta',
     description: 'Ciclo de webinars de Edvanta: farmacia clínica, calidad, regulatorio, carrera e instituciones. Fechas por confirmar e inscripción previa.',
     canonical: `${SITIO}/webinars`,
     image: `${SITIO}/img/og-edvanta.png`,

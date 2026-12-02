@@ -11,6 +11,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { DIRECCIONES_ANTIGUAS } from '../data/edvanta/direcciones';
+import { enfermedades } from '../data/enfermedades';
 import { ESCUELAS } from '../data/edvanta/escuelas';
 import { HERRAMIENTAS } from '../data/edvanta/herramientas';
 import { PRODUCTOS } from '../data/edvanta/productos';
@@ -50,6 +51,8 @@ describe('direcciones · redirecciones fijas', () => {
     for (const d of DIRECCIONES_ANTIGUAS.filter((x) => x.tipo === 'escuela')) expect(escuelas.has(d.nueva), d.nueva).toBe(true);
     const app = readFileSync(path.join(raiz, 'src', 'App.jsx'), 'utf8');
     for (const d of DIRECCIONES_ANTIGUAS.filter((x) => x.tipo === 'página')) expect(app.includes(`path="${d.nueva}"`), d.nueva).toBe(true);
+    const paginasDeEnfermedad = new Set(enfermedades.map((e) => `/enfermedades/${e.slug}`));
+    for (const d of DIRECCIONES_ANTIGUAS.filter((x) => x.tipo === 'enfermedad')) expect(paginasDeEnfermedad.has(d.nueva), d.nueva).toBe(true);
     const guias = new Set(GUIAS_VENTA.map((g) => `/guia/${g.slug}`));
     for (const d of DIRECCIONES_ANTIGUAS.filter((x) => x.tipo === 'guía')) expect(guias.has(d.nueva), d.nueva).toBe(true);
     const categorias = new Set(articulos.map((a) => `/articulos/categoria/${slugify(a.category)}`));
@@ -68,7 +71,7 @@ describe('direcciones · redirecciones fijas', () => {
 
   it('las escuelas y las páginas renombradas llevan a la nueva también dentro del sitio', () => {
     const app = readFileSync(path.join(raiz, 'src', 'App.jsx'), 'utf8');
-    expect(app).toMatch(/DIRECCIONES_ANTIGUAS\.filter\(\(d\) => d\.tipo === 'escuela' \|\| d\.tipo === 'página' \|\| d\.tipo === 'artículo'\)/);
+    expect(app).toMatch(/DIRECCIONES_ANTIGUAS\.filter\(\(d\) => d\.tipo === 'escuela' \|\| d\.tipo === 'página' \|\| d\.tipo === 'artículo' \|\| d\.tipo === 'enfermedad'\)/);
     // Ninguna escuela conserva el nombre recortado.
     for (const e of ESCUELAS) expect(e.slug.split('-').length, e.slug).toBeGreaterThan(1);
   });

@@ -93,7 +93,7 @@ for (const a of VADEMECUM_ARTICULOS_1000) {
 }
 for (const a of ESTUDIANTES_ARTICULOS_1000) coleccionDe.set(a.slug, 'articulos-estudiantes');
 for (const a of ARTICULOS_COMUNIDAD_WEBINARS) coleccionDe.set(a.slug, 'articulos-comunidades');
-const SALUD = ['/vademecum', '/medicamentos', '/salud', '/casos-clinicos', '/examenes', '/enfermedades', '/comunidades', '/contigo', '/levotiroxina', '/nutricion-tiroidea'];
+const SALUD = ['/vademecum', '/medicamentos', '/salud', '/casos-clinicos', '/examenes', '/enfermedades', '/comunidades', '/contigo'];
 const bajo = (ruta, base) => ruta === base || ruta.startsWith(`${base}/`);
 
 const grupos = {

@@ -364,8 +364,6 @@ export default function App() {
 
         {/* Enfermedades tiroideas (FST) */}
         <Route path="/enfermedades/:slug" element={<EnfermedadPage />} />
-        <Route path="/levotiroxina" element={<EnfermedadPage slug="levotiroxina" />} />
-        <Route path="/nutricion-tiroidea" element={<EnfermedadPage slug="nutricion-tiroidea" />} />
 
         {/* Aula virtual empresarial de Edvanta */}
         <Route path="/aula/*" element={<AulaApp />} />
@@ -548,7 +546,7 @@ export default function App() {
 
         {/* Escuelas y páginas que cambiaron de nombre: la vieja lleva a la
             nueva también al navegar dentro del sitio (nginx responde el 301). */}
-        {DIRECCIONES_ANTIGUAS.filter((d) => d.tipo === 'escuela' || d.tipo === 'página' || d.tipo === 'artículo').map((d) => (
+        {DIRECCIONES_ANTIGUAS.filter((d) => d.tipo === 'escuela' || d.tipo === 'página' || d.tipo === 'artículo' || d.tipo === 'enfermedad').map((d) => (
           <Route key={d.antigua} path={d.antigua} element={<RedirigeA to={d.nueva} />} />
         ))}
 

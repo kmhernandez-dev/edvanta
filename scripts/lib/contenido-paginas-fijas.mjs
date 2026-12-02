@@ -423,3 +423,16 @@ export function contenidoServicioMarketing(s) {
     seccion('Preguntas frecuentes', preguntas(s.faq)),
   ].join('');
 }
+
+/** Política editorial, revisión clínica, equipo, fuentes y metodología: el texto de src/data/edvanta/eeat.js. */
+export function contenidoEditorial(p) {
+  if (!p) return '';
+  const secciones = (p.secciones || []).map((x) => `<section><h2>${esc(x.h)}</h2>${parrafo(x.p)}${lista(x.lista)}</section>`).join('');
+  return `${parrafo(p.lead)}${secciones}`;
+}
+
+/** Privacidad, términos, reembolsos…: el texto de src/data/legal.js. */
+export function contenidoLegal(doc) {
+  if (!doc) return '';
+  return `${parrafo(doc.updated)}${(doc.sections || []).map((x) => `<section><h2>${esc(x.h)}</h2>${parrafo(x.p)}</section>`).join('')}`;
+}

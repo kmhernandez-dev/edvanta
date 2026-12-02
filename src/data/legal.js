@@ -5,7 +5,7 @@
  *  de tu país. No constituyen asesoría legal.
  * ============================================================
  */
-import { EMAIL } from '../config/links';
+import { EMAIL } from '../config/links.js';
 
 export const legalDocs = {
   privacidad: {
