@@ -1,0 +1,37 @@
+/**
+ * Referencias del Curso de Asuntos Regulatorios Farmacéuticos en Colombia.
+ * Verificadas el 2-dic-2026: enlace abierto y texto leído en la fuente.
+ */
+export const R = {
+  ley9: { cita: 'Congreso de la República. Ley 9 de 1979, por la cual se dictan medidas sanitarias (Código Sanitario Nacional).', url: 'https://normograma.invima.gov.co/compilacion/docs/ley_0009_1979.htm' },
+  ley1751: { cita: 'Congreso de la República. Ley Estatutaria 1751 de 2015, que regula el derecho fundamental a la salud (art. 23, Política Farmacéutica Nacional).', url: 'https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=60733' },
+  ley212: { cita: 'Congreso de la República. Ley 212 de 1995, por la cual se reglamenta la profesión de químico farmacéutico.', url: 'https://normograma.invima.gov.co/compilacion/docs/ley_0212_1995.htm' },
+  ley1438: { cita: 'Congreso de la República. Ley 1438 de 2011 (art. 87, Comisión Nacional de Precios de Medicamentos y Dispositivos Médicos; art. 132, sanciones).', url: 'https://normograma.invima.gov.co/compilacion/docs/ley_1438_2011.htm' },
+  decreto677: { cita: 'Ministerio de Salud. Decreto 677 de 1995: régimen de registros sanitarios de medicamentos.', url: 'https://normograma.invima.gov.co/compilacion/docs/decreto_0677_1995.htm' },
+  decreto780: { cita: 'Ministerio de Salud y Protección Social. Decreto 780 de 2016, Decreto Único Reglamentario del Sector Salud y Protección Social.', url: 'https://normograma.invima.gov.co/compilacion/docs/decreto_0780_2016.htm' },
+  decreto2078: { cita: 'Presidencia de la República. Decreto 2078 de 2012: estructura y funciones del INVIMA.', url: 'https://normograma.invima.gov.co/compilacion/docs/decreto_2078_2012.htm' },
+  decreto334: { cita: 'Ministerio de Salud y Protección Social. Decreto 334 de 2022 (con las modificaciones de los decretos 322 y 1474 de 2023).', url: 'https://normograma.invima.gov.co/compilacion/docs/decreto_0334_2022.htm' },
+  decreto1474: { cita: 'Ministerio de Salud y Protección Social. Decreto 1474 del 8 de septiembre de 2023 (vigencia indefinida de los registros de medicamentos).', url: 'https://normograma.invima.gov.co/compilacion/docs/decreto_1474_2023.htm' },
+  decreto1782: { cita: 'Ministerio de Salud y Protección Social. Decreto 1782 de 2014: evaluaciones farmacológica y farmacéutica de los medicamentos biológicos.', url: 'https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_1782_2014.htm' },
+  decreto1156: { cita: 'Ministerio de Salud y Protección Social. Decreto 1156 de 2018: registro sanitario de productos fitoterapéuticos.', url: 'https://normograma.invima.gov.co/compilacion/docs/decreto_1156_2018.htm' },
+  decreto3554: { cita: 'Ministerio de la Protección Social. Decreto 3554 de 2004: régimen de registro sanitario de medicamentos homeopáticos.', url: 'https://normograma.invima.gov.co/compilacion/docs/decreto_3554_2004.htm' },
+  decreto3249: { cita: 'Ministerio de la Protección Social. Decreto 3249 de 2006: suplementos dietarios.', url: 'https://normograma.invima.gov.co/compilacion/docs/decreto_3249_2006.htm' },
+  decreto4725: { cita: 'Ministerio de la Protección Social. Decreto 4725 de 2005: registros sanitarios, permiso de comercialización y vigilancia de dispositivos médicos.', url: 'https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_4725_2005.htm' },
+  decision833: { cita: 'Comunidad Andina. Decisión 833 de 2018: armonización de legislaciones en materia de productos cosméticos (vigente desde el 1 de marzo de 2021).', url: 'https://normograma.invima.gov.co/compilacion/docs/decision_comisioncandina_dec833.htm' },
+  decreto481: { cita: 'Ministerio de la Protección Social. Decreto 481 de 2004: oferta de medicamentos vitales no disponibles.', url: 'https://normograma.invima.gov.co/compilacion/docs/decreto_0481_2004.htm' },
+  res1896: { cita: 'Ministerio de Salud y Protección Social. Resolución 1896 del 23 de noviembre de 2023: información no publicitaria, promoción, publicidad y comercialización de medicamentos y fitoterapéuticos.', url: 'https://normograma.invima.gov.co/compilacion/docs/resolucion_minsaludps_1896_2023.htm' },
+  circular18: { cita: 'Comisión Nacional de Precios de Medicamentos y Dispositivos Médicos. Circular 18 del 13 de marzo de 2024: metodología del régimen de control directo de precios.', url: 'https://normograma.invima.gov.co/normograma/compilacion/docs/circular_cnpmd_0018_2024.htm' },
+  circular16: { cita: 'Comisión Nacional de Precios de Medicamentos y Dispositivos Médicos. Circular 16 de 2023: metodología para la fijación del precio de los medicamentos nuevos.', url: 'https://normograma.invima.gov.co/normograma/compilacion/docs/circular_cnpmd_0016_2023.htm' },
+  res15321: { cita: 'INVIMA. Resolución 2024015321 del 8 de abril de 2024: reportes de eventos adversos y programas de farmacovigilancia de titulares y fabricantes (vigente desde el 1 de marzo de 2025).', url: 'https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_invima_15321_2024.htm' },
+  farmacovigilancia: { cita: 'INVIMA. Vigilancia de medicamentos: Programa y Red Nacional de Farmacovigilancia.', url: 'https://www.invima.gov.co/productos-vigilados/medicamentos-y-productos-biologicos/vigilancia-sqb' },
+  cooperacion: { cita: 'INVIMA. Cooperación internacional (ARN de referencia regional nivel IV de la OPS, ICH y acuerdos entre ARNr).', url: 'https://invima.gov.co/el-instituto/cooperacion-internacional' },
+  ich: { cita: 'ICH. Members and observers.', url: 'https://www.ich.org/page/members-observers' },
+  pics: { cita: 'PIC/S. Members.', url: 'https://picscheme.org/en/members' },
+  reliance: { cita: 'OPS/OMS. Principios para una efectiva utilización de decisiones de autoridades regulatorias de otras jurisdicciones (reliance). 2022.', url: 'https://paho.org/sites/default/files/pandrh-maria-luz-pombo-principios-de-reliance_0.pdf' },
+  transformacion: { cita: 'INVIMA. El Invima lidera la transformación regulatoria en el XIII Congreso Nacional de Ciencias Farmacéuticas. 19 de agosto de 2025.', url: 'https://www.invima.gov.co/blog/sala-de-prensa-13/el-invima-lidera-la-transformacion-regulatoria-en-el-xiii-congreso-nacional-de-ciencias-farmaceutica-157' },
+  salaFitoterapeuticos: { cita: 'INVIMA. Sala Especializada de Productos Fitoterapéuticos y Suplementos Dietarios de la Comisión Revisora: formatos, listados y actas.', url: 'https://www.invima.gov.co/productos-vigilados/medicamentos-y-productos-biologicos/sala-especializada-fitoterapicos-homeopaticos-suplementos' },
+  salaMedicamentos: { cita: 'INVIMA. Sala Especializada de Medicamentos de Síntesis Química y Biológica de la Comisión Revisora.', url: 'https://www.invima.gov.co/productos-vigilados/medicamentos-y-productos-biologicos/sala-especializada-medicamentos-sintesis' },
+  normograma: { cita: 'INVIMA. Compilación jurídica (normograma).', url: 'https://normograma.invima.gov.co/' },
+  consultaRegistros: { cita: 'INVIMA. Consulta de registros sanitarios.', url: 'https://www.invima.gov.co/consulta-registros-sanitarios' },
+  guiaOficinaVirtual: { cita: 'INVIMA. Guía orientadora: nuevas funcionalidades de la Oficina Virtual (julio de 2026).', url: 'https://www.invima.gov.co/biblioteca/preview/145164' },
+};
