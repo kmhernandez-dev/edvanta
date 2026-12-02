@@ -9,6 +9,16 @@ describe('clases que se indexan (fase 1 del plan de recuperación)', () => {
   it('las de plantilla solo si Google ya las mostraba', () => {
     const conImpresiones = [...CLASES_CON_IMPRESIONES][0];
     expect(claseIndexable(conImpresiones)).toBe(true);
-    expect(claseIndexable('/curso-de-autocuidado-de-la-tiroides/clase/una-clase-sin-impresiones')).toBe(false);
+    expect(claseIndexable('/curso-de-psicofarmacologia/clase/una-clase-sin-impresiones')).toBe(false);
+  });
+});
+
+describe('cursos revisados el 2-dic-2026', () => {
+  it('los 13 cursos sin texto de plantilla se indexan completos', () => {
+    expect(claseIndexable('/curso-de-buenas-practicas-de-manufactura-bpm/clase/x')).toBe(true);
+    expect(claseIndexable('/curso-de-farmacoterapia-de-la-diabetes/clase/x')).toBe(true);
+  });
+  it('Asma y EPOC espera a que se verifique la restauración de sus 15 clases', () => {
+    expect(claseIndexable('/curso-de-farmacoterapia-del-asma-y-la-epoc/clase/asma-de-dificil-control-vs-asma-grave-evaluacion-y-opciones')).toBe(false);
   });
 });

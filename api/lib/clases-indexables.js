@@ -6,10 +6,31 @@
 // siguen abiertas para quien estudia, pero con «noindex, follow» y fuera del
 // sitemap hasta reescribirlas a mano. Una clase reescrita se suma aquí.
 
-/** Cursos con todas sus clases escritas a mano (c949da8, a01b452). */
+/**
+ * Cursos con todas sus clases escritas a mano (contenido/experiencias).
+ * Revisión del 2-dic-2026 sobre el sitio publicado: ninguna de sus clases
+ * lleva texto de plantilla (scripts/lib/experiencias-automaticas.mjs) y el
+ * texto que se ve coincide con los archivos escritos. Un curso entra aquí
+ * solo cuando todas sus clases pasan esa revisión.
+ */
 export const CURSOS_ESCRITOS_A_MANO = new Set([
+  // Línea de calidad
   'curso-de-gestion-de-calidad-farmaceutica',
   'curso-de-auditoria-de-calidad-farmaceutica',
+  'curso-de-buenas-practicas-de-manufactura-bpm',
+  'curso-de-control-de-calidad-de-medicamentos',
+  'curso-de-validaciones-y-calificaciones',
+  // Farmacología
+  'curso-de-farmacologia-cardiovascular',
+  'curso-de-farmacologia-endocrina',
+  'curso-de-farmacologia-respiratoria',
+  'curso-de-farmacologia-del-sistema-nervioso-central',
+  // Farmacoterapia
+  'curso-de-farmacoterapia-de-la-diabetes',
+  'curso-de-farmacoterapia-de-la-hipertension-arterial',
+  'curso-de-farmacoterapia-de-la-insuficiencia-cardiaca',
+  // Pacientes
+  'curso-de-autocuidado-de-la-tiroides',
 ]);
 
 /** Clases de plantilla que Google ya mostraba (GSC, 3 meses al 2-dic-2026). */
