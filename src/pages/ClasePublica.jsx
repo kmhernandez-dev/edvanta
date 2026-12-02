@@ -257,7 +257,7 @@ export default function ClasePublica() {
                 <p className="cp-eyebrow"><BookOpenCheck size={15} aria-hidden="true" /> Clase abierta · {d.clase.unidad}</p>
                 <h1 className="cp-titulo">{d.clase.titulo}</h1>
                 <p className="cp-sub">Clase {d.numero} de {d.total} clases abiertas del <Link to={`/${d.curso.slug}`}>{d.curso.nombre}</Link>.</p>
-                <Revision revision={d.revision || REVISION_DE_CLASES} />
+                {(d.revision === undefined ? REVISION_DE_CLASES : d.revision) && <Revision revision={d.revision || REVISION_DE_CLASES} />}
                 <div className="cp-acciones">
                   {conCertificado ? (
                     <>

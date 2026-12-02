@@ -27,7 +27,7 @@
 import { nombreDeCurso, resolverSlug } from './slugs-publicos.js';
 import { caracteresDeExperiencia, faqDeExperiencia, htmlDeExperiencia, textoDeExperiencia } from './experiencia.js';
 import { videosDeClase } from './videos-youtube.js';
-import { REVISION_DE_CLASES, fechaLarga, personaRevisora } from './revision-de-clases.js';
+import { REVISION_DE_CLASES, fechaDelTexto, fechaLarga, personaRevisora, revisionDeCurso } from './revision-de-clases.js';
 import { htmlDeLecturasDeClase, lecturasDeClase, urlsAbsolutas } from './enlaces-de-salud.js';
 import { busquedasDeClase } from './keywords-clases.js';
 
@@ -132,7 +132,8 @@ export async function clasePublica(db, slugCurso, slugClase) {
     clase: clases[i],
     numero: i + 1,
     total: clases.length,
-    revision: REVISION_DE_CLASES,
+    revision: revisionDeCurso(vigente),
+    modificada: fechaDelTexto(vigente),
     anterior: clases[i - 1] ? { titulo: clases[i - 1].titulo, ruta: rutaDeClase(vigente, clases[i - 1].slug) } : null,
     siguiente: clases[i + 1] ? { titulo: clases[i + 1].titulo, ruta: rutaDeClase(vigente, clases[i + 1].slug) } : null,
     indice: clases.map((c) => ({ titulo: c.titulo, unidad: c.unidad, ruta: rutaDeClase(vigente, c.slug) })),
@@ -262,6 +263,8 @@ export function datosDeClase(datos, { canonical, cursoUrl, inicio }) {
   const imagen = imagenDeClase(datos, inicio);
   const { vademecum, articulos } = lecturasDe(datos);
   const relacionadas = urlsAbsolutas([...vademecum, ...articulos], sitio);
+  // Sin revisión vigente no se declara quién la revisó.
+  const revision = datos.revision === undefined ? REVISION_DE_CLASES : datos.revision;
   const pagina = {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
@@ -272,11 +275,10 @@ export function datosDeClase(datos, { canonical, cursoUrl, inicio }) {
     inLanguage: 'es-CO',
     mainEntity: { '@id': `${canonical}#clase` },
     breadcrumb: { '@id': `${canonical}#migas` },
-    reviewedBy: personaRevisora(sitio),
-    lastReviewed: REVISION_DE_CLASES.fecha,
+    ...(revision ? { reviewedBy: personaRevisora(sitio), lastReviewed: revision.fecha } : {}),
     // E-E-A-T (chequeo GEO/SEO, 2-dic-2026): quién publica y cuándo cambió.
     author: { '@type': 'Organization', name: 'Edvanta', url: inicio },
-    dateModified: REVISION_DE_CLASES.fecha,
+    dateModified: datos.modificada || REVISION_DE_CLASES.fecha,
     primaryImageOfPage: imagen ? { '@type': 'ImageObject', url: imagen } : undefined,
     relatedLink: relacionadas.length ? relacionadas : undefined,
   };
@@ -384,6 +386,7 @@ export function htmlDeQueSigue(sigue, curso) {
 
 /** Verificación: quién revisó la clase y cuándo. */
 export function htmlDeRevision(revision = REVISION_DE_CLASES) {
+  if (!revision) return '';
   return `<p class="revision">Verificada por <a href="${esc(revision.perfil)}">${esc(revision.nombre)}</a>, ${esc(revision.profesion.toLowerCase())} · Revisada el <time datetime="${esc(revision.fecha)}">${esc(fechaLarga(revision.fecha))}</time></p>`;
 }
 

@@ -32,7 +32,7 @@ describe('hallazgos GEO/SEO de las plantillas', () => {
     }
     const fuente = leer('api', 'lib', 'clase-publica.js');
     expect(fuente).toMatch(/author: \{ '@type': 'Organization', name: 'Edvanta', url: inicio \}/);
-    expect(fuente).toMatch(/dateModified: REVISION_DE_CLASES\.fecha/);
+    expect(fuente).toMatch(/dateModified: datos\.modificada \|\| REVISION_DE_CLASES\.fecha/);
     if (pagina) expect(pagina).toMatchObject({ dateModified: expect.any(String), author: { name: 'Edvanta' } });
     expect(htmlDeRevision()).toMatch(/Revisada el <time datetime="\d{4}-\d{2}-\d{2}">/);
   });
