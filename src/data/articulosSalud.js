@@ -228,9 +228,9 @@ export const articulosSalud = [
 
   // ─── Asuntos regulatorios ──────────────────────────────────
   a('como-consultar-registro-sanitario-invima', 'contigo', 'Asuntos regulatorios',
-    'Cómo consultar el registro sanitario INVIMA de un medicamento o suplemento',
-    'Paso a paso para verificar en el INVIMA si un medicamento, suplemento o producto natural tiene registro sanitario vigente, y qué hacer si no lo tiene.',
-    '5 min', { image: '/img/escuelas/regulatorios.webp' }),
+    'Cómo consultar el registro sanitario INVIMA de un medicamento, alimento o suplemento',
+    'Paso a paso, con capturas del portal oficial, para verificar en el INVIMA si un medicamento, alimento o suplemento tiene registro sanitario vigente y qué hacer si no lo tiene.',
+    '8 min', { image: '/img/escuelas/regulatorios.webp', updated: '2026-12-01' }),
   a('medicamentos-genericos-vs-de-marca', 'contigo', 'Asuntos regulatorios',
     'Medicamentos genéricos vs. de marca: ¿son iguales?',
     'Qué es un medicamento genérico, qué garantiza la bioequivalencia, qué exige la norma colombiana y cuándo vale la pena consultar antes de cambiar de marca.',

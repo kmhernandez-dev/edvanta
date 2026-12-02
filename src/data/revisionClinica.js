@@ -77,7 +77,6 @@ const REVISADOS_POR_KARLA_2026_11_09 = [
   'como-acompanar-a-alguien-sin-tiroides',
   'como-bajar-de-peso-de-forma-saludable',
   'como-comprar-guias-feliz-sin-tiroides',
-  'como-consultar-registro-sanitario-invima',
   'como-evaluar-consejos-de-alimentacion-para-hashimoto',
   'como-guardar-levotiroxina',
   'como-reportar-efecto-adverso-medicamento',
@@ -563,6 +562,19 @@ const GUIAS_REVISADAS_POR_KARLA_2026_11_22 = [
   'esclerosis-multiple-sintomas-tratamiento-y-medicamentos', 'hemofilia-sintomas-tratamiento-y-medicamentos',
 ];
 
+/**
+ * 1 de diciembre de 2026: artículo reescrito en el lote 1 del workflow
+ * /edvanta-articulos (capturas del portal del INVIMA, vigencia indefinida de
+ * los registros de medicamentos por el Decreto 1474 de 2023, NSA/PSA/RSA de
+ * la Resolución 2674 de 2013). Se le presentaron a Karla las afirmaciones
+ * legales con su fuente y respondió por escrito «Sí, publícalo».
+ */
+const KARLA_2026_12_01 = { ...KARLA_2026_11_09, reviewedAt: '2026-12-01' };
+
+const REVISADOS_POR_KARLA_2026_12_01 = [
+  'como-consultar-registro-sanitario-invima',
+];
+
 export const REVISION_CLINICA = Object.fromEntries([
   ...REVISADOS_POR_KARLA_2026_11_09.map((slug) => [slug, KARLA_2026_11_09]),
   ...REVISADOS_POR_KARLA_2026_11_12.map((slug) => [slug, KARLA_2026_11_12]),
@@ -573,6 +585,7 @@ export const REVISION_CLINICA = Object.fromEntries([
   ...REVISADOS_POR_KARLA_2026_11_20.map((slug) => [slug, KARLA_2026_11_20]),
   ...REVISADOS_POR_KARLA_2026_11_21.map((slug) => [slug, KARLA_REVISORA_2026_11_21]),
   ...GUIAS_REVISADAS_POR_KARLA_2026_11_22.map((slug) => [slug, KARLA_REVISORA_2026_11_22]),
+  ...REVISADOS_POR_KARLA_2026_12_01.map((slug) => [slug, KARLA_2026_12_01]),
 ]);
 
 /**
