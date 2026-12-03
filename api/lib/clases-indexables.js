@@ -39,6 +39,7 @@ export const CURSOS_ESCRITOS_A_MANO = new Set([
   'curso-de-gestion-documental-de-tramites-ante-el-invima', // migración 197; 34 clases verificadas
   'curso-de-asuntos-regulatorios-farmaceuticos-en-colombia', // migración 198; 33 clases verificadas
   'curso-de-gestion-de-desviaciones-y-capa', // migración 199; 35 clases verificadas
+  'curso-de-buenas-practicas-de-laboratorio-bpl', // migración 201; 35 clases verificadas
 ]);
 
 /** Clases de plantilla que Google ya mostraba (GSC, 3 meses al 2-dic-2026). */

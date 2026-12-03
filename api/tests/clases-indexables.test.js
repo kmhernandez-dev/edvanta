@@ -37,4 +37,8 @@ describe('cursos reescritos a mano', () => {
     expect(claseIndexable('/curso-de-gestion-de-desviaciones-y-capa/clase/introduccion-al-curso-por-que-las-desviaciones-y-el-capa-son')).toBe(true);
     expect(claseIndexable('/curso-de-gestion-de-desviaciones-y-capa/clase/los-5-porques')).toBe(true);
   });
+  it('Buenas Prácticas de Laboratorio se indexa completo (migración 201)', () => {
+    expect(claseIndexable('/curso-de-buenas-practicas-de-laboratorio-bpl/clase/calificacion-de-equipos-dq-iq-oq-y-pq')).toBe(true);
+    expect(claseIndexable('/curso-de-buenas-practicas-de-laboratorio-bpl/clase/clasificacion-de-no-conformidades-basada-en-riesgo')).toBe(true);
+  });
 });
