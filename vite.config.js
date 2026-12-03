@@ -1,10 +1,11 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
+import { jsDespuesDePintar } from './scripts/lib/js-despues-de-pintar.mjs'
 
 // Lee el puerto desde la variable de entorno PORT (usado por el panel de preview)
 // o usa 5173 por defecto en desarrollo local
 export default defineConfig({
-  plugins: [react()],
+  plugins: [react(), jsDespuesDePintar()],
   server: {
     port: parseInt(process.env.PORT) || 5173,
     strictPort: false,

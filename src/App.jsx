@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect } from 'react';
+import { lazy, Suspense, useEffect, useState } from 'react';
 import { Routes, Route, Navigate, useLocation } from 'react-router-dom';
 
 const BibliotecaHome = lazy(() => import('./pages/BibliotecaHome'));
@@ -133,6 +133,12 @@ const BrasilArtigo = lazy(() => import('./pages/brasil/BrasilPaginas').then((mod
 const BrasilProduto = lazy(() => import('./pages/brasil/BrasilPaginas').then((module) => ({ default: module.BrasilProduto })));
 
 function RouteFallback() {
+  // En la primera carga, el texto que ya traía la página se queda a la vista
+  // hasta que el contenido esté listo (main.jsx lo guardó). Al navegar dentro
+  // del sitio ya no hay texto guardado y se ve el aviso de carga.
+  const [inicial] = useState(() => (typeof window !== 'undefined' ? window.__EDVANTA_HTML_INICIAL__ || null : null));
+  useEffect(() => { window.__EDVANTA_HTML_INICIAL__ = null; }, []);
+  if (inicial) return <div dangerouslySetInnerHTML={{ __html: inicial }} />;
   return (
     <div className="flex min-h-screen items-center justify-center bg-edvanta-bg text-sm font-semibold text-slate-600">
       Cargando contenido...
