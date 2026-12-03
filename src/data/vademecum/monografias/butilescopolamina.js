@@ -5,6 +5,7 @@ import { CURSOS, GUIAS } from '../lib/ofertas.js';
 /** Butilescopolamina (hioscina). Verificada el 16-nov-2026 y actualizada el 2-dic-2026: ficha técnica de CIMA (Buscapina 10 mg, revisada en octubre de 2026) y CUM del INVIMA (20 registros con ATC A03BB01 y 15 con A03DB04). */
 export default crearMonografia({
   slug: 'butilescopolamina',
+  actualizado: '2026-12-03',
   nombre: 'Butilescopolamina (hioscina)',
   titulo: 'Butilescopolamina (hioscina): farmacología y atención farmacéutica',
   grupo: 'medicamentos-para-el-aparato-digestivo',

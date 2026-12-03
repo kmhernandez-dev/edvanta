@@ -16,7 +16,7 @@ Ajustado al plan de recuperación: 6 mejoras y ninguna página nueva. Regente de
 | 2 | `/articulos/buscapina-para-que-sirve` | Publicado el 3-dic con la revisión de Karla: 1.856 palabras, 100 % de sus keywords; corrige «Compositum con metamizol» (el CUM dice paracetamol) y actualiza dipirona y la monografía con la ficha AEMPS de octubre de 2026 |
 | 3 | `/articulos/cefalexina-para-que-sirve` | Pendiente: pasa el control de calidad y sigue en posición ~50; comparar con la SERP |
 | 4 | `/articulos/diclofenaco-para-que-sirve` | Pendiente |
-| 5 | `/articulos/funciones-auxiliar-de-farmacia` | Pendiente: absorber las keywords de «auxiliar de farmacia» (grupo #7 del backlog) en vez de crear otra página |
+| 5 | `/articulos/funciones-auxiliar-de-farmacia` | Publicado el 3-dic con la revisión de Karla: 1.800 palabras, 99 % de las keywords de auxiliar y empleo (grupos #43, #7 y #4); corrige que el dispensador pueda recomendar medicamentos (Decreto 2200, art. 20) |
 | 6 | `/articulos/amoxicilina-para-que-sirve` | Pendiente |
 
 ## Publicados
@@ -24,8 +24,11 @@ Ajustado al plan de recuperación: 6 mejoras y ninguna página nueva. Regente de
 | Fecha | Lote | URL | Acción | Commit | Keywords objetivo | Posición antes | +14 días | +28 días |
 |---|---|---|---|---|---|---|---|---|
 | 2026-12-01 | 1 | `/articulos/como-consultar-registro-sanitario-invima` | mejorar | dcc3463 | invima registro sanitario, registro sanitario invima, consultar registro sanitario (62 keywords, 51.410 búsquedas/mes) | 15-18 (CSV del 29-nov); 8,5 el 14-21-nov (GSC) | | |
-| 2026-12-03 | 1 | `/articulos/buscapina-para-que-sirve` | mejorar y corregir (con dipirona y `/vademecum/butilescopolamina`) | «Artículos lote 1: buscapina» (ver `git log`) | buscapina para desinflamar, componentes de la buscapina, buscapina compuesta que contiene (14 keywords, 4.000 búsquedas/mes) | 18-80 (CSV del 29-nov); 23,2 el 14-21-nov (GSC) | | |
+| 2026-12-03 | 1 | `/articulos/buscapina-para-que-sirve` | mejorar y corregir (con dipirona y `/vademecum/butilescopolamina`) | d2ba18c | buscapina para desinflamar, componentes de la buscapina, buscapina compuesta que contiene (14 keywords, 4.000 búsquedas/mes) | 18-80 (CSV del 29-nov); 23,2 el 14-21-nov (GSC) | | |
+| 2026-12-03 | 1 | `/articulos/funciones-auxiliar-de-farmacia` | mejorar (absorbe «auxiliar de farmacia» y empleo) | «Artículos lote 1: auxiliar de farmacia» (ver `git log`) | auxiliar de farmacia, funciones del auxiliar de farmacia, empleo y vacantes (58 keywords, 23.230 búsquedas/mes) | 86-97 (CSV del 29-nov, «auxiliar de servicios farmacéuticos»); 10,0 el 14-21-nov (GSC) | | |
 
 Publicación del 1-dic (push a las 01:05 UTC del 2-dic): en vivo con el texto nuevo; IndexNow HTTP 200; indexación pedida en Search Console; medir el 15-dic y el 29-dic.
+
+Publicación del 3-dic (d2ba18c): buscapina, dipirona y la monografía verificadas en producción; IndexNow HTTP 200 (3 URL); indexación pedida en Search Console para buscapina y `/vademecum/butilescopolamina` (Google todavía no conocía la monografía). Medir el 17-dic y el 31-dic. Va con el próximo envío: `actualizado: '2026-12-03'` en la monografía (su fecha seguía en 16-nov).
 
 **Trampa de Cloudflare:** las imágenes nuevas se pidieron mientras el despliegue cambiaba de contenedor y Cloudflare guardó el 404 unos minutos (el origen sí las servía: con `?v=…` daban 200). No pidas imágenes nuevas hasta confirmar que el despliegue terminó (`ssh edvanta status` en «finished» y `started_at` de `/api/health` posterior al push).

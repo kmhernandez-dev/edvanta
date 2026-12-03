@@ -21,6 +21,8 @@
  * ============================================================
  */
 
+import { LINKEDIN_URL } from '../config/links.js';
+
 const DIR = '/articulos/articulos_edvanta/salud';
 const HOY = '2026-10-26';
 
@@ -256,9 +258,18 @@ export const articulosSalud = [
 
   // ─── Farmacia y profesión ──────────────────────────────────
   a('funciones-auxiliar-de-farmacia', 'edvanta', 'Farmacia y profesión',
-    'Funciones del auxiliar de farmacia en Colombia: lo que hace y lo que no',
-    'Qué hace un auxiliar de farmacia en droguerías y hospitales, qué tareas le corresponden al regente o al químico farmacéutico y qué normas aplican.',
-    '6 min', { image: '/img/fotos/servicio-farmaceutico-recepcion.webp' }),
+    'Auxiliar de farmacia en Colombia: funciones, estudio, ReTHUS y empleo',
+    'Qué hace un auxiliar de farmacia, qué puede y qué no según la norma colombiana, cómo estudiar, inscribirse en el ReTHUS y dónde buscar vacantes.',
+    '8 min', {
+      image: '/img/fotos/servicio-farmaceutico-recepcion.webp',
+      updated: '2026-12-03',
+      // Artículo profesional (no entra en revisionClinica.js, que es solo para
+      // contenido de salud): Karla aprobó por escrito las afirmaciones legales
+      // con su fuente («Sí, publícala», 3-dic-2026).
+      revisor: 'Karla Hernández, Química Farmacéutica',
+      revisorUrl: LINKEDIN_URL,
+      reviewedAt: '2026-12-03',
+    }),
   a('cadena-de-frio-medicamentos', 'edvanta', 'Farmacia y profesión',
     'Cadena de frío de medicamentos: temperaturas, registros y qué hacer si se rompe',
     'Cómo mantener la cadena de frío entre 2 y 8 °C en farmacias y en casa, qué registrar, qué es una excursión de temperatura y cómo actuar.',

@@ -101,9 +101,12 @@ function keywordsDelBacklog(slug) {
   const archivo = path.join(RAIZ, 'seo', 'articulos', 'backlog.json');
   if (!existsSync(archivo)) return { grupo: null, keywords: [] };
   const { grupos } = JSON.parse(readFileSync(archivo, 'utf8'));
-  let grupo = ARGS.grupo ? grupos.find((g) => String(g.rank) === String(ARGS.grupo)) : null;
-  grupo ||= grupos.find((g) => g.destino === `/articulos/${slug}` || g.slugPropuesto === slug);
-  return { grupo, keywords: grupo ? grupo.keywords : [] };
+  // --grupo=43,7 junta varios grupos cuando una página absorbe las keywords de otra.
+  const pedidos = ARGS.grupo ? String(ARGS.grupo).split(',').map((r) => r.trim()) : [];
+  let elegidos = pedidos.map((r) => grupos.find((g) => String(g.rank) === r)).filter(Boolean);
+  if (!elegidos.length) elegidos = grupos.filter((g) => g.destino === `/articulos/${slug}` || g.slugPropuesto === slug).slice(0, 1);
+  const keywords = elegidos.flatMap((g) => g.keywords).sort((x, y) => y.volumen - x.volumen);
+  return { grupo: elegidos.length ? { rank: elegidos.map((g) => g.rank).join(', #') } : null, keywords };
 }
 
 function analizar(md) {
