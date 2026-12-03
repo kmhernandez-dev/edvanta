@@ -13,7 +13,7 @@ Ajustado al plan de recuperación: 6 mejoras y ninguna página nueva. Regente de
 | # | Página | Estado |
 |---|---|---|
 | 1 | `/articulos/como-consultar-registro-sanitario-invima` | Publicado el 1-dic (1.888 palabras, 3 capturas del portal, revisión de Karla del 1-dic) |
-| 2 | `/articulos/buscapina-para-que-sirve` | En curso: cubre el 27 % de sus keywords; composición por producto sacada del CUM (datos.gov.co) |
+| 2 | `/articulos/buscapina-para-que-sirve` | Publicado el 3-dic con la revisión de Karla: 1.856 palabras, 100 % de sus keywords; corrige «Compositum con metamizol» (el CUM dice paracetamol) y actualiza dipirona y la monografía con la ficha AEMPS de octubre de 2026 |
 | 3 | `/articulos/cefalexina-para-que-sirve` | Pendiente: pasa el control de calidad y sigue en posición ~50; comparar con la SERP |
 | 4 | `/articulos/diclofenaco-para-que-sirve` | Pendiente |
 | 5 | `/articulos/funciones-auxiliar-de-farmacia` | Pendiente: absorber las keywords de «auxiliar de farmacia» (grupo #7 del backlog) en vez de crear otra página |
@@ -23,4 +23,9 @@ Ajustado al plan de recuperación: 6 mejoras y ninguna página nueva. Regente de
 
 | Fecha | Lote | URL | Acción | Commit | Keywords objetivo | Posición antes | +14 días | +28 días |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-01 | 1 | `/articulos/como-consultar-registro-sanitario-invima` | mejorar | «Artículos lote 1» (ver `git log`) | invima registro sanitario, registro sanitario invima, consultar registro sanitario (62 keywords, 51.410 búsquedas/mes) | 15-18 (CSV del 29-nov); 8,5 el 14-21-nov (GSC) | | |
+| 2026-12-01 | 1 | `/articulos/como-consultar-registro-sanitario-invima` | mejorar | dcc3463 | invima registro sanitario, registro sanitario invima, consultar registro sanitario (62 keywords, 51.410 búsquedas/mes) | 15-18 (CSV del 29-nov); 8,5 el 14-21-nov (GSC) | | |
+| 2026-12-03 | 1 | `/articulos/buscapina-para-que-sirve` | mejorar y corregir (con dipirona y `/vademecum/butilescopolamina`) | «Artículos lote 1: buscapina» (ver `git log`) | buscapina para desinflamar, componentes de la buscapina, buscapina compuesta que contiene (14 keywords, 4.000 búsquedas/mes) | 18-80 (CSV del 29-nov); 23,2 el 14-21-nov (GSC) | | |
+
+Publicación del 1-dic (push a las 01:05 UTC del 2-dic): en vivo con el texto nuevo; IndexNow HTTP 200; indexación pedida en Search Console; medir el 15-dic y el 29-dic.
+
+**Trampa de Cloudflare:** las imágenes nuevas se pidieron mientras el despliegue cambiaba de contenedor y Cloudflare guardó el 404 unos minutos (el origen sí las servía: con `?v=…` daban 200). No pidas imágenes nuevas hasta confirmar que el despliegue terminó (`ssh edvanta status` en «finished» y `started_at` de `/api/health` posterior al push).
