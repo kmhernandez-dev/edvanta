@@ -19,6 +19,7 @@ import {
   FileCheck2, Flag, ImageIcon, Lightbulb, ListChecks, Map as MapIcon, Network, RotateCcw, Shuffle,
   Sparkles, Target, TriangleAlert, Workflow, XCircle,
 } from 'lucide-react';
+import { opcionesEnOrden } from '../../../api/lib/orden-de-opciones.js';
 import { iconoDe } from './iconos';
 import './experiencia.css';
 
@@ -243,14 +244,15 @@ function MapaDeProceso({ proceso, onPracticado }) {
 
 function Caso({ caso, onRespondido }) {
   const [elegida, setElegida] = useState(null);
-  const correcta = caso.opciones.findIndex((o) => o.correcta);
+  const opciones = useMemo(() => opcionesEnOrden(caso), [caso]);
+  const correcta = opciones.findIndex((o) => o.correcta);
   const responder = (i) => { setElegida(i); onRespondido?.(); };
   return (
     <div className="exp-caso">
       <p className="exp-parrafo"><Rico>{caso.contexto}</Rico></p>
       <p className="exp-caso__pregunta"><CircleHelp size={18} aria-hidden="true" /><span><Rico>{caso.pregunta}</Rico></span></p>
       <ul className="exp-caso__opciones">
-        {caso.opciones.map((o, i) => {
+        {opciones.map((o, i) => {
           const estado = elegida === null ? '' : i === correcta ? 'is-correcta' : i === elegida ? 'is-incorrecta' : 'is-atenuada';
           return (
             <li key={o.texto}>
@@ -267,8 +269,8 @@ function Caso({ caso, onRespondido }) {
       {elegida !== null && (
         <div className={`exp-retro ${elegida === correcta ? 'is-bien' : 'is-mal'}`} role="status">
           <p className="exp-retro__titulo">{elegida === correcta ? 'Buena decisión' : 'Revisemos esta decisión'}</p>
-          <p><Rico>{caso.opciones[elegida].retro}</Rico></p>
-          {elegida !== correcta && <p><strong>La mejor opción es la {String.fromCharCode(65 + correcta)}:</strong> <Rico>{caso.opciones[correcta].retro}</Rico></p>}
+          <p><Rico>{opciones[elegida].retro}</Rico></p>
+          {elegida !== correcta && <p><strong>La mejor opción es la {String.fromCharCode(65 + correcta)}:</strong> <Rico>{opciones[correcta].retro}</Rico></p>}
           <button type="button" className="exp-boton exp-boton--suave" onClick={() => setElegida(null)}><RotateCcw size={16} aria-hidden="true" /> Volver a decidir</button>
         </div>
       )}
