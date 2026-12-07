@@ -603,6 +603,20 @@ const REVISADOS_POR_KARLA_2026_12_06 = [
   'amoxicilina-para-que-sirve',
 ];
 
+/**
+ * 7 de diciembre de 2026: Karla aprobó por escrito publicar diclofenaco y
+ * cefalexina reescritos («Sí, publícalos») después de ver las afirmaciones con
+ * su fuente: fichas de la AEMPS (Diclofenaco Normon 50 mg, ago-2025; Voltadol
+ * gel, ago-2024), revisión Cochrane CD004768 (2015), etiqueta FDA de
+ * cefalexina (oct-2026), guía de los CDC (nov-2025) y el CUM.
+ */
+const KARLA_2026_12_07 = { ...KARLA_2026_11_09, reviewedAt: '2026-12-07' };
+
+const REVISADOS_POR_KARLA_2026_12_07 = [
+  'diclofenaco-para-que-sirve',
+  'cefalexina-para-que-sirve',
+];
+
 export const REVISION_CLINICA = Object.fromEntries([
   ...REVISADOS_POR_KARLA_2026_11_09.map((slug) => [slug, KARLA_2026_11_09]),
   ...REVISADOS_POR_KARLA_2026_11_12.map((slug) => [slug, KARLA_2026_11_12]),
@@ -616,6 +630,7 @@ export const REVISION_CLINICA = Object.fromEntries([
   ...REVISADOS_POR_KARLA_2026_12_01.map((slug) => [slug, KARLA_2026_12_01]),
   ...REVISADOS_POR_KARLA_2026_12_03.map((slug) => [slug, KARLA_2026_12_03]),
   ...REVISADOS_POR_KARLA_2026_12_06.map((slug) => [slug, KARLA_2026_12_06]),
+  ...REVISADOS_POR_KARLA_2026_12_07.map((slug) => [slug, KARLA_2026_12_07]),
 ]);
 
 /**
