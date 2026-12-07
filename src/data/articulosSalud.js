@@ -21,6 +21,8 @@
  * ============================================================
  */
 
+import { LINKEDIN_URL } from '../config/links.js';
+
 const DIR = '/articulos/articulos_edvanta/salud';
 const HOY = '2026-10-26';
 
@@ -190,9 +192,9 @@ export const articulosSalud = [
     'Para qué sirve la azitromicina, por qué se toma pocos días, sus efectos secundarios, el riesgo para el ritmo cardiaco y por qué no automedicarla.',
     '8 min'),
   a('buscapina-para-que-sirve', 'contigo', 'Medicamentos',
-    'Buscapina: para qué sirve y diferencia con Buscapina Compositum',
-    'Para qué sirve la buscapina (butilescopolamina) en los cólicos, en qué se diferencia de la versión Compositum con metamizol y quién no debe tomarla.',
-    '8 min'),
+    'Buscapina: qué contiene, para qué sirve y cuándo no usarla',
+    'Componentes de cada Buscapina en Colombia (la compuesta lleva paracetamol), para qué sirve, cada cuánto se toma, diarrea, efectos y quién no debe tomarla.',
+    '8 min', { updated: '2026-12-03' }),
   a('acido-folico-para-que-sirve', 'contigo', 'Medicamentos',
     'Ácido fólico: para qué sirve y cuándo tomarlo en el embarazo',
     'Para qué sirve el ácido fólico, por qué se empieza antes del embarazo, la dosis habitual y qué alimentos lo contienen.',
@@ -228,9 +230,9 @@ export const articulosSalud = [
 
   // ─── Asuntos regulatorios ──────────────────────────────────
   a('como-consultar-registro-sanitario-invima', 'contigo', 'Asuntos regulatorios',
-    'Cómo consultar el registro sanitario INVIMA de un medicamento o suplemento',
-    'Paso a paso para verificar en el INVIMA si un medicamento, suplemento o producto natural tiene registro sanitario vigente, y qué hacer si no lo tiene.',
-    '5 min', { image: '/img/escuelas/regulatorios.webp' }),
+    'Cómo consultar el registro sanitario INVIMA de un medicamento, alimento o suplemento',
+    'Paso a paso, con capturas del portal oficial, para verificar en el INVIMA si un medicamento, alimento o suplemento tiene registro sanitario vigente y qué hacer si no lo tiene.',
+    '8 min', { image: '/img/escuelas/regulatorios.webp', updated: '2026-12-01' }),
   a('medicamentos-genericos-vs-de-marca', 'contigo', 'Asuntos regulatorios',
     'Medicamentos genéricos vs. de marca: ¿son iguales?',
     'Qué es un medicamento genérico, qué garantiza la bioequivalencia, qué exige la norma colombiana y cuándo vale la pena consultar antes de cambiar de marca.',
@@ -256,9 +258,18 @@ export const articulosSalud = [
 
   // ─── Farmacia y profesión ──────────────────────────────────
   a('funciones-auxiliar-de-farmacia', 'edvanta', 'Farmacia y profesión',
-    'Funciones del auxiliar de farmacia en Colombia: lo que hace y lo que no',
-    'Qué hace un auxiliar de farmacia en droguerías y hospitales, qué tareas le corresponden al regente o al químico farmacéutico y qué normas aplican.',
-    '6 min', { image: '/img/fotos/servicio-farmaceutico-recepcion.webp' }),
+    'Auxiliar de farmacia en Colombia: funciones, estudio, ReTHUS y empleo',
+    'Qué hace un auxiliar de farmacia, qué puede y qué no según la norma colombiana, cómo estudiar, inscribirse en el ReTHUS y dónde buscar vacantes.',
+    '8 min', {
+      image: '/img/fotos/servicio-farmaceutico-recepcion.webp',
+      updated: '2026-12-03',
+      // Artículo profesional (no entra en revisionClinica.js, que es solo para
+      // contenido de salud): Karla aprobó por escrito las afirmaciones legales
+      // con su fuente («Sí, publícala», 3-dic-2026).
+      revisor: 'Karla Hernández, Química Farmacéutica',
+      revisorUrl: LINKEDIN_URL,
+      reviewedAt: '2026-12-03',
+    }),
   a('cadena-de-frio-medicamentos', 'edvanta', 'Farmacia y profesión',
     'Cadena de frío de medicamentos: temperaturas, registros y qué hacer si se rompe',
     'Cómo mantener la cadena de frío entre 2 y 8 °C en farmacias y en casa, qué registrar, qué es una excursión de temperatura y cómo actuar.',
@@ -500,7 +511,7 @@ export const articulosSalud = [
   a('dipirona-para-que-sirve', 'contigo', 'Medicamentos',
     'Dipirona o metamizol: para qué sirve y señales de alarma',
     'Para qué sirve la dipirona o metamizol (Novalgina) en dolor agudo y fiebre alta, cómo se usa y la señal de alarma de la agranulocitosis.',
-    '12 min', { date: '2026-11-16', updated: '2026-11-16' }),
+    '12 min', { date: '2026-11-16', updated: '2026-12-03' }),
   a('tramadol-para-que-sirve', 'contigo', 'Medicamentos',
     'Tramadol: para qué sirve, dosis e interacciones peligrosas',
     'Para qué sirve el tramadol en el dolor moderado a intenso, dosis máxima de 400 mg, dependencia, sueño e interacciones peligrosas con antidepresivos.',

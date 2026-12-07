@@ -42,10 +42,11 @@ Búsqueda informativa → artículo (/articulos/…) → guía recomendada (/gui
 2. **Salud (YMYL).** Las guías para pacientes son material educativo: no diagnostican, no prescriben, no prometen resultados (ni bajar de peso, ni «acelerar el metabolismo», ni curar). Un artículo de salud nuevo va en `noindex` hasta que Karla confirme por escrito la revisión clínica; solo entonces se agrega su línea en `src/data/revisionClinica.js`.
 3. **Públicos separados.** A un paciente no se le ofrece una guía profesional, ni al revés.
 4. **Una guía por artículo**, la que resuelve lo que la persona vino a leer. Si ninguna encaja, ninguna.
-5. **Sin relleno.** Una página nueva aporta algo propio. Si dos dicen casi lo mismo, se fusionan. Nada de páginas por ciudad ni variantes de una misma búsqueda.
-6. **Marcas de terceros.** Las guías de Claude son independientes de Anthropic y lo dicen. Hotmart es el medio de pago: la garantía y los medios de pago son los que muestra su página.
-7. **Nada sale en nombre de Karla sin su aprobación:** envíos en Search Console, correos ni publicaciones.
-8. **Verifica antes de decir «listo»:** `npx vitest run`, `npm run build`, y revisar en `dist/guia/<slug>.html` el título, la descripción, el JSON-LD y los enlaces.
+5. **Rige el plan de recuperación** (`seo/plan-recuperacion-core-update.md`). Nada de lotes en serie ni de páginas nuevas mientras siga vigente: primero se refuerzan a mano las páginas que ya posicionan, con el workflow `/edvanta-articulos`. Los CSV de keywords de `seo/` son mapas, no órdenes de producción.
+6. **Sin relleno.** Una página nueva aporta algo propio. Si dos dicen casi lo mismo, se fusionan. Nada de páginas por ciudad ni variantes de una misma búsqueda.
+7. **Marcas de terceros.** Las guías de Claude son independientes de Anthropic y lo dicen. Hotmart es el medio de pago: la garantía y los medios de pago son los que muestra su página.
+8. **Nada sale en nombre de Karla sin su aprobación:** envíos en Search Console, correos ni publicaciones.
+9. **Verifica antes de decir «listo»:** `npx vitest run`, `npm run build`, y revisar en `dist/guia/<slug>.html` el título, la descripción, el JSON-LD y los enlaces.
 
 ## Tareas, en orden
 
@@ -83,7 +84,7 @@ Después de escribirlo, comprueba con `slugDeGuiaParaArticulo` que recomienda la
 
 ### 5. GEO
 
-- Corre `node scripts/llms-guias.mjs` cada vez que cambie una guía o un artículo.
+- Corre `node scripts/llms-guias.mjs` cada vez que cambie una guía o un artículo (escribe el catálogo en `public/llms-full.txt`; `llms.txt` es el índice breve).
 - Pregunta a ChatGPT, Gemini, Perplexity y Claude las consultas principales («guía para recién diagnosticados con hipotiroidismo», «prompts para Claude en farmacia»…) y anota si citan edvanta.co y qué fuentes citan en su lugar. Esas fuentes muestran qué formato falta: tabla, lista de pasos o definición.
 - Cada afirmación de una guía o artículo debe poder citarse sola: sujeto explícito, sin «esto» ni «lo anterior».
 

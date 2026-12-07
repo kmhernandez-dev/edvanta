@@ -1,15 +1,17 @@
 import { ESCUELAS } from '../src/data/edvanta/escuelas.js';
+import { HERRAMIENTAS } from '../src/data/edvanta/herramientas.js';
 import { AREAS_CAPACITACION } from '../src/data/edvanta/capacitacion.js';
 import { PAQUETES } from '../src/data/edvanta/servicios.js';
 import { enfermedades } from '../src/data/enfermedades.js';
 import { ebooks } from '../src/data/fst.js';
-import { AUTORA_PERFIL } from '../src/data/edvanta/eeat.js';
+import { AUTORA_PERFIL, PAGINAS_EEAT } from '../src/data/edvanta/eeat.js';
+import { legalDocs } from '../src/data/legal.js';
 import { CASOS, META_CASOS, areaDe, siguienteCaso } from '../src/data/casosClinicos/index.js';
 import { htmlDeCaso, jsonLdDeCaso, robotsDeCaso, rutaDeCaso, tituloDeCaso } from '../src/lib/casosClinicos/motor.js';
 import { htmlDelCatalogo, PREGUNTAS_CASOS, robotsDelCatalogo } from '../src/lib/casosClinicos/catalogo.js';
 import { tieneRevisionClinica } from '../src/lib/seo/indexabilidad.js';
 import {
-  contenidoAlianzas, contenidoArea, contenidoAutora, contenidoContacto, contenidoEnfermedad, contenidoEscuela, contenidoEscuelas,
+  contenidoAlianzas, contenidoArea, contenidoAutora, contenidoContacto, contenidoEditorial, contenidoEnfermedad, contenidoEscuela, contenidoEscuelas, contenidoLegal,
   contenidoGuias, contenidoInstituciones, contenidoNoticias, contenidoPaquete, contenidoPrensa, contenidoRecursosEstudiantes,
   contenidoSobreEdvanta,
 } from './lib/contenido-paginas-fijas.mjs';
@@ -18,6 +20,7 @@ import {
   TEXTO_PARA_ENLAZAR, URL_RECURSOS_ESTUDIANTES,
 } from '../src/data/edvanta/recursosEstudiantes.js';
 import { INDUSTRIA_CURSOS_50 } from '../src/data/industriaCursos50.js';
+import { MATERIAS_QF } from '../src/data/materiasQF.js';
 import { articulos as ARTICULOS } from '../src/data/articulos.js';
 import { REVISION_CLINICA } from '../src/data/revisionClinica.js';
 import { GUIAS_VENTA, rutaDeGuia } from '../src/data/guiasVenta.js';
@@ -40,12 +43,27 @@ import { htmlDePagina, jsonLdDePagina } from '../src/lib/vademecum/html.js';
 import { clasesDelVademecum, urlsAbsolutas } from '../api/lib/enlaces-de-salud.js';
 import { casosDeVademecum, htmlDeCasos } from '../src/lib/casosClinicos/enlacesInversos.js';
 import { robotsDePaginaDelVademecum, robotsDelVademecum, tituloDeVademecum } from '../src/lib/vademecum/indexable.js';
+import {
+  articulosDeComunidad, articulosDeMonografia, crearVecinosDeFichas, crearVecinosDeSalud, htmlDeArticulos, htmlDeEnlaces,
+  HUBS_DE_LA_TANDA, TEXTO_GUIAS_COMUNIDAD, TITULO_ARTICULOS_COMUNIDAD_QF, TITULO_GUIAS_COMUNIDAD, TITULO_HUBS,
+  TITULO_MAS_SALUD, TITULO_OTRAS_FICHAS, tituloArticulosMonografia,
+} from '../src/lib/articulosRelacionados.js';
+import { ARTICULOS_COMUNIDAD_WEBINARS } from '../src/data/articulosComunidadWebinars.js';
+import { rutasBrasil } from './lib/contenido-brasil.mjs';
 import { COMUNIDADES, META_COMUNIDADES, PREGUNTAS_COMUNIDADES } from '../src/data/comunidadesSalud.js';
 import { DIFICULTADES } from '../src/data/encuestaComunidades.js';
 import { cortoDeComunidad, descripcionDeComunidad, faqJsonLd, paraDeComunidad, preguntasDeComunidad, tituloSeoDeComunidad } from '../src/lib/comunidades/seo.js';
 import { EXAMENES, META_EXAMENES, robotsDeExamen } from '../src/data/examenes/index.js';
 import { FICHAS, META_FICHAS, robotsDeFicha } from '../src/data/medicamentos/fichas.js';
 import { BIBLIOTECA_SALUD, CATEGORIAS_SALUD, META_BIBLIOTECA, robotsDeArticuloSalud } from '../src/data/salud/biblioteca.js';
+import { CLUSTERS, TEMAS, WEBINARS, rutaCluster, rutaTema, rutaWebinar } from '../src/data/edvanta/comunidadWebinars.js';
+import {
+  contenidoCluster as contenidoClusterEdvanta, contenidoComunidad as contenidoComunidadQF,
+  contenidoTema as contenidoTemaEdvanta, contenidoTemas as contenidoTemasEdvanta,
+  contenidoWebinar as contenidoWebinarEdvanta, contenidoWebinars as contenidoWebinarsEdvanta,
+  jsonLdTema, jsonLdWebinar, preguntasDeComunidad as preguntasComunidadQF,
+  preguntasDeWebinars as preguntasWebinarsEdvanta,
+} from './lib/contenido-comunidad-webinars.mjs';
 
 const AREAS_POR_SLUG = new Map(AREAS_CAPACITACION.map((a) => [a.slug, a]));
 
@@ -73,6 +91,10 @@ const add = (ruta, titulo, descripcion, extra = {}) => {
 
 const cursoAutocuidado = ebooks.find((c) => c.id === 'fst-autocuidado');
 
+/** Las páginas de confianza (src/data/edvanta/eeat.js) con su texto en el HTML. */
+const EEAT = new Map(PAGINAS_EEAT.map((p) => [p.slug, p]));
+const paginaEeat = (slug) => ({ h1: EEAT.get(slug).h1, contenido: contenidoEditorial(EEAT.get(slug)) });
+
 /** HTML de una comunidad, el mismo contenido que muestra la página. */
 const contenidoComunidad = (c) => {
   const porSlug = new Map(ARTICULOS.map((a) => [a.slug, a]));
@@ -88,6 +110,7 @@ const contenidoComunidad = (c) => {
 ${(DIFICULTADES[c.slug] || []).length ? `<section><h2>Temas que se conversan en el grupo</h2><ul>${DIFICULTADES[c.slug].map(([, t]) => `<li>${t}</li>`).join('')}</ul></section>` : ''}
 <section><h2>Reglas del grupo</h2><ol>${c.reglas.map((t) => `<li>${t}</li>`).join('')}</ol><p>${c.noEs}</p></section>
 ${articulos ? `<section><h2>Artículos para empezar</h2><ul>${articulos}</ul></section>` : ''}
+${htmlDeArticulos(TITULO_GUIAS_COMUNIDAD, articulosDeComunidad(c.slug, ARTICULOS), TEXTO_GUIAS_COMUNIDAD)}
 <section><h2>Cómo entrar al grupo de apoyo</h2><p>Inscríbete gratis en esta página y responde la encuesta de un minuto; después escribe por WhatsApp a Karla Hernández, química farmacéutica, para recibir el acceso al grupo de apoyo de ${cortoDeComunidad(c)}. <a href="${c.whatsapp}">Abrir WhatsApp</a>.</p>${curso}${guia}${guiaPaciente}</section>
 <section><h2>Preguntas sobre el grupo de apoyo</h2>${faq}</section>`;
 };
@@ -95,7 +118,8 @@ ${articulos ? `<section><h2>Artículos para empezar</h2><ul>${articulos}</ul></s
 const contenidoComunidades = () => `<section><p>Grupos de apoyo en línea, gratis y por WhatsApp, organizados por enfermedad, para pacientes y cuidadores. No son consultorios ni servicios de urgencias.</p></section>
 <section><h2>Grupos de apoyo por enfermedad</h2><ul>${COMUNIDADES.map((c) => `<li><a href="${c.ruta}">${c.titulo}</a>: ${c.resumen}</li>`).join('')}</ul></section>
 <section><h2>Cómo funciona</h2><ol><li>Escribes por WhatsApp y dices qué grupo de apoyo te interesa.</li><li>Recibes las reglas y la bienvenida.</li><li>Participas a tu ritmo; no hay ventas dentro del grupo.</li></ol></section>
-<section><h2>Preguntas sobre los grupos de apoyo</h2>${PREGUNTAS_COMUNIDADES.map(([q, a]) => `<h3>${q}</h3><p>${a}</p>`).join('')}</section>`;
+<section><h2>Preguntas sobre los grupos de apoyo</h2>${PREGUNTAS_COMUNIDADES.map(([q, a]) => `<h3>${q}</h3><p>${a}</p>`).join('')}</section>
+${htmlDeArticulos(TITULO_HUBS, HUBS_DE_LA_TANDA)}`;
 
 /** HTML de un examen: preguntas, opciones y clave de respuestas visible. */
 const contenidoExamen = (e) => {
@@ -203,6 +227,7 @@ add(RUTA_RECURSOS_ESTUDIANTES, RECURSOS_ESTUDIANTES.seoTitle, RECURSOS_ESTUDIANT
   contenido: contenidoRecursosEstudiantes(RECURSOS_ESTUDIANTES, {
     cursosPorArea: CURSOS_POR_AREA,
     herramientas: HERRAMIENTAS_CARRERA,
+    materias: MATERIAS_QF,
     guias: INDUSTRIA_CURSOS_50.filter((a) => a.contenidoPropio)
       .map((a) => ({ nombre: a.tema, url: `/articulos/${a.slug}`, area: a.esArea })),
     preguntas: PREGUNTAS_RECURSOS,
@@ -277,7 +302,9 @@ add('/empleo/plantillas-de-correo-para-recursos-humanos', 'Plantillas de correo 
 
 add('/orientacion-vocacional', 'Orientación vocacional para químicos farmacéuticos | Edvanta', 'Sistema guiado de 3 pasos para descubrir el mejor encaje profesional farmacéutico: laboratorio, procesos, regulación, pacientes o datos.', { tipo: 'WebPage', seccion: 'Carreras', enlaces: [['Carreras', '/carreras'], ['Rutas', '/rutas'], ['Competencias', '/competencias']] });
 
-add('/herramientas', 'Herramientas profesionales farmacéuticas | Edvanta', 'Guías, plantillas y herramientas clasificadas por tema: carrera, empleo, marca personal, emprendimiento y talento. Cada una con su propia página.', { tipo: 'CollectionPage', seccion: 'Recursos', enlaces: [['Hoja de vida', '/hoja-de-vida'], ['Correos a recursos humanos', '/empleo/plantillas-de-correo-para-recursos-humanos'], ['Recursos', '/recursos']] });
+// El hub enlaza cada herramienta (antes solo 3 enlaces: las 9 páginas
+// /herramientas/* no tenían ningún enlace en el HTML estático).
+add('/herramientas', 'Herramientas profesionales farmacéuticas | Edvanta', 'Guías, plantillas y herramientas clasificadas por tema: carrera, empleo, marca personal, emprendimiento y talento. Cada una con su propia página.', { tipo: 'CollectionPage', seccion: 'Recursos', contenido: htmlDeEnlaces('Todas las herramientas', HERRAMIENTAS.map((h) => [h.nav || h.seo?.title || h.slug, `/herramientas/${h.slug}`])), enlaces: [['Hoja de vida', '/hoja-de-vida'], ['Correos a recursos humanos', '/empleo/plantillas-de-correo-para-recursos-humanos'], ['Recursos', '/recursos']] });
 
 add('/linkedin-farmaceutico', 'Mejora tu LinkedIn farmacéutico | Edvanta', 'Guía práctica con imágenes, banco de prompts de IA y guía para generar ingresos con LinkedIn y tu marca personal.', { tipo: 'WebPage', seccion: 'Empleo', enlaces: [['Empleo', '/empleo'], ['Hoja de vida', '/hoja-de-vida'], ['Herramientas', '/herramientas']] });
 
@@ -315,7 +342,7 @@ const legales = [
 ];
 
 for (const [slug, title, description] of legales) {
-  add(`/${slug}`, `${title} | Edvanta`, description, { tipo: 'WebPage', seccion: 'Información legal', enlaces: [['Información legal', '/privacidad'], ['Contacto', '/contacto'], ['Términos', '/terminos']] });
+  add(`/${slug}`, `${title} | Edvanta`, description, { tipo: 'WebPage', seccion: 'Información legal', contenido: contenidoLegal(legalDocs[slug]), enlaces: [['Información legal', '/privacidad'], ['Contacto', '/contacto'], ['Términos', '/terminos']] });
 }
 
 // Las guías y los artículos que la página de cada enfermedad enlaza, solo
@@ -338,21 +365,11 @@ for (const enfermedad of enfermedades) {
     seccion: 'Feliz Sin Tiroides',
     robots: tieneRevisionClinica(enfermedad) ? 'index,follow' : 'noindex,follow',
     enlaces: [['Feliz Sin Tiroides', '/feliz-sin-tiroides'], ['Contigo', '/contigo/tiroides'], ['Artículos', '/articulos']],
-    contenido: contenidoEnfermedad(enfermedad, extrasDeEnfermedad(enfermedad)),
+    // + las demás páginas del tema (5 de 9 no tenían ningún enlace en el HTML estático).
+    contenido: `${contenidoEnfermedad(enfermedad, extrasDeEnfermedad(enfermedad))}${htmlDeEnlaces('Más sobre la tiroides', enfermedades.filter((e) => e.slug !== enfermedad.slug).map((e) => [e.name, `/enfermedades/${e.slug}`]))}`,
   });
 }
 
-for (const slug of ['levotiroxina', 'nutricion-tiroidea']) {
-  const enfermedad = enfermedades.find((e) => e.slug === slug);
-  if (!enfermedad) continue;
-  add(`/${slug}`, tituloDeEnfermedad(enfermedad), enfermedad.seo.description, {
-    tipo: 'MedicalWebPage',
-    seccion: 'Feliz Sin Tiroides',
-    robots: tieneRevisionClinica(enfermedad) ? 'index,follow' : 'noindex,follow',
-    enlaces: [['Feliz Sin Tiroides', '/feliz-sin-tiroides'], ['Contigo', '/contigo/tiroides'], ['Artículos', '/articulos']],
-    contenido: contenidoEnfermedad(enfermedad, extrasDeEnfermedad(enfermedad)),
-  });
-}
 
 add('/buscar', 'Buscar en Edvanta | Edvanta', 'Busca artículos, cursos, herramientas y recursos de Edvanta.', { tipo: 'SearchResultsPage', seccion: 'Edvanta', robots: 'noindex,follow', enlaces: [['Artículos', '/articulos'], ['Cursos', '/cursos'], ['Herramientas', '/herramientas']] });
 
@@ -413,6 +430,8 @@ add('/medicamentos', META_FICHAS.titulo, META_FICHAS.descripcion, {
   enlaces: [['Vademécum', '/vademecum'], ['Artículos', '/articulos'], ['Cursos', '/cursos']],
   contenido: contenidoFichas(),
 });
+// Cada ficha enlaza a sus vecinas (antes solo la enlazaba el hub).
+const vecinosDeFicha = crearVecinosDeFichas(FICHAS);
 for (const f of FICHAS) {
   add(`/medicamentos/${f.slug}`, `${f.nombre}: para qué sirve, cuidados y efectos | Edvanta`, `${f.nombre}: ${f.para} Cuidados, efectos secundarios y cuándo consultar. Información educativa.`, {
     tipo: 'WebPage',
@@ -421,7 +440,7 @@ for (const f of FICHAS) {
     robots: robotsDeFicha(f.slug),
     h1: `${f.nombre}: para qué sirve y cuidados`,
     enlaces: [['Todas las fichas', '/medicamentos'], ['Vademécum', '/vademecum'], ['Artículos', '/articulos']],
-    contenido: contenidoFicha(f),
+    contenido: `${contenidoFicha(f)}${htmlDeEnlaces(TITULO_OTRAS_FICHAS, vecinosDeFicha(f, 6).map((v) => [`${v.nombre}: para qué sirve`, `/medicamentos/${v.slug}`]))}`,
   });
 }
 
@@ -435,6 +454,8 @@ add('/salud', META_BIBLIOTECA.titulo, META_BIBLIOTECA.descripcion, {
   enlaces: [['Medicamentos', '/medicamentos'], ['Vademécum', '/vademecum'], ['Artículos', '/articulos']],
   contenido: contenidoBiblioteca(),
 });
+// Cada artículo enlaza a sus vecinos de la misma categoría.
+const vecinosDeSalud = crearVecinosDeSalud(BIBLIOTECA_SALUD);
 for (const a of BIBLIOTECA_SALUD) {
   add(`/salud/${a.slug}`, `${a.nombre}: para qué sirve y precauciones | Edvanta`, `${a.nombre}: ${a.para} Precauciones y evidencia disponible. Información educativa.`, {
     tipo: 'WebPage',
@@ -443,7 +464,7 @@ for (const a of BIBLIOTECA_SALUD) {
     robots: robotsDeArticuloSalud(a.slug),
     h1: `${a.nombre}: para qué sirve`,
     enlaces: [['Biblioteca de salud', '/salud'], ['Medicamentos', '/medicamentos'], ['Artículos', '/articulos']],
-    contenido: contenidoBibliotecaArticulo(a),
+    contenido: `${contenidoBibliotecaArticulo(a)}${htmlDeEnlaces(TITULO_MAS_SALUD, vecinosDeSalud(a, 6).map((v) => [`${v.nombre}: para qué sirve`, `/salud/${v.slug}`]))}`,
   });
 }
 
@@ -489,12 +510,14 @@ add('/autores/karla-hernandez', 'Karla Melissa Hernández Salcedo | Autora y rev
 });
 
 add('/politica-editorial', 'Política editorial | Edvanta', 'Cómo seleccionamos, escribimos, revisamos y actualizamos el contenido de Edvanta.', {
+  ...paginaEeat('politica-editorial'),
   tipo: 'WebPage',
   seccion: 'Transparencia',
   enlaces: [['Política de revisión clínica', '/politica-de-revision-clinica'], ['Equipo editorial', '/equipo-editorial'], ['Fuentes', '/fuentes'], ['Metodología', '/metodologia']],
 });
 
 add('/politica-de-revision-clinica', 'Política de revisión clínica | Edvanta', 'Quién revisa el contenido clínico de Edvanta, qué se revisa, cómo y cada cuánto.', {
+  ...paginaEeat('politica-de-revision-clinica'),
   tipo: 'WebPage',
   seccion: 'Transparencia',
   reviewedBy: { '@type': 'Person', name: AUTORA_PERFIL.nombre, url: 'https://edvanta.co/autores/karla-hernandez', sameAs: AUTORA_PERFIL.linkedin },
@@ -502,6 +525,7 @@ add('/politica-de-revision-clinica', 'Política de revisión clínica | Edvanta'
 });
 
 add('/equipo-editorial', 'Equipo editorial | Edvanta', 'Quién dirige, escribe y revisa el contenido de Edvanta.', {
+  ...paginaEeat('equipo-editorial'),
   tipo: 'WebPage',
   seccion: 'Transparencia',
   enlaces: [['Autora y revisora', '/autores/karla-hernandez'], ['Política editorial', '/politica-editorial'], ['Política de revisión clínica', '/politica-de-revision-clinica']],
@@ -536,12 +560,14 @@ for (const c of CASOS) {
 }
 
 add('/fuentes', 'Fuentes y criterios de verificación | Edvanta', 'Qué fuentes usa Edvanta, cómo las verifica y cómo las cita.', {
+  ...paginaEeat('fuentes'),
   tipo: 'WebPage',
   seccion: 'Transparencia',
   enlaces: [['Política editorial', '/politica-editorial'], ['Política de revisión clínica', '/politica-de-revision-clinica'], ['Metodología', '/metodologia']],
 });
 
 add('/metodologia', 'Metodología editorial | Edvanta', 'Cómo investigamos, escribimos, revisamos y actualizamos el contenido de Edvanta.', {
+  ...paginaEeat('metodologia'),
   tipo: 'WebPage',
   seccion: 'Transparencia',
   enlaces: [['Política editorial', '/politica-editorial'], ['Política de revisión clínica', '/politica-de-revision-clinica'], ['Fuentes', '/fuentes'], ['Equipo editorial', '/equipo-editorial']],
@@ -573,8 +599,89 @@ for (const p of [...GRUPOS_VADEMECUM, ...MONOGRAFIAS]) {
     ...(p.revisor ? { reviewedBy: { '@type': 'Person', name: p.revisor, ...(p.revisorUrl ? { url: p.revisorUrl } : {}) } } : {}),
     enlaces: [['Vademécum', '/vademecum'], ...(grupo ? [[grupo.nombre, `/vademecum/${grupo.slug}`]] : [])],
     relatedLink: urlsAbsolutas([...clases.clases, ...clases.cursos]),
-    contenido: htmlDePagina(p, { hijos, enlaces: p.enlaces || [], clases, casosHtml: htmlDeCasos(casosDeVademecum(p.slug)) }),
+    // + los artículos de estudio de la monografía (src/lib/articulosRelacionados.js).
+    contenido: `${htmlDePagina(p, { hijos, enlaces: p.enlaces || [], clases, casosHtml: htmlDeCasos(casosDeVademecum(p.slug)) })}${htmlDeArticulos(tituloArticulosMonografia(p.nombre), articulosDeMonografia(p.slug, ARTICULOS))}`,
   });
 }
+
+/* ---- Comunidad farmacéutica y webinars (campaña 30k) ---- */
+
+add('/comunidad', 'Comunidad de químicos farmacéuticos | Edvanta', 'Comunidad gratuita de químicos farmacéuticos: temas de farmacia clínica, calidad, regulatorio y carrera, webinars y recursos para aplicar lo que sabes.', {
+  tipo: 'CollectionPage',
+  seccion: 'Comunidad',
+  h1: 'La comunidad de químicos farmacéuticos para crecer con criterio',
+  contenido: `${contenidoComunidadQF()}${htmlDeArticulos(TITULO_ARTICULOS_COMUNIDAD_QF, ARTICULOS_COMUNIDAD_WEBINARS.map((a) => ({ slug: a.slug, titulo: a.title })))}`,
+  enlaces: [['Temas de la comunidad', '/comunidad/temas'], ['Webinars', '/webinars'], ['Cursos', '/cursos'], ['Instituciones', '/instituciones'], ['Edvanta Contigo', '/contigo']],
+  extraJsonLd: [{
+    '@type': 'FAQPage',
+    mainEntity: preguntasComunidadQF().map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+  }],
+});
+
+add('/comunidad/temas', 'Temas de la comunidad farmacéutica | Edvanta', 'Guías de farmacia clínica, calidad, regulatorio, carrera y comunicación para químicos farmacéuticos, instituciones y pacientes. Método, errores y preguntas frecuentes.', {
+  tipo: 'CollectionPage',
+  seccion: 'Comunidad',
+  seccionUrl: '/comunidad',
+  h1: 'Temas de la comunidad farmacéutica',
+  contenido: contenidoTemasEdvanta(),
+  enlaces: [['Comunidad', '/comunidad'], ['Webinars', '/webinars'], ['Cursos', '/cursos']],
+});
+
+for (const cluster of CLUSTERS) {
+  add(rutaCluster(cluster), `${cluster.nombre} | Comunidad Edvanta`, cluster.descripcion.slice(0, 158), {
+    tipo: 'CollectionPage',
+    seccion: 'Comunidad',
+    seccionUrl: '/comunidad',
+    h1: cluster.nombre,
+    contenido: contenidoClusterEdvanta(cluster),
+    enlaces: [['Comunidad', '/comunidad'], ['Todos los temas', '/comunidad/temas'], ['Webinars', '/webinars']],
+    prioridad: '0.7',
+  });
+}
+
+for (const tema of TEMAS) {
+  add(rutaTema(tema), tema.seoTitle, tema.descripcion, {
+    tipo: 'WebPage',
+    seccion: 'Comunidad',
+    seccionUrl: '/comunidad',
+    h1: tema.titulo,
+    mainEntity: jsonLdTema(tema),
+    contenido: contenidoTemaEdvanta(tema),
+    enlaces: [['Comunidad', '/comunidad'], ['Todos los temas', '/comunidad/temas'], ['Webinars', '/webinars'], ['Cursos', '/cursos']],
+    extraJsonLd: [{
+      '@type': 'FAQPage',
+      mainEntity: tema.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+    }],
+    prioridad: '0.7',
+  });
+}
+
+add('/webinars', 'Webinars de Edvanta: ciclo y próximas sesiones | Edvanta', 'Ciclo de webinars de Edvanta: farmacia clínica, calidad, regulatorio, carrera e instituciones. Fechas por confirmar e inscripción previa.', {
+  tipo: 'CollectionPage',
+  seccion: 'Webinars',
+  h1: 'Webinars para químicos farmacéuticos y equipos de salud',
+  contenido: contenidoWebinarsEdvanta(),
+  enlaces: [['Comunidad', '/comunidad'], ['Temas de la comunidad', '/comunidad/temas'], ['Cursos', '/cursos'], ['Instituciones', '/instituciones']],
+  extraJsonLd: [{
+    '@type': 'FAQPage',
+    mainEntity: preguntasWebinarsEdvanta().map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+  }],
+});
+
+for (const webinar of WEBINARS) {
+  add(rutaWebinar(webinar), webinar.seoTitle, webinar.descripcion, {
+    tipo: 'WebPage',
+    seccion: 'Webinars',
+    seccionUrl: '/webinars',
+    h1: webinar.titulo,
+    mainEntity: jsonLdWebinar(webinar),
+    contenido: contenidoWebinarEdvanta(webinar),
+    enlaces: [['Todos los webinars', '/webinars'], ['Comunidad', '/comunidad'], ['Cursos', '/cursos'], ['Instituciones', '/instituciones']],
+    prioridad: '0.7',
+  });
+}
+
+/* ---- Edvanta Brasil (/br), en portugués: scripts/lib/contenido-brasil.mjs ---- */
+for (const r of rutasBrasil()) add(r.ruta, r.titulo, r.descripcion, r);
 
 export const RUTAS_FIJAS = rutas;

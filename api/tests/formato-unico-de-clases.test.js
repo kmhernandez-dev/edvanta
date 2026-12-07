@@ -1,5 +1,5 @@
 /**
- * 194_formato_unico_de_clases.sql: todas las clases con el formato de
+ * 202_formato_unico_de_clases.sql: todas las clases con el formato de
  * Farmacoterapia, sin contenido nuevo (solo vuelve el texto retirado).
  */
 import { PGlite } from '@electric-sql/pglite';
@@ -14,7 +14,7 @@ import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { cleanMigrationSql } from '../lib/sql-text.js';
 
 const dir = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'migrations');
-const MIGRACION = '194_formato_unico_de_clases.sql';
+const MIGRACION = '202_formato_unico_de_clases.sql';
 const sql = (f) => cleanMigrationSql(readFileSync(path.join(dir, f), 'utf8'));
 
 const BLOQUES = `

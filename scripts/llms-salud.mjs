@@ -23,7 +23,7 @@ const { descripcionDeComunidad } = await imp('src/lib/comunidades/seo.js');
 const { articulosSalud } = await imp('src/data/articulosSalud.js');
 
 const SITIO = 'https://edvanta.co';
-const archivo = path.join(raiz, 'public/llms.txt');
+const archivo = path.join(raiz, 'public/llms-full.txt');
 const INICIO = '<!-- salud:inicio (scripts/llms-salud.mjs) -->';
 const FIN = '<!-- salud:fin -->';
 

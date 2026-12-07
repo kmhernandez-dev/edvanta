@@ -1,0 +1,574 @@
+﻿tipo;keyword;volumen_mes;dificultad;intencion;cpc_usd;posicion_actual;url_actual;tema;prioridad;accion
+oportunidad;invima registro sanitario;12100;19;navigational;0.52;;;Registro sanitario INVIMA;alta;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;registro sanitario invima;12100;17;navigational;0.52;;;Registro sanitario INVIMA;alta;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;regente de farmacia;6600;0;informational;0.66;;;Regencia de farmacia;alta;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;regencia de farmacia;6600;0;informational;0.66;;;Regencia de farmacia;alta;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;tecnovigilancia;3600;0;informational;;;;Tecnovigilancia;alta;Crear guía tecnovigilancia + reporte + curso
+oportunidad;consultar registro sanitario;2900;12;informational;0.67;;;Registro sanitario INVIMA;alta;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;registro sanitario;2900;8;informational;0.53;;;Registro sanitario INVIMA;alta;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;consulta registro sanitario invima;2400;25;informational;0.54;;;Registro sanitario INVIMA;alta;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;invima registro sanitario consulta;2400;24;navigational;0.54;;;Registro sanitario INVIMA;alta;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;invima consulta registro sanitario;2400;22;informational;;;;Registro sanitario INVIMA;alta;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;consultar registro sanitario invima;2400;22;informational;0.54;;;Registro sanitario INVIMA;alta;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;buenas practicas de manufactura;2400;0;informational;0.29;;;BPM;alta;Guía 'qué son las BPM' enlazada al curso BPM
+oportunidad;buenas practicas de manufactura que es;2400;0;informational;0.19;;;BPM;alta;Guía 'qué son las BPM' enlazada al curso BPM
+oportunidad;auxiliar de farmacia;1900;0;informational;0.43;;;Auxiliar de farmacia;alta;Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso
+oportunidad;tecnovigilancia invima;1600;20;navigational;;;;Tecnovigilancia;alta;Crear guía tecnovigilancia + reporte + curso
+oportunidad;empleo como regente de farmacia;1300;0;informational;0.05;;;Regencia de farmacia;alta;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;empleo de regente de farmacia;1300;0;navigational;0.05;;;Regencia de farmacia;alta;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;regente de farmacia empleo;1300;0;navigational;0.05;;;Regencia de farmacia;alta;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;empleos regente de farmacia;1300;0;navigational;0.05;;;Regencia de farmacia;alta;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;empleos de regente de farmacia;1300;0;informational;0.05;;;Regencia de farmacia;alta;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;regente de farmacia empleos;1300;0;navigational;0.05;;;Regencia de farmacia;alta;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;empleo regente de farmacia;1300;0;informational;0.05;;;Regencia de farmacia;alta;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;regencia de farmacia empleo;1300;0;navigational;0.05;;;Regencia de farmacia;alta;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;empleo auxiliar de farmacia;1300;0;informational;0.04;;;Auxiliar de farmacia;alta;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;auxiliar de farmacia empleos;1300;0;informational;0.04;;;Auxiliar de farmacia;alta;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;empleo de auxiliar de farmacia;1300;0;informational;0.04;;;Auxiliar de farmacia;alta;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;empleos auxiliar de farmacia;1300;0;informational;0.04;;;Auxiliar de farmacia;alta;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;empleo como auxiliar de farmacia;1300;0;informational;0.04;;;Auxiliar de farmacia;alta;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;empleos de auxiliar de farmacia;1300;0;informational;0.04;;;Auxiliar de farmacia;alta;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;auxiliar de farmacia empleo;1300;0;informational;0.04;;;Auxiliar de farmacia;alta;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;registro sanitario invima consulta;1300;20;navigational;0.29;;;Registro sanitario INVIMA;alta;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;que es farmacovigilancia;1000;9;informational;;;;Farmacovigilancia;alta;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;farmacovigilancia que es;1000;0;informational;;;;Farmacovigilancia;alta;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;qué es farmacovigilancia;1000;0;informational;;;;Farmacovigilancia;alta;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;buenas practicas de manufactura en alimentos;1000;0;informational;1.52;;;BPM;alta;Guía 'qué son las BPM' enlazada al curso BPM
+oportunidad;tecnologia de regencia en farmacia;880;0;informational;0.61;;;Regencia de farmacia;alta;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;tecnólogo en regencia de farmacia;880;0;navigational;0.61;;;Regencia de farmacia;alta;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;tecnologo en regencia de farmacia;880;0;navigational;0.61;;;Regencia de farmacia;alta;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;tecnologia en regencia de farmacia;880;0;informational;0.61;;;Regencia de farmacia;alta;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;tecnología en regencia de farmacia;880;0;informational;0.61;;;Regencia de farmacia;alta;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;tecnologia regencia de farmacia;880;0;navigational;0.61;;;Regencia de farmacia;alta;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;servicio farmaceutico;880;0;informational;0.07;;;Servicio farmacéutico;alta;Consolidar las 12 URLs en una página fuerte
+oportunidad;día del regente de farmacia;720;0;informational;;;;Regencia de farmacia;alta;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;trabajo de auxiliar de farmacia;720;0;informational;0.02;;;Auxiliar de farmacia;alta;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;trabajo de auxiliar en farmacia;720;0;informational;0.02;;;Auxiliar de farmacia;alta;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;trabajo auxiliar de farmacia;720;0;informational;0.02;;;Auxiliar de farmacia;alta;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;auxiliar de farmacia trabajo;720;0;informational;0.02;;;Auxiliar de farmacia;alta;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;trabajo como auxiliar de farmacia;720;0;informational;0.02;;;Auxiliar de farmacia;alta;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;trabajo de auxiliar farmacia;720;0;informational;0.02;;;Auxiliar de farmacia;alta;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;trabajos auxiliar de farmacia;720;0;informational;0.02;;;Auxiliar de farmacia;alta;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;consulta de registro sanitario invima;720;19;informational;0.49;;;Registro sanitario INVIMA;alta;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;tecnovigilancia reporte;720;0;informational;;;;Tecnovigilancia;alta;Crear guía tecnovigilancia + reporte + curso
+oportunidad;que es regente de farmacia;590;0;informational;;;;Regencia de farmacia;alta;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;regente de farmacia virtual;590;0;navigational;0.86;;;Regencia de farmacia;alta;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;que es regencia de farmacia;590;0;informational;;;;Regencia de farmacia;alta;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;regencia de farmacia virtual;590;0;navigational;0.86;;;Regencia de farmacia;alta;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;farmacovigilancia invima;590;9;informational;;;;Farmacovigilancia;alta;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;invima farmacovigilancia;590;13;informational;;;;Farmacovigilancia;alta;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;consultar registro sanitario colombia;590;22;informational;;;;Registro sanitario INVIMA;alta;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;consulta registro sanitario colombia;590;24;informational;;;;Registro sanitario INVIMA;alta;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;que es buenas practicas de manufactura en alimentos;590;0;informational;0.96;;;BPM;alta;Guía 'qué son las BPM' enlazada al curso BPM
+oportunidad;reportes tecnovigilancia;590;0;informational;;;;Tecnovigilancia;alta;Crear guía tecnovigilancia + reporte + curso
+oportunidad;reporte tecnovigilancia;590;0;informational;;;;Tecnovigilancia;alta;Crear guía tecnovigilancia + reporte + curso
+oportunidad;dispensacion de medicamentos;590;0;informational;;;;Dispensación;alta;Guía dispensación de medicamentos + curso
+oportunidad;visitador medico;590;0;informational;0.07;;;Visitador médico;alta;Crear página visitador médico (qué hace, curso, empleo)
+oportunidad;consulta registro sanitario;2900;26;informational;0.67;;;Registro sanitario INVIMA;media;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;farmacovigilancia;2400;34;informational;2.17;;;Farmacovigilancia;media;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;registro sanitario consultar;720;28;informational;;;;Registro sanitario INVIMA;media;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;registro sanitario consulta;720;32;informational;;;;Registro sanitario INVIMA;media;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;auxiliar de farmacia vacantes;480;0;informational;0.03;;;Auxiliar de farmacia;media;Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso
+oportunidad;vacantes auxiliar de farmacia;480;0;informational;0.03;;;Auxiliar de farmacia;media;Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso
+oportunidad;vacante auxiliar de farmacia;480;0;informational;0.03;;;Auxiliar de farmacia;media;Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso
+oportunidad;consulta de registro sanitario;480;20;informational;0.3;;;Registro sanitario INVIMA;media;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;qué son las buenas practicas de manufactura;480;0;informational;0.21;;;BPM;media;Guía 'qué son las BPM' enlazada al curso BPM
+oportunidad;que son las buenas practicas de manufactura;480;0;informational;0.21;;;BPM;media;Guía 'qué son las BPM' enlazada al curso BPM
+oportunidad;que son las buenas practicas de manufactura en alimentos;390;0;informational;0.84;;;BPM;media;Guía 'qué son las BPM' enlazada al curso BPM
+oportunidad;qué es tecnovigilancia;390;0;informational;;;;Tecnovigilancia;media;Crear guía tecnovigilancia + reporte + curso
+oportunidad;que es tecnovigilancia;390;0;informational;;;;Tecnovigilancia;media;Crear guía tecnovigilancia + reporte + curso
+oportunidad;empleo como visitador medico;390;0;informational;0.03;;;Visitador médico;media;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;empleo visitador medico;390;0;informational;0.03;;;Visitador médico;media;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;empleos visitador medico;390;0;informational;0.03;;;Visitador médico;media;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;visitador medico empleo;390;0;informational;0.03;;;Visitador médico;media;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;visitador a medico empleo;390;0;navigational;0.03;;;Visitador médico;media;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;visitador medico empleos;390;0;informational;0.03;;;Visitador médico;media;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;trabajo regente de farmacia;320;0;informational;0.02;;;Regencia de farmacia;media;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;dia del regente de farmacia en colombia;320;0;navigational;;;;Regencia de farmacia;media;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;cuanto gana un regente de farmacia en colombia;320;0;informational;;;;Regencia de farmacia;media;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;día del regente de farmacia en colombia;320;0;navigational;;;;Regencia de farmacia;media;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;regente de farmacia trabajo;320;0;navigational;0.02;;;Regencia de farmacia;media;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;que es la farmacovigilancia;320;2;informational;;;;Farmacovigilancia;media;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;consulta invima registro sanitario;320;24;informational;;;;Registro sanitario INVIMA;media;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;bpm buenas practicas de manufactura;320;0;informational;0.26;;;BPM;media;Guía 'qué son las BPM' enlazada al curso BPM
+oportunidad;buenas practicas de manufactura alimentaria;320;0;informational;1.39;;;BPM;media;Guía 'qué son las BPM' enlazada al curso BPM
+oportunidad;certificado buenas practicas de manufactura;320;0;informational;1.01;;;BPM;media;Guía 'qué son las BPM' enlazada al curso BPM
+oportunidad;buenas practicas de manufactura certificacion;320;0;informational;1.01;;;BPM;media;Guía 'qué son las BPM' enlazada al curso BPM
+oportunidad;tecnovigilancia que es;320;0;informational;;;;Tecnovigilancia;media;Crear guía tecnovigilancia + reporte + curso
+oportunidad;invima tecnovigilancia;320;16;navigational;;;;Tecnovigilancia;media;Crear guía tecnovigilancia + reporte + curso
+oportunidad;regencia de farmacia virtual gratis;260;0;navigational;0.4;;;Regencia de farmacia;media;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;invima curso virtual;260;0;informational;1.16;;;Cursos INVIMA;media;Optimizar título/H1 de la página del curso INVIMA (virtual, vigiflow)
+oportunidad;reporte tecnovigilancia invima;260;0;informational;;;;Tecnovigilancia;media;Crear guía tecnovigilancia + reporte + curso
+oportunidad;vacantes regente de farmacia;210;0;navigational;0.06;;;Regencia de farmacia;media;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;computrabajo regente de farmacia;210;0;navigational;;;;Regencia de farmacia;media;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;que es un regente de farmacia;210;0;informational;;;;Regencia de farmacia;media;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;vacante regente de farmacia;210;0;navigational;0.06;;;Regencia de farmacia;media;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;regente de farmacia que es;210;0;informational;;;;Regencia de farmacia;media;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;regencia de farmacia que es;210;0;informational;;;;Regencia de farmacia;media;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;farmacovigilancia y tecnovigilancia;210;0;informational;;;;Farmacovigilancia;media;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;tecnovigilancia y farmacovigilancia;210;0;informational;;;;Farmacovigilancia;media;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;computrabajo auxiliar de farmacia;210;0;navigational;;;;Auxiliar de farmacia;media;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;auxiliar de farmacia computrabajo;210;0;navigational;;;;Auxiliar de farmacia;media;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;auxiliar de farmacia bucaramanga;210;0;commercial;0.02;;;Auxiliar de farmacia;media;Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso
+oportunidad;cursos de buenas practicas de manufactura;210;0;informational;0.81;;;BPM;media;Guía 'qué son las BPM' enlazada al curso BPM
+oportunidad;feliz dia del regente de farmacia;170;0;informational;;;;Regencia de farmacia;media;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;trabajo auxiliar de farmacia de lunes a viernes;170;0;informational;0.02;;;Auxiliar de farmacia;media;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;vacantes de auxiliar de farmacia barranquilla hoy;170;0;commercial;0.06;;;Auxiliar de farmacia;media;Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso
+oportunidad;funciones de un auxiliar de farmacia;170;0;informational;;;;Auxiliar de farmacia;media;Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso
+oportunidad;funciones del auxiliar de farmacia;170;0;informational;;;;Auxiliar de farmacia;media;Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso
+oportunidad;trabajo auxiliar de farmacia de lunes a viernes bogotá;170;0;informational;0.02;;;Auxiliar de farmacia;media;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;auxiliar de farmacia en medellin;170;0;commercial;0.28;;;Auxiliar de farmacia;media;Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso
+oportunidad;auxiliar de farmacia funciones;170;0;informational;;;;Auxiliar de farmacia;media;Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso
+oportunidad;como inscribirse en el rethus auxiliar de farmacia;170;0;transactional;;;;Auxiliar de farmacia;media;Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso
+oportunidad;auxiliar de farmacia cali;170;0;commercial;2.64;;;Auxiliar de farmacia;media;Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso
+oportunidad;funciones auxiliar de farmacia;170;0;informational;;;;Auxiliar de farmacia;media;Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso
+oportunidad;descargar registro sanitario invima;170;14;transactional;0.74;;;Registro sanitario INVIMA;media;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;certificado de buenas practicas de manufactura;170;0;informational;2.07;;;BPM;media;Guía 'qué son las BPM' enlazada al curso BPM
+oportunidad;que es la tecnovigilancia;170;0;informational;;;;Tecnovigilancia;media;Crear guía tecnovigilancia + reporte + curso
+oportunidad;reporte de tecnovigilancia;170;0;informational;;;;Tecnovigilancia;media;Crear guía tecnovigilancia + reporte + curso
+oportunidad;qué es la tecnovigilancia;170;0;informational;;;;Tecnovigilancia;media;Crear guía tecnovigilancia + reporte + curso
+oportunidad;reportes de tecnovigilancia;170;0;informational;;;;Tecnovigilancia;media;Crear guía tecnovigilancia + reporte + curso
+oportunidad;que hace un regente de farmacia;140;0;informational;;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;curso regente de farmacia;140;0;informational;0.88;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;regente de farmacia universidad del tolima;140;0;navigational;2.45;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;trabajo de regente de farmacia;140;0;informational;0.03;;;Regencia de farmacia;baja;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;regente de farmacia cali;140;0;navigational;0.04;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;regencia de farmacia uis;140;0;navigational;;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;valor semestre regencia de farmacia virtual;140;0;informational;1.06;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;regencia de farmacia cali;140;0;navigational;0.04;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;regencia de farmacia universidad del tolima;140;0;navigational;2.45;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;curso de regencia de farmacia;140;0;informational;0.88;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;estudio de auxiliar de farmacia;140;;informational;0.42;;;Auxiliar de farmacia;baja;Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso
+oportunidad;auxiliar de farmacia cursos;140;0;informational;0.41;;;Auxiliar de farmacia;baja;Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso
+oportunidad;auxiliar de farmacia estudiar;140;0;informational;0.42;;;Auxiliar de farmacia;baja;Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso
+oportunidad;auxiliar de farmacia empleo medellin;140;52;navigational;0.01;;;Auxiliar de farmacia;baja;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;vacantes auxiliar de farmacia medellín;140;0;navigational;0.06;;;Auxiliar de farmacia;baja;Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso
+oportunidad;curso de farmacia auxiliar;140;0;informational;0.41;;;Auxiliar de farmacia;baja;Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso
+oportunidad;curso auxiliar de farmacia;140;0;informational;0.41;;;Auxiliar de farmacia;baja;Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso
+oportunidad;auxiliar de farmacia curso;140;0;commercial;0.41;;;Auxiliar de farmacia;baja;Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso
+oportunidad;empleo auxiliar de farmacia medellin;140;52;navigational;0.01;;;Auxiliar de farmacia;baja;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;cursos auxiliar de farmacia;140;0;informational;0.41;;;Auxiliar de farmacia;baja;Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso
+oportunidad;curso de auxiliar en farmacia;140;0;informational;0.41;;;Auxiliar de farmacia;baja;Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso
+oportunidad;estudiar auxiliar de farmacia;140;0;informational;0.42;;;Auxiliar de farmacia;baja;Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso
+oportunidad;día del auxiliar de farmacia;140;;informational;;;;Auxiliar de farmacia;baja;Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso
+oportunidad;registro sanitario que es;140;0;informational;;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;que es el registro sanitario;140;0;informational;;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;que son buenas practicas de manufactura;140;0;informational;19.65;;;BPM;baja;Guía 'qué son las BPM' enlazada al curso BPM
+oportunidad;que es dispensacion de medicamentos;140;0;informational;;;;Dispensación;baja;Guía dispensación de medicamentos + curso
+oportunidad;trabajo visitador medico;140;0;informational;0.08;;;Visitador médico;baja;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;trabajos visitador medico;140;0;informational;0.08;;;Visitador médico;baja;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;visitador medico trabajo;140;0;informational;0.08;;;Visitador médico;baja;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;trabajo como visitador medico;140;0;informational;0.08;;;Visitador médico;baja;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;empleo regente de farmacia bogota;110;0;navigational;0.01;;;Regencia de farmacia;baja;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;tecnico en regencia de farmacia;110;48;navigational;0.7;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;regencia de farmacia bucaramanga;110;55;navigational;0.24;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;técnico en regencia de farmacia;110;48;navigational;0.7;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;farmacovigilancia reportes;110;;informational;;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;farmacovigilancia reporte;110;0;informational;;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;auxiliar de farmacia barranquilla;110;0;commercial;0.12;;;Auxiliar de farmacia;baja;Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso
+oportunidad;oferta de empleo auxiliar de farmacia;110;57;informational;0.02;;;Auxiliar de farmacia;baja;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;auxiliar de farmacia virtual;110;49;informational;0.43;;;Auxiliar de farmacia;baja;Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso
+oportunidad;auxiliar de farmacia bogotá;110;;informational;0.02;;;Auxiliar de farmacia;baja;Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso
+oportunidad;ofertas de empleo auxiliar de farmacia;110;57;informational;0.02;;;Auxiliar de farmacia;baja;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;curso vigiflow invima;110;;informational;;;;Cursos INVIMA;baja;Optimizar título/H1 de la página del curso INVIMA (virtual, vigiflow)
+oportunidad;qué es un registro sanitario;110;0;informational;0.55;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;que es un registro sanitario;110;0;informational;0.55;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;invima reporte tecnovigilancia;110;;navigational;;;;Tecnovigilancia;baja;Crear guía tecnovigilancia + reporte + curso
+oportunidad;procesos generales del servicio farmaceutico;110;0;informational;;;;Servicio farmacéutico;baja;Consolidar las 12 URLs en una página fuerte
+oportunidad;procesos del servicio farmaceutico;110;0;informational;;;;Servicio farmacéutico;baja;Consolidar las 12 URLs en una página fuerte
+oportunidad;que es servicio farmaceutico;110;0;informational;;;;Servicio farmacéutico;baja;Consolidar las 12 URLs en una página fuerte
+oportunidad;dia del visitador medico;110;0;informational;;;;Visitador médico;baja;Crear página visitador médico (qué hace, curso, empleo)
+oportunidad;visitador medico curso;110;0;informational;0.31;;;Visitador médico;baja;Crear página visitador médico (qué hace, curso, empleo)
+oportunidad;visitador medico cursos;110;0;informational;0.31;;;Visitador médico;baja;Crear página visitador médico (qué hace, curso, empleo)
+oportunidad;curso visitador medico;110;0;informational;0.31;;;Visitador médico;baja;Crear página visitador médico (qué hace, curso, empleo)
+oportunidad;ofertas de empleo regente de farmacia;90;;navigational;0.02;;;Regencia de farmacia;baja;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;regente de farmacia pasto;90;;navigational;;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;regente de farmacia vacantes;90;0;navigational;0.05;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;oferta de empleo regente de farmacia;90;;navigational;0.02;;;Regencia de farmacia;baja;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;vacantes regente de farmacia medellín;90;;navigational;0.04;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;regente de farmacia empleo bogotá;90;;navigational;0.03;;;Regencia de farmacia;baja;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;regencia de farmacia pasto;90;0;navigational;;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;universidad del tolima regencia de farmacia;90;0;navigational;1.62;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;regencia de farmacia barranquilla;90;20;navigational;0.61;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;valor semestre regencia de farmacia;90;0;informational;0.46;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;donde puedo estudiar regencia de farmacia;90;;informational;1.58;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;donde estudiar regencia de farmacia virtual;90;;informational;1.08;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;qué es la red nacional de farmacovigilancia;90;;informational;;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;farmacovigilancia empleo;90;;informational;;;;Farmacovigilancia;baja;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;empleo farmacovigilancia;90;;informational;;;;Farmacovigilancia;baja;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;donde estudiar auxiliar de farmacia en bogotá;90;46;informational;0.49;;;Auxiliar de farmacia;baja;Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso
+oportunidad;cuanto gana un auxiliar de farmacia;90;60;informational;;;;Auxiliar de farmacia;baja;Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso
+oportunidad;empleo auxiliar de farmacia barranquilla;90;;navigational;;;;Auxiliar de farmacia;baja;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;cuanto gana un auxiliar de farmacia en colombia;90;21;informational;;;;Auxiliar de farmacia;baja;Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso
+oportunidad;curso de auxiliar de farmacia;90;0;informational;0.68;;;Auxiliar de farmacia;baja;Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso
+oportunidad;cuánto gana un auxiliar de farmacia;90;60;informational;;;;Auxiliar de farmacia;baja;Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso
+oportunidad;cursos de auxiliar de farmacia;90;0;informational;0.68;;;Auxiliar de farmacia;baja;Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso
+oportunidad;verificacion registro sanitario invima;90;;informational;;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;cajas de registro sanitario;90;52;commercial;;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;verificar registro sanitario invima;90;35;informational;;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;qué es registro sanitario;90;0;informational;;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;que es registro sanitario;90;0;informational;;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;caja de registro sanitario;90;52;informational;;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;ejemplos de buenas practicas de manufactura en alimentos;90;0;informational;4.08;;;BPM;baja;Guía 'qué son las BPM' enlazada al curso BPM
+oportunidad;reporte trimestral tecnovigilancia;90;51;informational;;;;Tecnovigilancia;baja;Crear guía tecnovigilancia + reporte + curso
+oportunidad;tecnovigilancia reporte trimestral;90;51;informational;;;;Tecnovigilancia;baja;Crear guía tecnovigilancia + reporte + curso
+oportunidad;red nacional de tecnovigilancia;90;;navigational;;;;Tecnovigilancia;baja;Crear guía tecnovigilancia + reporte + curso
+oportunidad;tecnovigilancia reporte en cero;90;;informational;;;;Tecnovigilancia;baja;Crear guía tecnovigilancia + reporte + curso
+oportunidad;programa de tecnovigilancia;90;10;informational;;;;Tecnovigilancia;baja;Crear guía tecnovigilancia + reporte + curso
+oportunidad;que es un servicio farmaceutico;90;0;informational;;;;Servicio farmacéutico;baja;Consolidar las 12 URLs en una página fuerte
+oportunidad;cursos de visitador medico;90;0;informational;0.74;;;Visitador médico;baja;Crear página visitador médico (qué hace, curso, empleo)
+oportunidad;visitador medico vacantes;90;57;navigational;0.06;;;Visitador médico;baja;Crear página visitador médico (qué hace, curso, empleo)
+oportunidad;vacantes visitador medico;90;57;informational;0.06;;;Visitador médico;baja;Crear página visitador médico (qué hace, curso, empleo)
+oportunidad;visitador medico barranquilla;90;52;navigational;0.02;;;Visitador médico;baja;Crear página visitador médico (qué hace, curso, empleo)
+oportunidad;vacante visitador medico;90;57;navigational;0.06;;;Visitador médico;baja;Crear página visitador médico (qué hace, curso, empleo)
+oportunidad;curso de visitador medico;90;0;informational;0.74;;;Visitador médico;baja;Crear página visitador médico (qué hace, curso, empleo)
+oportunidad;cuando es el dia del regente de farmacia;70;;informational;;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;regente de farmacia medellin;70;0;navigational;0.01;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;donde estudiar regente de farmacia;70;;informational;0.77;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;regente de farmacia empleo medellin;70;52;navigational;0.01;;;Regencia de farmacia;baja;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;empleo regente de farmacia medellin;70;52;navigational;0.01;;;Regencia de farmacia;baja;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;regencia de farmacia bogotá;70;0;navigational;1.03;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;regencia de farmacia medellin;70;0;navigational;0.01;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;estudiar regencia de farmacia;70;54;informational;0.54;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;regencia de farmacia pereira;70;;navigational;;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;regencia de farmacia uptc;70;52;navigational;;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;donde estudiar regencia de farmacia;70;10;informational;0.77;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;estudiar regencia de farmacia virtual;70;;navigational;1.09;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;regencia de farmacia en medellin;70;0;navigational;0.01;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;reporte farmacovigilancia;70;0;informational;;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;programa de farmacovigilancia;70;10;informational;;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;reportes farmacovigilancia;70;0;informational;;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;invima curso vigiflow;70;;informational;;;;Cursos INVIMA;baja;Optimizar título/H1 de la página del curso INVIMA (virtual, vigiflow)
+oportunidad;curso tecnovigilancia invima;70;;informational;;;;Cursos INVIMA;baja;Optimizar título/H1 de la página del curso INVIMA (virtual, vigiflow)
+oportunidad;registro para sanitario;70;8;informational;0.05;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;registro sanitario invima pdf;70;4;informational;;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;registro sanitario de predio pecuario;70;;informational;;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;que son buenas practicas de manufactura en alimentos;70;0;informational;;;;BPM;baja;Guía 'qué son las BPM' enlazada al curso BPM
+oportunidad;manual de buenas practicas de manufactura;70;0;informational;;;;BPM;baja;Guía 'qué son las BPM' enlazada al curso BPM
+oportunidad;capacitacion en buenas practicas de manufactura;70;52;informational;0.64;;;BPM;baja;Guía 'qué son las BPM' enlazada al curso BPM
+oportunidad;tecnovigilancia reporte trimestral en cero;70;;informational;;;;Tecnovigilancia;baja;Crear guía tecnovigilancia + reporte + curso
+oportunidad;programa nacional de tecnovigilancia;70;54;informational;;;;Tecnovigilancia;baja;Crear guía tecnovigilancia + reporte + curso
+oportunidad;tecnovigilancia invima reporte;70;;navigational;;;;Tecnovigilancia;baja;Crear guía tecnovigilancia + reporte + curso
+oportunidad;reporte en cero tecnovigilancia;70;;informational;;;;Tecnovigilancia;baja;Crear guía tecnovigilancia + reporte + curso
+oportunidad;que es tecnovigilancia en salud;70;;informational;;;;Tecnovigilancia;baja;Crear guía tecnovigilancia + reporte + curso
+oportunidad;modelo de gestion del servicio farmaceutico;70;0;informational;;;;Servicio farmacéutico;baja;Consolidar las 12 URLs en una página fuerte
+oportunidad;visitador medico bucaramanga;70;;navigational;0.36;;;Visitador médico;baja;Crear página visitador médico (qué hace, curso, empleo)
+oportunidad;diplomado visitador medico;70;49;informational;1.76;;;Visitador médico;baja;Crear página visitador médico (qué hace, curso, empleo)
+oportunidad;regente de farmacia de lunes a viernes;50;;navigational;0.01;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;regente de farmacia donde estudiar;50;;navigational;0.35;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;cuánto gana un regente de farmacia;50;55;informational;;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;oferta laboral regente de farmacia;50;;navigational;0.07;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;empleos regente de farmacia cali;50;52;navigational;0.01;;;Regencia de farmacia;baja;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;empleo regente de farmacia medellín;50;52;navigational;0.03;;;Regencia de farmacia;baja;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;regente de farmacia medellín;50;0;navigational;0.44;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;empleo regente de farmacia cali;50;52;navigational;0.01;;;Regencia de farmacia;baja;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;empleos regente de farmacia medellín;50;52;navigational;0.03;;;Regencia de farmacia;baja;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;donde estudiar regente de farmacia en medellin;50;;informational;0.59;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;funciones de un regente de farmacia;50;51;informational;;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;funciones del regente de farmacia;50;0;informational;;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;cuanto gana un regente de farmacia;50;55;informational;;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;unab regencia de farmacia;50;;navigational;0.16;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;regencia de farmacia medellín;50;0;navigational;0.44;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;regencia de farmacia villavicencio;50;52;navigational;0.79;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;regencia de farmacia udea;50;54;navigational;;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;donde estudiar regencia de farmacia en medellin;50;;informational;0.59;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;regencia de farmacia manizales;50;52;navigational;0.36;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;manual de farmacovigilancia;50;48;informational;;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;inscripcion farmacovigilancia;50;;informational;;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;qué es el programa nacional de farmacovigilancia;50;;informational;;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;reportes de farmacovigilancia;50;0;informational;;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;curso de farmacovigilancia;50;;informational;1.81;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;farmacovigilancia en colombia;50;15;informational;4.33;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;curso farmacovigilancia;50;;informational;0.64;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;red nacional de farmacovigilancia;50;52;navigational;;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;asociación colombiana de farmacovigilancia;50;;navigational;;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;farmacovigilancia colombia;50;15;informational;4.33;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;farmacovigilancia curso;50;;informational;0.64;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;programa nacional de farmacovigilancia;50;51;informational;;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;reporte de farmacovigilancia;50;0;informational;;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;curso de tecnovigilancia invima;50;;informational;2.25;;;Cursos INVIMA;baja;Optimizar título/H1 de la página del curso INVIMA (virtual, vigiflow)
+oportunidad;registro sanitario de medicamentos;50;16;informational;0.53;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;buscar registro sanitario invima;50;;transactional;;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;que es registro sanitario invima;50;52;informational;;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;descargar certificado registro sanitario de predio pecuario;50;;transactional;;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;que es el registro sanitario invima;50;52;informational;;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;invima verificar registro sanitario;50;35;informational;;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;caja de registro sanitario pvc;50;;transactional;;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;que es un registro sanitario invima;50;52;informational;;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;buscar registro sanitario;50;55;informational;;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;invima verificacion registro sanitario;50;;informational;;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;buenas practicas de manufactura pdf;50;15;informational;;;;BPM;baja;Guía 'qué son las BPM' enlazada al curso BPM
+oportunidad;buenas practicas de manufactura en colombia;50;;informational;;;;BPM;baja;Guía 'qué son las BPM' enlazada al curso BPM
+oportunidad;curso de buenas practicas de manufactura;50;0;informational;0.74;;;BPM;baja;Guía 'qué son las BPM' enlazada al curso BPM
+oportunidad;buenas practicas de manufactura curso;50;0;informational;0.74;;;BPM;baja;Guía 'qué son las BPM' enlazada al curso BPM
+oportunidad;buenas practicas de manufactura colombia;50;15;informational;;;;BPM;baja;Guía 'qué son las BPM' enlazada al curso BPM
+oportunidad;reporte invima tecnovigilancia;50;;informational;;;;Tecnovigilancia;baja;Crear guía tecnovigilancia + reporte + curso
+oportunidad;reporte de tecnovigilancia invima;50;;informational;;;;Tecnovigilancia;baja;Crear guía tecnovigilancia + reporte + curso
+oportunidad;manual de tecnovigilancia;50;49;informational;;;;Tecnovigilancia;baja;Crear guía tecnovigilancia + reporte + curso
+oportunidad;inscripcion tecnovigilancia;50;;navigational;;;;Tecnovigilancia;baja;Crear guía tecnovigilancia + reporte + curso
+oportunidad;funciones del servicio farmaceutico;50;0;informational;;;;Servicio farmacéutico;baja;Consolidar las 12 URLs en una página fuerte
+oportunidad;objetivos del servicio farmaceutico;50;0;informational;;;;Servicio farmacéutico;baja;Consolidar las 12 URLs en una página fuerte
+oportunidad;visitador medico medellin;50;55;navigational;0.02;;;Visitador médico;baja;Crear página visitador médico (qué hace, curso, empleo)
+oportunidad;visitador medico cali;50;55;navigational;;;;Visitador médico;baja;Crear página visitador médico (qué hace, curso, empleo)
+oportunidad;visitador medico sin experiencia;50;52;informational;0.01;;;Visitador médico;baja;Crear página visitador médico (qué hace, curso, empleo)
+oportunidad;regente de farmacia empleo bucaramanga;40;;navigational;;;;Regencia de farmacia;baja;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;regente de farmacia computrabajo;40;0;navigational;;;;Regencia de farmacia;baja;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;empleo para regente de farmacia;40;0;navigational;;;;Regencia de farmacia;baja;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;dia del regente de farmacia en colombia 2025;40;;navigational;;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;empleo regente de farmacia bucaramanga;40;;navigational;;;;Regencia de farmacia;baja;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;cuanto dura la carrera de regente de farmacia;40;;informational;;;;Regencia de farmacia;baja;Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos
+oportunidad;farmacovigilancia pasiva;40;;informational;;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;farmacovigilancia activa;40;54;informational;;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;diplomado farmacovigilancia;40;;informational;0.15;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;diplomado en farmacovigilancia;40;;informational;0.15;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;vigiflow invima curso;40;;informational;;;;Cursos INVIMA;baja;Optimizar título/H1 de la página del curso INVIMA (virtual, vigiflow)
+oportunidad;registro sanitario consulta invima;40;22;informational;;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;digemid registro sanitario;40;;navigational;;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;registro sanitario en colombia;40;13;informational;0.29;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;invima registro sanitario gratis;40;;informational;0.68;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;registro sanitario rsa;40;;informational;0.4;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;registro sanitario colombia;40;13;informational;0.29;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;listado de productos que no requieren registro sanitario invima;40;1;informational;;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;registro sanitario digemid;40;;navigational;;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;consultar registro sanitario invima colombia;40;;informational;;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;consulta registro sanitario invima colombia;40;;navigational;;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;ejemplo de buenas practicas de manufactura;40;0;informational;;;;BPM;baja;Guía 'qué son las BPM' enlazada al curso BPM
+oportunidad;buenas practicas de manufactura y haccp;40;55;informational;1.6;;;BPM;baja;Guía 'qué son las BPM' enlazada al curso BPM
+oportunidad;curso de tecnovigilancia;40;;informational;0.34;;;Tecnovigilancia;baja;Crear guía tecnovigilancia + reporte + curso
+oportunidad;invima tecnovigilancia reporte;40;;navigational;;;;Tecnovigilancia;baja;Crear guía tecnovigilancia + reporte + curso
+oportunidad;reporte tecnovigilancia en cero;40;;informational;;;;Tecnovigilancia;baja;Crear guía tecnovigilancia + reporte + curso
+oportunidad;reporte tecnovigilancia en cero invima;40;15;informational;;;;Tecnovigilancia;baja;Crear guía tecnovigilancia + reporte + curso
+oportunidad;areas del servicio farmaceutico;40;15;informational;;;;Servicio farmacéutico;baja;Consolidar las 12 URLs en una página fuerte
+oportunidad;servicio farmaceutico dependiente;40;16;informational;;;;Servicio farmacéutico;baja;Consolidar las 12 URLs en una página fuerte
+oportunidad;proceso de dispensacion de medicamentos;40;52;informational;;;;Dispensación;baja;Guía dispensación de medicamentos + curso
+oportunidad;visitador medico cuanto gana;40;;informational;;;;Visitador médico;baja;Crear página visitador médico (qué hace, curso, empleo)
+oportunidad;que es visitador medico;40;10;informational;;;;Visitador médico;baja;Crear página visitador médico (qué hace, curso, empleo)
+oportunidad;cuanto gana un visitador medico en colombia;40;59;informational;;;;Visitador médico;baja;Crear página visitador médico (qué hace, curso, empleo)
+oportunidad;cuanto gana un visitador medico;40;;informational;;;;Visitador médico;baja;Crear página visitador médico (qué hace, curso, empleo)
+oportunidad;normatividad de farmacovigilancia en colombia;30;;informational;;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;farmacovigilancia ejemplos;30;;informational;;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;objetivos de la farmacovigilancia;30;12;informational;;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;farmacovigilancia pdf;30;54;informational;;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;que es farmacovigilancia y tecnovigilancia;30;51;informational;;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;inscripción farmacovigilancia invima;30;;navigational;;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;prm farmacovigilancia;30;;informational;;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;reporte farmacovigilancia invima;30;13;informational;;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;que es farmacovigilancia en farmacia;30;;informational;;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;farmacovigilancia en farmacia;30;;informational;;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;reporte de farmacovigilancia invima;30;;informational;;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;reportes farmacovigilancia invima;30;13;informational;;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;farmacovigilancia inscripcion;30;;navigational;;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;formato de farmacovigilancia;30;;informational;;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;farmacovigilancia activa y pasiva;30;;informational;;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;inscripcion farmacovigilancia invima;30;;navigational;;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;curso farmacovigilancia invima;30;;informational;;;;Farmacovigilancia;baja;Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso
+oportunidad;curso reactivovigilancia invima;30;;informational;;;;Cursos INVIMA;baja;Optimizar título/H1 de la página del curso INVIMA (virtual, vigiflow)
+oportunidad;invima curso tecnovigilancia;30;;informational;;;;Cursos INVIMA;baja;Optimizar título/H1 de la página del curso INVIMA (virtual, vigiflow)
+oportunidad;curso tecnovigilancia invima 2026;30;;commercial;;;;Cursos INVIMA;baja;Optimizar título/H1 de la página del curso INVIMA (virtual, vigiflow)
+oportunidad;verificacion de registro sanitario invima;30;;informational;0.47;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;invima registro sanitario consulta en linea;30;;navigational;;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;consulta de registro sanitario colombia;30;22;navigational;;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;registro sanitario cofepris;30;54;navigational;;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;como verificar un registro sanitario en colombia;30;0;informational;;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;consulte su registro sanitario;30;;transactional;;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;invima agil registro sanitario;30;;navigational;0.7;;;Registro sanitario INVIMA;baja;Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ)
+oportunidad;que significa buenas practicas de manufactura;30;0;informational;;;;BPM;baja;Guía 'qué son las BPM' enlazada al curso BPM
+oportunidad;que es tecnovigilancia en farmacia;30;;informational;;;;Tecnovigilancia;baja;Crear guía tecnovigilancia + reporte + curso
+oportunidad;reportes tecnovigilancia invima;30;;informational;;;;Tecnovigilancia;baja;Crear guía tecnovigilancia + reporte + curso
+oportunidad;que es la tecnovigilancia en salud;30;;informational;;;;Tecnovigilancia;baja;Crear guía tecnovigilancia + reporte + curso
+oportunidad;resolucion tecnovigilancia;30;;navigational;;;;Tecnovigilancia;baja;Crear guía tecnovigilancia + reporte + curso
+oportunidad;los actores del programa de tecnovigilancia son;30;;informational;;;;Tecnovigilancia;baja;Crear guía tecnovigilancia + reporte + curso
+oportunidad;formato de tecnovigilancia invima pdf;30;;informational;;;;Tecnovigilancia;baja;Crear guía tecnovigilancia + reporte + curso
+oportunidad;los principios que rigen el programa de tecnovigilancia son;30;;informational;;;;Tecnovigilancia;baja;Crear guía tecnovigilancia + reporte + curso
+oportunidad;servicio farmaceutico independiente;30;16;informational;;;;Servicio farmacéutico;baja;Consolidar las 12 URLs en una página fuerte
+oportunidad;visitador medico carrera;30;;navigational;;;;Visitador médico;baja;Crear página visitador médico (qué hace, curso, empleo)
+oportunidad;trabajo como visitador medico sin experiencia;30;;informational;;;;Visitador médico;baja;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;trabajo de visitador medico;30;0;informational;0.02;;;Visitador médico;baja;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+oportunidad;trabajo visitador medico sin experiencia;30;;informational;;;;Visitador médico;baja;Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos
+posicionada;curso invima;480;2;informational;0.5;13;/curso-de-registro-sanitario-de-medicamentos-ante-el-invima;;alta;Empujar a top 10: mejorar contenido, título y enlaces internos
+posicionada;atorvastatina dosis;260;0;informational;;19;/articulos/atorvastatina-para-que-sirve;;alta;Empujar a top 10: mejorar contenido, título y enlaces internos
+posicionada;registro de invima;260;23;informational;0.49000000953674316;18;/articulos/como-consultar-registro-sanitario-invima;;alta;Empujar a top 10: mejorar contenido, título y enlaces internos
+posicionada;buscapina pastillas;210;0;informational;0.15000000596046448;18;/articulos/buscapina-para-que-sirve;;alta;Empujar a top 10: mejorar contenido, título y enlaces internos
+posicionada;clorhidrato de metformina;210;5;informational;0.019999999552965164;14;/articulos/metformina-para-que-sirve;;alta;Empujar a top 10: mejorar contenido, título y enlaces internos
+posicionada;consulta invima registros;210;24;informational;;16;/articulos/como-consultar-registro-sanitario-invima;;alta;Empujar a top 10: mejorar contenido, título y enlaces internos
+posicionada;doxiciclina mk;210;0;informational;0.029999999329447746;20;/articulos/doxiciclina-para-que-sirve;;alta;Empujar a top 10: mejorar contenido, título y enlaces internos
+posicionada;registro invima medicamentos;210;21;informational;0.6499999761581421;15;/articulos/como-consultar-registro-sanitario-invima;;alta;Empujar a top 10: mejorar contenido, título y enlaces internos
+posicionada;orlistat que es;390;9;informational;;24;/vademecum/orlistat;;media;Empujar a top 10: mejorar contenido, título y enlaces internos
+posicionada;anticoagulantes medicamentos;320;0;informational;;28;/vademecum/medicamentos-anticoagulantes;;media;Empujar a top 10: mejorar contenido, título y enlaces internos
+posicionada;consulta registro invima alimentos;260;23;informational;0.36000001430511475;25;/articulos/como-consultar-registro-sanitario-invima;;media;Empujar a top 10: mejorar contenido, título y enlaces internos
+posicionada;pastilla buscapina;210;0;transactional;0.15000000596046448;22;/articulos/buscapina-para-que-sirve;;media;Empujar a top 10: mejorar contenido, título y enlaces internos
+posicionada;resolucion 3157 de 2018;170;0;navigational;;21;/articulos/cursos-gratis-estudios-de-estabilidad;;media;Empujar a top 10: mejorar contenido, título y enlaces internos
+posicionada;cefalexina para que sirve;40500;0;informational;0.009999999776482582;61;/articulos/cefalexina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;orlistat pastilla;1000;0;transactional;0.1599999964237213;55;/vademecum/orlistat;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;como se toma la metformina;590;3;informational;;57;/articulos/metformina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;amoxicilina para amigdalitis;480;0;informational;0.17000000178813934;49;/articulos/amoxicilina-para-que-sirve;;baja;Mejorar contenido y enlaces internos
+posicionada;amoxicilina tabletas;480;0;transactional;0.009999999776482582;68;/articulos/amoxicilina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;antibióticos amoxicilina;480;0;informational;0.05000000074505806;103;/articulos/amoxicilina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;buscapina para desinflamar;480;0;informational;0.3400000035762787;54;/articulos/buscapina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;como se toma la amoxicilina;480;0;informational;;61;/articulos/amoxicilina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;componentes de la buscapina;480;0;informational;0.5799999833106995;60;/articulos/buscapina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;diclofenaco crema para que sirve;480;0;informational;0.1899999976158142;69;/articulos/diclofenaco-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;efectos secundarios de la azitromicina;480;0;informational;;50;/articulos/azitromicina-para-que-sirve;;baja;Mejorar contenido y enlaces internos
+posicionada;efectos secundarios del ibuprofeno;480;0;informational;;58;/articulos/ibuprofeno-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;ibuprofeno dosis adultos;480;0;informational;0.5799999833106995;65;/articulos/ibuprofeno-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;ibuprofeno efectos secundarios;480;0;informational;;56;/articulos/ibuprofeno-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;la sertralina da sueño;480;0;informational;;100;/articulos/sertralina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;omeprazol para que es;480;0;informational;;61;/articulos/omeprazol-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;para que sirve el losartan 50 mg;480;0;informational;;50;/articulos/losartan-para-que-sirve;;baja;Mejorar contenido y enlaces internos
+posicionada;para que sirve la pastilla omeprazol;480;4;informational;;83;/articulos/omeprazol-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;tratamiento para infección urinaria;480;25;commercial;0.09000000357627869;66;/articulos/infeccion-urinaria-sintomas-tratamiento;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;10 consecuencias de la anemia;390;4;informational;;95;/articulos/anemia-sintomas-y-alimentos-con-hierro;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;adelgazante pastillas;390;21;transactional;0.23999999463558197;78;/articulos/pastillas-para-adelgazar-riesgos;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;adelgazantes en pastillas;390;11;commercial;0.38999998569488525;55;/articulos/pastillas-para-adelgazar-riesgos;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;amoxicilina efectos secundarios;390;0;informational;;71;/articulos/amoxicilina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;antibiotico cefalexina;390;0;informational;;46;/articulos/cefalexina-para-que-sirve;;baja;Mejorar contenido y enlaces internos
+posicionada;buscapina compuesta que contiene;390;0;informational;0.7799999713897705;65;/articulos/buscapina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;cada cuantas horas se toma la amoxicilina;390;0;informational;;64;/articulos/amoxicilina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;causas higado graso;390;8;informational;0.23000000417232513;80;/articulos/higado-graso-sintomas-y-tratamiento;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;como tomar la metformina;390;7;informational;;57;/articulos/metformina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;cuando es presion alta;390;18;informational;;99;/articulos/presion-alta-sintomas-y-como-bajarla;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;cuando es presión alta;390;20;informational;;78;/articulos/presion-alta-sintomas-y-como-bajarla;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;cuáles son los síntomas de una infección urinaria;390;9;informational;;89;/articulos/infeccion-urinaria-sintomas-tratamiento;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;diclofenaco gel 1 para que sirve;390;0;informational;0.1599999964237213;72;/articulos/diclofenaco-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;doxiciclina dosis adultos;390;0;informational;;84;/articulos/doxiciclina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;efectos secundarios amoxicilina;390;0;informational;;70;/articulos/amoxicilina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;efectos secundarios de la amoxicilina;390;0;informational;;69;/articulos/amoxicilina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;higado graso causas;390;8;informational;0.23000000417232513;88;/articulos/higado-graso-sintomas-y-tratamiento;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;hígado graso: causas;390;8;informational;0.23000000417232513;75;/articulos/higado-graso-sintomas-y-tratamiento;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;la amoxicilina sirve para la amigdalitis;390;0;informational;;70;/articulos/amoxicilina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;la amoxicilina sirve para la cistitis;390;1;informational;;62;/articulos/amoxicilina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;la buscapina sirve para el dolor de estómago;390;0;informational;0.47999998927116394;55;/articulos/buscapina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;mal de orin;390;5;informational;;77;/articulos/infeccion-urinaria-sintomas-tratamiento;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;mal de orín;390;15;informational;;76;/articulos/infeccion-urinaria-sintomas-tratamiento;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;menu saludable para una semana;390;0;informational;0.4399999976158142;45;/articulos/menu-semanal-saludable-para-bajar-de-peso;;baja;Mejorar contenido y enlaces internos
+posicionada;menú saludable para la semana;390;0;informational;0.4399999976158142;50;/articulos/menu-semanal-saludable-para-bajar-de-peso;;baja;Mejorar contenido y enlaces internos
+posicionada;menú saludable para una semana;390;0;informational;0.4399999976158142;38;/articulos/menu-semanal-saludable-para-bajar-de-peso;;baja;Mejorar contenido y enlaces internos
+posicionada;orlistat contraindicaciones;390;0;informational;;51;/vademecum/orlistat;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;para que sirve el amoxicilina;390;0;informational;;70;/articulos/amoxicilina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;para qué sirve el amoxicilina;390;0;informational;;71;/articulos/amoxicilina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;para qué sirve la sertralina de 25 mg;390;0;informational;0.1899999976158142;70;/articulos/sertralina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;qué efectos secundarios tiene la atorvastatina;390;0;informational;;61;/articulos/atorvastatina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;seguridad y salud en el trabajo curso;390;0;informational;0.6499999761581421;67;/curso-de-seguridad-y-salud-en-el-trabajo;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;acido folico como tomarlo;320;4;informational;;72;/articulos/acido-folico-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;amoxicilina para infeccion urinaria;320;0;informational;;73;/articulos/amoxicilina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;anticoagulante medicamento;320;0;informational;;77;/vademecum/medicamentos-anticoagulantes;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;anticoagulante medicamentos;320;0;informational;;75;/vademecum/medicamentos-anticoagulantes;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;azitromicina para que es;320;0;informational;;55;/articulos/azitromicina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;buscapina sirve para la diarrea;320;0;informational;0.25999999046325684;50;/articulos/buscapina-para-que-sirve;;baja;Mejorar contenido y enlaces internos
+posicionada;cefalexina para que sirve para la garganta;320;0;informational;;47;/articulos/cefalexina-para-que-sirve;;baja;Mejorar contenido y enlaces internos
+posicionada;curso bpm;320;0;informational;0.7699999809265137;62;/curso-de-buenas-practicas-de-manufactura-bpm;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;metformina para que es;320;0;informational;;63;/articulos/metformina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;para qué sirve el medicamento rosuvastatina;320;0;informational;;62;/vademecum/rosuvastatina;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;phva ciclo;320;1;informational;;64;/articulos/ciclo-phva-mejora-continua;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;presión alta cuanto es;320;24;informational;;84;/articulos/presion-alta-sintomas-y-como-bajarla;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;presión alta cuánto es;320;22;informational;;73;/articulos/presion-alta-sintomas-y-como-bajarla;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;que causa el hígado graso;320;10;informational;0.3400000035762787;47;/articulos/higado-graso-sintomas-y-tratamiento;;baja;Mejorar contenido y enlaces internos
+posicionada;que es gestion de proyectos;320;2;informational;0.4099999964237213;91;/articulos/que-es-la-gestion-de-proyectos;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;se puede tomar omeprazol en la noche;320;0;informational;;86;/articulos/omeprazol-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;amoxicilina como tomar;260;0;informational;;49;/articulos/amoxicilina-para-que-sirve;;baja;Mejorar contenido y enlaces internos
+posicionada;amoxicilina para dolor de garganta;260;5;informational;0.14000000059604645;68;/articulos/amoxicilina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;asma tratamiento;260;13;informational;0.019999999552965164;76;/articulos/asma-bronquial-sintomas-y-tratamiento;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;asma tratamientos;260;18;informational;0.019999999552965164;73;/articulos/asma-bronquial-sintomas-y-tratamiento;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;asma: tratamientos;260;11;informational;0.019999999552965164;37;/articulos/asma-bronquial-sintomas-y-tratamiento;;baja;Mejorar contenido y enlaces internos
+posicionada;atorvastatina contraindicaciones;260;0;informational;;64;/articulos/atorvastatina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;bactrim forte para que sirve;260;0;informational;;59;/articulos/trimetoprim-sulfametoxazol-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;buscapina duo para que sirve;260;0;informational;;65;/articulos/buscapina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;como tomar acido folico;260;4;informational;;71;/articulos/acido-folico-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;como tomar omeprazol;260;0;informational;;67;/articulos/omeprazol-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;curso 50 horas sst;260;0;informational;0.8799999952316284;60;/articulos/cursos-de-seguridad-y-salud-en-el-trabajo-sst-gratis;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;curso de 50 horas;260;0;informational;1.2300000190734863;60;/articulos/cursos-de-seguridad-y-salud-en-el-trabajo-sst-gratis;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;curso sst;260;0;informational;0.8999999761581421;58;/articulos/cursos-de-seguridad-y-salud-en-el-trabajo-sst-gratis;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;cuál es el ácido fólico;260;39;informational;0.009999999776482582;85;/articulos/acido-folico-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;cómo tomar amoxicilina;260;0;informational;;60;/articulos/amoxicilina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;diclofenaco efectos secundarios;260;0;informational;;78;/articulos/diclofenaco-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;diclofenaco pastillas para que sirve;260;0;informational;0.4300000071525574;81;/articulos/diclofenaco-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;losartán para que es;260;0;informational;;50;/articulos/losartan-para-que-sirve;;baja;Mejorar contenido y enlaces internos
+posicionada;losartán presentacion;260;0;informational;;41;/articulos/losartan-para-que-sirve;;baja;Mejorar contenido y enlaces internos
+posicionada;menú semanal;260;0;informational;0.20000000298023224;59;/articulos/menu-semanal-saludable-para-bajar-de-peso;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;metformina presentacion;260;0;informational;0.019999999552965164;75;/articulos/metformina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;orlistat para bajar de peso;260;0;transactional;0.75;71;/articulos/orlistat-para-bajar-de-peso;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;para que sirve el medicamento cefalexina;260;0;informational;;50;/articulos/cefalexina-para-que-sirve;;baja;Mejorar contenido y enlaces internos
+posicionada;para que sirve fosfomicina;260;0;informational;;53;/articulos/fosfomicina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;para que sirve la amoxicilina 500;260;0;informational;;66;/articulos/amoxicilina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;para que sirve la atorvastatina 40 mg;260;3;informational;;62;/articulos/atorvastatina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;para que sirve la metformina 500 mg;260;0;informational;;56;/articulos/metformina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;para que sirve la pastilla orlistat;260;0;informational;;60;/articulos/orlistat-para-bajar-de-peso;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;para que sirve omeprazol 20 mg;260;0;informational;;61;/articulos/omeprazol-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;para qué sirve omeprazol 20 mg;260;1;informational;;68;/articulos/omeprazol-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;pastas orlistat;260;0;informational;0.019999999552965164;49;/vademecum/orlistat;;baja;Mejorar contenido y enlaces internos
+posicionada;pastillas orlistat para que sirve;260;0;informational;;59;/articulos/orlistat-para-bajar-de-peso;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;pastillas para presion alta nombres;260;0;transactional;;64;/articulos/medicamentos-para-la-presion-alta;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;que es la tiroxina libre;260;0;informational;;66;/articulos/tsh-y-t4-libre;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;que gestion de proyectos;260;0;informational;0.33000001311302185;93;/articulos/que-es-la-gestion-de-proyectos;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;qué efectos secundarios tiene el losartán;260;0;informational;;43;/articulos/losartan-para-que-sirve;;baja;Mejorar contenido y enlaces internos
+posicionada;qué es doxiciclina;260;0;informational;;56;/articulos/doxiciclina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;qué es el ácido fólico y para qué sirve;260;5;informational;;89;/articulos/acido-folico-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;recomendaciones gastritis;260;0;informational;;74;/articulos/dieta-para-la-gastritis;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;sertralina 50 mg efectos secundarios;260;0;informational;;73;/articulos/sertralina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;sertralina para que es;260;0;informational;;71;/articulos/sertralina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;sintomas de higado graso inflamado;260;8;informational;0.36000001430511475;75;/articulos/higado-graso-sintomas-y-tratamiento;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;síntomas de hígado graso inflamado;260;25;informational;0.36000001430511475;78;/articulos/higado-graso-sintomas-y-tratamiento;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;ácido fólico como tomar;260;4;informational;;68;/articulos/acido-folico-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;ácido fólico para quedar embarazada;260;0;transactional;0.019999999552965164;74;/articulos/acido-folico-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;amoxicilina para que sirve para la garganta;210;2;informational;0.30000001192092896;70;/articulos/amoxicilina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;atorvastatina como se toma;210;0;informational;;53;/articulos/atorvastatina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;atorvastatina de 40 mg para que sirve;210;0;informational;0.03999999910593033;59;/articulos/atorvastatina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;atorvastatina de 40 mg para qué sirve;210;1;commercial;0.03999999910593033;52;/articulos/atorvastatina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;atorvastatina para que sirve de 20 mg;210;0;commercial;;53;/articulos/atorvastatina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;auxiliar de servicios farmaceuticos;210;0;informational;0.5400000214576721;97;/articulos/funciones-auxiliar-de-farmacia;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;auxiliar de servicios farmacéuticos;210;0;informational;0.5400000214576721;86;/articulos/funciones-auxiliar-de-farmacia;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;beneficios de tomar acido folico;210;3;informational;;41;/articulos/acido-folico-para-que-sirve;;baja;Mejorar contenido y enlaces internos
+posicionada;beneficios de tomar ácido fólico;210;4;informational;;85;/articulos/acido-folico-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;buscamint componentes;210;0;navigational;0.30000001192092896;80;/articulos/buscapina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;buscapina compuesta cada cuánto se toma;210;0;informational;0.7599999904632568;75;/articulos/buscapina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;buscapina compuesta componentes;210;0;informational;0.8899999856948853;65;/articulos/buscapina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;carrera en farmaceutica;210;0;informational;0.7400000095367432;44;/carreras;;baja;Mejorar contenido y enlaces internos
+posicionada;cefalexina 500 sirve para la garganta;210;0;informational;;45;/articulos/cefalexina-para-que-sirve;;baja;Mejorar contenido y enlaces internos
+posicionada;cefalexina que es;210;0;informational;;79;/articulos/cefalexina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;cefalexina sirve para la gripe;210;0;informational;;43;/articulos/cefalexina-para-que-sirve;;baja;Mejorar contenido y enlaces internos
+posicionada;colegio nacional de químicos farmacéuticos de colombia;210;0;navigational;0.03999999910593033;47;/articulos/carrera-de-quimica-farmaceutica-en-colombia;;baja;Mejorar contenido y enlaces internos
+posicionada;como tomar el metronidazol;210;0;informational;;69;/articulos/metronidazol-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;componentes de la buscapina compuesta;210;0;informational;0.5699999928474426;42;/articulos/buscapina-para-que-sirve;;baja;Mejorar contenido y enlaces internos
+posicionada;contraindicaciones de la amoxicilina;210;0;informational;;69;/articulos/amoxicilina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;contraindicaciones de la rosuvastatina;210;0;navigational;;47;/vademecum/rosuvastatina;;baja;Mejorar contenido y enlaces internos
+posicionada;cual es el mejor medicamento para la hipertension arterial;210;0;informational;0.5099999904632568;69;/articulos/medicamentos-para-la-presion-alta;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;curso de sst;210;0;informational;0.9200000166893005;51;/articulos/cursos-de-seguridad-y-salud-en-el-trabajo-sst-gratis;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;cursos de sst;210;0;informational;0.9200000166893005;57;/articulos/cursos-de-seguridad-y-salud-en-el-trabajo-sst-gratis;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;cuáles son los síntomas de la tensión alta;210;25;informational;;67;/articulos/presion-alta-sintomas-y-como-bajarla;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;diclofenaco sirve para el dolor de muela;210;0;informational;0.36000001430511475;79;/articulos/diclofenaco-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;dieta para gastritis;210;0;informational;0.3700000047683716;60;/articulos/dieta-para-la-gastritis;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;dieta para la gastritis;210;0;informational;0.3700000047683716;54;/articulos/dieta-para-la-gastritis;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;dosis de prednisona en adultos;210;0;informational;;51;/vademecum/prednisona;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;doxiciclina jarabe;210;0;informational;;50;/articulos/doxiciclina-para-que-sirve;;baja;Mejorar contenido y enlaces internos
+posicionada;doxiclat para que sirve;210;0;informational;;69;/articulos/doxiciclina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;liraglutida dosis;210;0;informational;;39;/vademecum/liraglutida;;baja;Mejorar contenido y enlaces internos
+posicionada;medicamento hipertension;210;0;informational;;70;/vademecum/medicamentos-para-la-hipertension-arterial;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;medicamento orlistat;210;5;informational;0.009999999776482582;52;/vademecum/orlistat;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;metformina mecanismo de acción;210;0;informational;;71;/vademecum/metformina;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;naltrexona bupropión;210;0;informational;0.10999999940395355;39;/vademecum/naltrexona-bupropion;;baja;Mejorar contenido y enlaces internos
+posicionada;omeprazol dosis adulto;210;0;informational;;47;/articulos/omeprazol-para-que-sirve;;baja;Mejorar contenido y enlaces internos
+posicionada;omeprazol para la gastritis;210;0;informational;0.029999999329447746;68;/articulos/omeprazol-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;orlistat dosis;210;2;informational;;37;/vademecum/orlistat;;baja;Mejorar contenido y enlaces internos
+posicionada;para que sirve la pastilla sertralina;210;0;informational;;77;/articulos/sertralina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;para que sirve las pastillas atorvastatina;210;0;informational;;57;/articulos/atorvastatina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;para que sirven las pastillas atorvastatina;210;3;informational;;64;/articulos/atorvastatina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;pastillas para el asma adulto;210;0;transactional;;61;/articulos/asma-bronquial-sintomas-y-tratamiento;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;presion arterial 140/90;210;28;informational;;45;/articulos/presion-alta-sintomas-y-como-bajarla;;baja;Mejorar contenido y enlaces internos
+posicionada;que comer para la gastritis;210;0;informational;0.3700000047683716;59;/articulos/dieta-para-la-gastritis;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;que contiene la buscapina;210;0;informational;0.550000011920929;69;/articulos/buscapina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;que contiene la buscapina compuesta;210;0;informational;0.6399999856948853;66;/articulos/buscapina-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;que es el omeprazol;210;3;informational;;70;/articulos/omeprazol-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;que hacer si tengo la presion alta;210;10;informational;1.4500000476837158;76;/articulos/presion-alta-sintomas-y-como-bajarla;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;qué efectos secundarios tiene el orlistat;210;0;informational;;52;/articulos/orlistat-para-bajar-de-peso;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;qué es ácido fólico y para qué sirve;210;9;informational;;84;/articulos/acido-folico-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;secnidazol como se toma;210;0;informational;;49;/articulos/secnidazol-para-que-sirve;;baja;Mejorar contenido y enlaces internos
+posicionada;t4 libre que es;210;0;informational;;63;/articulos/tsh-y-t4-libre;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;tirzepatida dosis;210;0;informational;;42;/vademecum/tirzepatida;;baja;Mejorar contenido y enlaces internos
+posicionada;trimetoprima sulfametoxazol efectos secundarios;210;0;informational;;60;/articulos/trimetoprim-sulfametoxazol-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;trimetoprima-sulfametoxazol efectos secundarios;210;0;informational;;59;/articulos/trimetoprim-sulfametoxazol-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;trimetoprima/sulfametoxazol efectos secundarios;210;0;informational;;59;/articulos/trimetoprim-sulfametoxazol-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;warfarina mecanismo de accion;210;0;informational;;77;/vademecum/warfarina;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;warfarina mecanismo de acción;210;0;informational;;88;/vademecum/warfarina;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;ácido fólico 5 mg para que sirve;210;0;informational;0.05999999865889549;69;/articulos/acido-folico-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;tsh y t4 libre;170;0;transactional;;61;/articulos/tsh-y-t4-libre;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"
+posicionada;ácido fólico que vitamina es;170;22;informational;;85;/articulos/acido-folico-para-que-sirve;;baja;"Mantener; bajo valor comercial y competencia muy fuerte"

@@ -29,6 +29,7 @@ import { pool, POOL_MAX } from './db.js';
 import { CANDADOS, conCandado } from './lib/candado.js';
 import { createPreferenceRoute } from './routes/create-preference.js';
 import { mpWebhookRoute } from './routes/mp-webhook.js';
+import { crearWebhookPayPal } from './routes/paypal-webhook.js';
 import { leadCaptureRoute } from './routes/lead-capture.js';
 import { leadEventsRoute } from './routes/lead-events.js';
 import { listOrdersRoute } from './routes/list-orders.js';
@@ -171,6 +172,16 @@ app.get('/api/health', (_req, res) => {
     },
     database: process.env.DATABASE_URL ? 'configured' : 'missing',
     mercado_pago: process.env.MP_ACCESS_TOKEN ? 'configured' : 'missing',
+    // Solo el modo, nunca la clave: TEST-… es de prueba, APP_USR-… cobra de verdad.
+    mercado_pago_modo: !process.env.MP_ACCESS_TOKEN ? 'missing'
+      : process.env.MP_ACCESS_TOKEN.startsWith('TEST-') ? 'prueba'
+        : process.env.MP_ACCESS_TOKEN.startsWith('APP_USR-') ? 'produccion' : 'desconocido',
+    mercado_pago_webhook_firma: process.env.MP_WEBHOOK_SECRET ? 'configured' : 'missing',
+    mercado_pago_iva_cero: /^(si|sí|1|true)$/i.test(String(process.env.MP_IVA_CERO || '').trim()) ? 'si' : 'no',
+    // PayPal (lib/paypal.js): solo si está y en qué ambiente, nunca las claves.
+    paypal: process.env.PAYPAL_CLIENT_ID && process.env.PAYPAL_CLIENT_SECRET ? 'configured' : 'missing',
+    paypal_modo: String(process.env.PAYPAL_ENV || '').trim().toLowerCase() === 'live' ? 'live' : 'sandbox',
+    paypal_webhook: process.env.PAYPAL_WEBHOOK_ID ? 'configured' : 'missing',
     resend: process.env.RESEND_API_KEY ? 'configured' : 'missing',
     // Ventas de guías: sin el hottok, Hotmart no puede avisar las compras.
     hotmart_webhook: process.env.HOTMART_HOTTOK ? 'configured' : 'missing',
@@ -214,6 +225,8 @@ app.get('/api/health/db', async (_req, res) => {
 // ── Rutas de negocio ─────────────────────────────────────────
 app.post('/api/create-preference', createPreferenceRoute);
 app.post('/api/mp-webhook',         mpWebhookRoute);
+// PayPal (lib/paypal.js): respaldo del pago del curso en USD.
+app.post('/api/paypal-webhook',     crearWebhookPayPal());
 app.post('/api/lead-capture',       leadCaptureRoute);
 app.post('/api/lead-events',        leadEventsRoute);
 app.get('/api/list-orders',         listOrdersRoute);
@@ -488,6 +501,14 @@ async function start() {
             level: 'error', ns: 'aula', msg: 'El aula no pudo arrancar', error: e.message, code: e.code,
             hint: 'Revisa que AULA_STORAGE_DIR exista y sea escribible, y que la migración 029 se haya aplicado.',
           }));
+        }
+        // Certificados pagados de cursos completos que nadie emitió: se emiten ya.
+        try {
+          const { emitirPagadosPendientes } = await import('./lib/aula/certificado-automatico.js');
+          const r = await emitirPagadosPendientes(aulaDb, { log: (x) => console.error(JSON.stringify({ level: 'error', ns: 'aula', ...x })) });
+          console.log(JSON.stringify({ level: 'info', ns: 'aula', msg: 'Certificados pagados pendientes', ...r }));
+        } catch (e) {
+          console.error(JSON.stringify({ level: 'error', ns: 'aula', msg: 'No se revisaron los certificados pagados pendientes', error: e.message }));
         }
       }, { esperar: true });
     } catch (e) {

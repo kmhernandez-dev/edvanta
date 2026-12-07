@@ -38,8 +38,10 @@ export function createAulaRouter({
   now = () => new Date(),
   // Crea la preferencia de pago; las pruebas la reemplazan para no usar la red.
   crearPreferencia = null,
+  // Cliente de PayPal (lib/paypal.js); sin él se crea con las variables de entorno.
+  paypal = undefined,
 }) {
-  const deps = { db, storage, mailer, siteUrl, secureCookies, adminEmailHashes, notifyEmail, crearPreferencia };
+  const deps = { db, storage, mailer, siteUrl, secureCookies, adminEmailHashes, notifyEmail, crearPreferencia, paypal };
   const router = express.Router();
 
   router.use((_req, res, next) => {

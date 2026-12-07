@@ -258,7 +258,7 @@ export function contenidoAlianzas(alianzas, { email, whatsapp } = {}) {
  * enlazar y las preguntas (src/data/edvanta/recursosEstudiantes.js).
  *  guias  [{ nombre, url, area }] de industriaCursos50 con contenido propio
  */
-export function contenidoRecursosEstudiantes(r, { cursosPorArea = [], herramientas = [], guias = [], preguntas: faq = [], textoEnlace = '', htmlEnlace = '', url = '' } = {}) {
+export function contenidoRecursosEstudiantes(r, { cursosPorArea = [], herramientas = [], guias = [], materias = [], preguntas: faq = [], textoEnlace = '', htmlEnlace = '', url = '' } = {}) {
   const total = cursosPorArea.reduce((n, a) => n + a.cursos.length, 0);
   return [
     parrafo(r.lead),
@@ -266,6 +266,7 @@ export function contenidoRecursosEstudiantes(r, { cursosPorArea = [], herramient
       parrafo(r.certificado),
       cursosPorArea.map((a) => `<h3>${esc(a.area)}</h3>${parrafo(a.para)}${enlaces(a.cursos.map(([to, nombre]) => ({ url: to, nombre })))}`).join(''),
     ].join('')),
+    materias.length ? seccion('Materias de Química Farmacéutica: guías de estudio y recursos', `<ul>${materias.map((m) => `<li><a href="${esc(m.rutaQueEs)}">${esc(m.nombre)}</a> · <a href="${esc(m.rutaRecursos)}">recursos</a></li>`).join('')}</ul>`) : '',
     seccion('Guías de carrera: qué estudiar según el área en la que quieres trabajar', [
       `<h3>Por área</h3>${enlaces(guias.filter((g) => g.area))}`,
       `<h3>Por tema</h3>${enlaces(guias.filter((g) => !g.area))}`,
@@ -421,4 +422,17 @@ export function contenidoServicioMarketing(s) {
     seccion('Información que necesitamos', lista(s.informacion)),
     seccion('Preguntas frecuentes', preguntas(s.faq)),
   ].join('');
+}
+
+/** Política editorial, revisión clínica, equipo, fuentes y metodología: el texto de src/data/edvanta/eeat.js. */
+export function contenidoEditorial(p) {
+  if (!p) return '';
+  const secciones = (p.secciones || []).map((x) => `<section><h2>${esc(x.h)}</h2>${parrafo(x.p)}${lista(x.lista)}</section>`).join('');
+  return `${parrafo(p.lead)}${secciones}`;
+}
+
+/** Privacidad, términos, reembolsos…: el texto de src/data/legal.js. */
+export function contenidoLegal(doc) {
+  if (!doc) return '';
+  return `${parrafo(doc.updated)}${(doc.sections || []).map((x) => `<section><h2>${esc(x.h)}</h2>${parrafo(x.p)}</section>`).join('')}`;
 }

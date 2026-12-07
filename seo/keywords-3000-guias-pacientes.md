@@ -2,6 +2,8 @@
 
 **Fecha:** 25-nov-2026. **Detalle:** `seo/keywords-3000-guias-pacientes.csv`. **Se regenera con:** `node scripts/plan-keywords-guias-3000.mjs`.
 
+> **En espera (7-dic-2026).** Rige `seo/plan-recuperacion-core-update.md`: tras la caída del 22-nov no se publican páginas nuevas en serie. Este archivo es un mapa de búsquedas, no una orden de producción. Sirve para decidir qué preguntas se responden **dentro de páginas que ya existen** y, más adelante, qué páginas nuevas entran una por una con el workflow `/edvanta-articulos` y la revisión de Karla.
+
 ## Las tres comunidades con grupo de WhatsApp
 
 | Comunidad | Página | Keywords |

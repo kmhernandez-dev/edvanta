@@ -13,7 +13,12 @@ import App from './App.jsx'
 import { CartProvider } from './context/CartContext.jsx'
 import ErrorBoundary from './components/ErrorBoundary.jsx'
 
-createRoot(document.getElementById('root')).render(
+const raiz = document.getElementById('root')
+// El texto que ya trae la página (HTML estático) se conserva mientras carga la
+// aplicación: así no se borra lo que la persona ya estaba leyendo (App.jsx).
+window.__EDVANTA_HTML_INICIAL__ = raiz.innerHTML.trim() || null
+
+createRoot(raiz).render(
   <StrictMode>
     <ErrorBoundary>
       <BrowserRouter>

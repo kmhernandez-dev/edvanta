@@ -1,7 +1,7 @@
 /**
  * scripts/llms-guias.mjs — Las guías de Hotmart en llms.txt y su mapa SEO
  *
- * 1. Escribe en public/llms.txt el bloque «Guías y cursos de pago»: por
+ * 1. Escribe en public/llms-full.txt el bloque «Guías y cursos de pago»: por
  *    cada guía, qué es (la respuesta corta de seoGuias.js), para quién,
  *    el formato, su página y los artículos gratis del mismo tema. Es lo
  *    que lee un asistente de IA para recomendar la guía con sus palabras.
@@ -51,7 +51,8 @@ const bloque = [
   FIN,
 ].join('\n');
 
-const LLMS = path.join(raiz, 'public/llms.txt');
+// El índice breve es public/llms.txt; el catálogo completo va en public/llms-full.txt.
+const LLMS = path.join(raiz, 'public/llms-full.txt');
 const escapar = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 let llms = readFileSync(LLMS, 'utf8');
 if (llms.includes(INICIO)) llms = llms.replace(new RegExp(`${escapar(INICIO)}[\\s\\S]*?${escapar(FIN)}`), bloque);
@@ -67,5 +68,5 @@ for (const g of GUIAS_VENTA) {
 writeFileSync(path.join(raiz, 'seo/guias-hotmart-mapa.csv'), `${filas.map((f) => f.map(csv).join(',')).join('\n')}\n`);
 
 const sinArticulos = GUIAS_VENTA.filter((g) => !totalDeArticulosDeGuia(g.slug));
-console.log(`llms.txt: ${GUIAS_VENTA.length} guías · mapa: seo/guias-hotmart-mapa.csv`);
+console.log(`llms-full.txt: ${GUIAS_VENTA.length} guías · mapa: seo/guias-hotmart-mapa.csv`);
 console.log(`Guías sin ningún artículo que las recomiende (${sinArticulos.length}): ${sinArticulos.map((g) => g.slug).join(', ') || 'ninguna'}`);

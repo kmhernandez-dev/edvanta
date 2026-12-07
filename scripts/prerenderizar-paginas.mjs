@@ -42,12 +42,27 @@ const {
 const { categoriaIndexable } = await importar('src/lib/seo/indexabilidad.js');
 const { metaDeCategoria } = await importar('src/lib/seo/titulos.js');
 
+const { COMUNIDADES } = await importar('src/data/comunidadesSalud.js');
+const {
+  articulosParaPacientes, cuerpoDelInicio, cursosPropios, extraDeContigo,
+} = await importar('scripts/lib/enlaces-del-inicio.mjs');
+const {
+  cargarGrafoProfesional, contenidoCarreras, contenidoCompetencias, contenidoRutas,
+} = await importar('scripts/lib/contenido-grafo-profesional.mjs');
+const articulosPacientes = articulosParaPacientes(articulos, 30);
+
 const plantilla = readFileSync(path.join(dist, 'index.html'), 'utf8');
 
 const esc = (t) => String(t ?? '')
   .replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 
-function pagina({ titulo, descripcion, canonical, imagen = `${SITIO}/img/og-edvanta.png`, jsonLd = [], cuerpo = '', robots = null }) {
+/**
+ * idioma   otro idioma que el de la plantilla (es-CO): cambia <html lang>
+ *          y og:locale. Lo usan las páginas de Edvanta Brasil (pt-BR).
+ * alternos { hreflang: ruta } de las versiones en otros idiomas; la propia
+ *          página se agrega sola con su idioma.
+ */
+function pagina({ titulo, descripcion, canonical, imagen = `${SITIO}/img/og-edvanta.png`, jsonLd = [], cuerpo = '', robots = null, idioma = null, alternos = null }) {
   const t = esc(titulo);
   const d = esc(descripcion);
   let html = plantilla
@@ -63,6 +78,16 @@ function pagina({ titulo, descripcion, canonical, imagen = `${SITIO}/img/og-edva
     .replace(/(<meta name="twitter:image" content=")[^"]*(")/, `$1${imagen}$2`);
   if (robots) {
     html = html.replace(/<meta name="robots"[^>]*>/, `<meta name="robots" content="${esc(robots)}" />`);
+  }
+  if (idioma) {
+    html = html
+      .replace(/<html lang="[^"]*"/, `<html lang="${esc(idioma)}"`)
+      .replace(/(<meta property="og:locale" content=")[^"]*(")/, `$1${esc(idioma.replace('-', '_'))}$2`);
+  }
+  if (alternos) {
+    const enlaces = Object.entries({ ...(idioma ? { [idioma]: canonical } : {}), ...alternos })
+      .map(([lang, href]) => `    <link rel="alternate" hreflang="${esc(lang)}" href="${esc(href.startsWith('http') ? href : `${SITIO}${href}`)}" />`);
+    html = html.replace('</head>', `${enlaces.join('\n')}\n  </head>`);
   }
   const scripts = jsonLd.map((j) => `    <script type="application/ld+json" data-prerender>${JSON.stringify(j).replaceAll('</', '<\\/')}</script>`).join('\n');
   if (scripts) html = html.replace('</head>', `${scripts}\n  </head>`);
@@ -357,7 +382,7 @@ const htmlContigoHome = pagina({
     },
     migas([['Inicio', `${SITIO}/`], ['Edvanta Contigo', `${SITIO}/contigo`]]),
   ],
-  cuerpo: `<main><h1>${esc(CONTIGO.titulo)}</h1><p>${esc(CONTIGO.lead)}</p><ul>${CONTIGO_RUTAS.map((r) => `<li><a href="${esc(r.to)}">${esc(r.nombre)}</a> — ${esc(r.texto)}</li>`).join('')}</ul><p><a href="/contigo/tiroides">Salud tiroidea</a> · <a href="/mi-cuidado">Mi cuidado</a> · <a href="/contigo/planes">Planes</a></p>${avisoContigo}</main>`,
+  cuerpo: `<main><h1>${esc(CONTIGO.titulo)}</h1><p>${esc(CONTIGO.lead)}</p><ul>${CONTIGO_RUTAS.map((r) => `<li><a href="${esc(r.to)}">${esc(r.nombre)}</a> — ${esc(r.texto)}</li>`).join('')}</ul><p><a href="/contigo/tiroides">Salud tiroidea</a> · <a href="/mi-cuidado">Mi cuidado</a> · <a href="/contigo/planes">Planes</a></p>${extraDeContigo({ comunidades: COMUNIDADES, articulosPacientes })}${avisoContigo}</main>`,
 });
 escribir('contigo.html', htmlContigoHome);
 escribir('contigo/index.html', htmlContigoHome);
@@ -588,12 +613,26 @@ if (retosApi) {
   console.log(`Retos FST: ${retosApi.challenges.length} retos, ${Object.keys(retosApi.detalle).length} con sus días`);
 }
 
+// Hubs del grafo profesional: la lista de sus páginas (scripts/lib/contenido-grafo-profesional.mjs).
+const grafoProfesional = await cargarGrafoProfesional(SITIO);
+const contenidoDeHub = {
+  '/carreras': contenidoCarreras(grafoProfesional.carreras),
+  '/rutas': contenidoRutas(grafoProfesional.rutas),
+  '/competencias': contenidoCompetencias(grafoProfesional.competencias),
+};
+for (const r of RUTAS_FIJAS) {
+  if (contenidoDeHub[r.ruta]) r.contenido = `${contenidoDeHub[r.ruta]}${r.contenido || ''}`;
+}
+console.log(`Grafo profesional: ${grafoProfesional.carreras.length} carreras, ${grafoProfesional.rutas.length} rutas y ${grafoProfesional.competencias.length} competencias en sus hubs`);
+
 for (const r of RUTAS_FIJAS) {
   const canonical = `${SITIO}${r.ruta}`;
   const h1 = r.h1 || String(r.titulo).split(' | ')[0];
   const seccion = r.seccion || 'Edvanta';
   const enlaces = (r.enlaces || []).map(([nombre, to]) => `<li><a href="${esc(to)}">${esc(nombre)}</a></li>`).join('');
-  const cuerpo = `<main><nav aria-label="Ruta de navegación"><a href="/">Inicio</a> › ${esc(seccion)}</nav><h1>${esc(h1)}</h1><p>${esc(r.descripcion)}</p>${r.contenido || ''}${enlaces ? `<ul>${enlaces}</ul>` : ''}<p><a href="/">Volver al inicio</a></p></main>`;
+  // Las páginas en otro idioma (Edvanta Brasil) traen su propio inicio y textos.
+  const [inicio, inicioUrl] = r.inicio || ['Inicio', '/'];
+  const cuerpo = `<main><nav aria-label="Ruta de navegación"><a href="${esc(inicioUrl)}">${esc(inicio)}</a> › ${esc(seccion)}</nav><h1>${esc(h1)}</h1><p>${esc(r.descripcion)}</p>${r.contenido || ''}${enlaces ? `<ul>${enlaces}</ul>` : ''}<p><a href="${esc(inicioUrl)}">${esc(r.volver || 'Volver al inicio')}</a></p></main>`;
   const grafo = [
     {
       '@context': 'https://schema.org',
@@ -601,14 +640,21 @@ for (const r of RUTAS_FIJAS) {
       name: h1,
       description: r.descripcion,
       url: canonical,
-      inLanguage: 'es-CO',
+      inLanguage: r.idioma || 'es-CO',
       isPartOf: { '@type': 'WebSite', name: 'Edvanta', url: SITIO },
       publisher: { '@type': 'Organization', name: 'Edvanta', url: SITIO },
       ...(r.mainEntity ? { mainEntity: r.mainEntity } : {}),
       ...(r.reviewedBy ? { reviewedBy: r.reviewedBy } : {}),
       ...(r.relatedLink?.length ? { relatedLink: r.relatedLink } : {}),
+      // Páginas con fecha (vademécum, comunidades, casos…): autor y fecha de
+      // actualización para E-E-A-T; también la usa el sitemap como lastmod
+      // (chequeo GEO/SEO, 2-dic-2026). La revisora va en reviewedBy.
+      ...(r.fecha ? {
+        dateModified: String(r.fecha).slice(0, 10),
+        author: r.autor || { '@type': 'Organization', name: 'Edvanta', url: SITIO },
+      } : {}),
     },
-    migas([['Inicio', `${SITIO}/`], [seccion, `${SITIO}${r.seccionUrl || '/'}`], [h1, canonical]]),
+    migas([[inicio, `${SITIO}${inicioUrl}`], [seccion, `${SITIO}${r.seccionUrl || '/'}`], [h1, canonical]]),
   ];
   // Cada bloque va en su propio <script>: sin @context, Google lo ignora
   // (pasó con el FAQPage de recursos para estudiantes y la Person del perfil).
@@ -620,6 +666,8 @@ for (const r of RUTAS_FIJAS) {
     jsonLd: grafo,
     robots: r.robots || null,
     cuerpo,
+    idioma: r.idioma || null,
+    alternos: r.alternos || null,
   });
   escribir(`${r.ruta.slice(1)}.html`, html);
   escribir(`${r.ruta.slice(1)}/index.html`, html);
@@ -666,3 +714,17 @@ if (existsSync(rutaSitemap)) {
 }
 
 console.log(`Páginas fijas prerenderizadas: ${enSitemap.length} (herramientas, categorías, cursos en vivo, marketing y Contigo)`);
+
+// ── Inicio con contenido y enlaces para los buscadores ─────────────
+// dist/index.html es la plantilla de la app y el respaldo de rutas
+// internas: no se toca. El inicio estático va en dist/inicio.html y nginx
+// lo sirve solo para «/» (location = /). Ver scripts/lib/enlaces-del-inicio.mjs.
+let cursosDelInicio = [];
+try {
+  cursosDelInicio = await cursosPropios(SITIO);
+} catch (e) {
+  console.warn(`Inicio: no se pudo leer la API de cursos (${e.message}); va sin la lista de cursos.`);
+}
+const cuerpoInicio = cuerpoDelInicio({ cursos: cursosDelInicio, comunidades: COMUNIDADES, articulosPacientes });
+writeFileSync(path.join(dist, 'inicio.html'), plantilla.replace('<div id="root"></div>', `<div id="root">${cuerpoInicio}</div>`));
+console.log(`Inicio estático: ${cursosDelInicio.length} cursos, ${COMUNIDADES.length} grupos de apoyo y ${articulosPacientes.length} artículos enlazados`);

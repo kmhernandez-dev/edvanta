@@ -118,7 +118,19 @@ export async function emitirCertificado(db, user, courseId, { documento = null, 
     // Una petición a la vez por inscripción: dos clics no dan dos certificados.
     await tx.query('SELECT id FROM aula_enrollments WHERE id = $1 FOR UPDATE', [m.id]);
     const previo = await one(tx, 'SELECT * FROM aula_certificates WHERE enrollment_id = $1', [m.id]);
-    if (previo?.status === 'emitido') return vista(previo);
+    if (previo?.status === 'emitido') {
+      // Emitido solo (certificado-automatico.js) sin documento: quien lo pide
+      // con su documento lo agrega una vez. El nombre y el código no cambian.
+      if (doc && !previo.holder_document) {
+        const conDoc = await one(tx, 'UPDATE aula_certificates SET holder_document = $2 WHERE id = $1 RETURNING *', [previo.id, doc]);
+        await audit(tx, {
+          actor: user, action: 'certificado.documento', entityType: 'certificado', entityId: previo.id, courseId,
+          summary: `Documento agregado al certificado ${previo.code}.`,
+        });
+        return vista(conDoc);
+      }
+      return vista(previo);
+    }
     if (previo?.status === 'revocado') {
       throw new AulaError(409, 'certificado_revocado', 'Este certificado fue revocado. Escribe a Edvanta si crees que es un error.');
     }

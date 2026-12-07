@@ -210,6 +210,11 @@ const OPERACIONES = {
   'enlace-acceso': { ruta: '/admin/assist/persona/enlace-acceso', etiqueta: 'Enviar enlace de acceso', icono: KeyRound, ok: 'Enlace de acceso enviado.' },
   'recordatorio-pago': { ruta: '/admin/assist/persona/recordatorio-pago', etiqueta: 'Enviar recordatorio de pago', icono: Send, ok: 'Recordatorio de pago enviado.' },
   'oferta-certificado': { ruta: '/admin/assist/persona/oferta-certificado', etiqueta: 'Enviar oferta del certificado', icono: Send, ok: 'Oferta del certificado enviada.' },
+  // Venta por WhatsApp con el enlace de Mercado Pago: solo cuando el pago ya se ve en Mercado Pago.
+  'pago-enlace': {
+    ruta: '/admin/assist/persona/pago-enlace', etiqueta: 'Registrar pago y abrir el curso', icono: KeyRound, ok: 'Pago registrado: el curso quedó abierto.',
+    confirmar: '¿Ya viste este pago en Mercado Pago? Se registrará y se abrirá el curso completo, con su certificado, para esta persona.',
+  },
 };
 
 export function AssistPersona() {
@@ -224,6 +229,7 @@ export function AssistPersona() {
 
   const operar = async (accion) => {
     const op = OPERACIONES[accion.operacion];
+    if (op.confirmar && !window.confirm(op.confirmar)) return;
     setEnviando(accion.clave);
     try {
       const r = await post(op.ruta, { correo, ...(accion.courseId ? { courseId: accion.courseId } : {}) });
@@ -624,6 +630,8 @@ export function AssistVentas() {
               )}
             </Card>
 
+            <PagosDeCertificados pagos={v.pagos || []} />
+
             <div className="grid gap-6 lg:grid-cols-2">
               <ListaDeVentas titulo="Guías más vendidas" vacio="Aún no llegan ventas de Hotmart en este periodo. ¿Ya configuraste el webhook?"
                 filas={v.guiasTop.map((g) => ({ clave: g.producto, nombre: g.producto, ventas: g.ventas, cop: g.cop }))} />
@@ -661,6 +669,54 @@ export function AssistVentas() {
         </>
       )}
     </div>
+  );
+}
+
+const ORIGEN_PAGO = { mercadopago: 'Mercado Pago', paypal: 'PayPal', admin: 'Registrado a mano' };
+
+/** Cada pago de certificado, con su estado y su certificado. */
+function PagosDeCertificados({ pagos }) {
+  return (
+    <Card title="Pagos de certificados" description="Cada pago aprobado del periodo: quién pagó, qué curso, cuánto y si el certificado ya salió. Se emite solo cuando el curso está completo." bodyClassName="p-0">
+      {pagos.length === 0 ? <p className="px-5 py-6 text-sm text-[var(--aula-muted)]">Sin pagos de certificados en el periodo.</p> : (
+        <div className="overflow-x-auto">
+          <table className="w-full text-sm">
+            <thead className="bg-[var(--aula-surface-muted)] text-left text-xs uppercase tracking-wide text-[var(--aula-muted)]">
+              <tr><th className="px-5 py-3">Fecha</th><th className="px-3 py-3">Persona</th><th className="px-3 py-3">Curso</th><th className="px-3 py-3 text-right">Valor</th><th className="px-3 py-3">Medio</th><th className="px-5 py-3">Certificado</th></tr>
+            </thead>
+            <tbody className="divide-y divide-[var(--aula-border)]">
+              {pagos.map((p) => (
+                <tr key={p.id} className="align-top">
+                  <td className="whitespace-nowrap px-5 py-2.5">{fechaHora(p.aprobadoEl)}</td>
+                  <td className="px-3 py-2.5">
+                    <Link to={fichaDe(p.correo)} className="font-medium hover:underline">{p.nombre || p.correo}</Link>
+                    <div className="text-xs text-[var(--aula-muted)]">{p.correo}</div>
+                  </td>
+                  <td className="px-3 py-2.5">{p.curso}</td>
+                  <td className="whitespace-nowrap px-3 py-2.5 text-right tabular-nums">
+                    {p.monto == null ? '—' : (p.moneda === 'COP' ? cop(p.monto) : `${p.moneda} ${p.monto}`)}
+                  </td>
+                  <td className="px-3 py-2.5">
+                    {ORIGEN_PAGO[p.origen] || p.origen}
+                    {p.referencia && <div className="text-xs text-[var(--aula-muted)]">n.º {p.referencia}</div>}
+                  </td>
+                  <td className="px-5 py-2.5">
+                    {p.estado === 'anulado' ? <Badge tone="warning">Pago duplicado: revisar devolución</Badge>
+                      : p.certificado ? (
+                        <>
+                          <Badge tone={p.certificadoEstado === 'revocado' ? 'warning' : 'success'}>{p.certificadoEstado === 'revocado' ? 'Revocado' : 'Emitido'}</Badge>
+                          <a href={`/certificados/${p.certificado}`} target="_blank" rel="noreferrer" className="ml-2 font-mono text-xs hover:underline">{p.certificado}</a>
+                        </>
+                      )
+                      : <Badge tone="neutral">{p.cursoCompleto ? 'Por emitir' : 'Sale al terminar el curso'}</Badge>}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+    </Card>
   );
 }
 

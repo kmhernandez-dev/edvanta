@@ -28,7 +28,7 @@ Google Trends confirma que casi todo lo que se busca sobre estos temas es inform
 | FAQPage igual a la página | `preguntasDeGuia`, `faqDeGuia` | Qué es, para quién, cómo se recibe, medios de pago, garantía y las propias. Antes el JSON-LD omitía las de compra. |
 | Tipo correcto en el JSON-LD | `esCurso` | Los 10 cursos de AtenFarmaClinic se declaran `Course` (antes `Book`). |
 | Vitrina con contexto | `/ofertas` prerenderizada | Las 38 guías por marca, cada una con su respuesta corta. Antes, una lista de títulos. |
-| Catálogo para IA | `scripts/llms-guias.mjs` → `public/llms.txt` | Bloque «Guías y cursos de pago (Hotmart)» con qué es, para quién, formato y artículos del tema. |
+| Catálogo para IA | `scripts/llms-guias.mjs` → `public/llms-full.txt` (una línea en `llms.txt`) | Bloque «Guías y cursos de pago (Hotmart)» con qué es, para quién, formato y artículos del tema. |
 | Mapa | `seo/guias-hotmart-mapa.csv` | Búsqueda principal, variantes y artículos que alimentan cada guía. |
 | Pruebas | `src/__tests__/seo-guias-hotmart.test.js` | Límites de título y descripción, «PDF» solo en PDF, y que nunca se cruce público paciente y profesional. |
 
@@ -43,6 +43,8 @@ Palabras sin JavaScript de una página de guía: entre 299 y 678 (media 408).
 - Las guías de Feliz Sin Tiroides no muestran precio en la tarjeta: así lo pide su marca.
 
 ## Qué falta: artículos que alimenten cada guía
+
+> **En espera (7-dic-2026).** Rige `seo/plan-recuperacion-core-update.md`: los artículos nuevos de esta lista no se escriben en serie. Entran uno por uno, con `/edvanta-articulos` y la revisión de Karla, cuando el plan lo permita.
 
 Tres guías no tienen ningún artículo que las recomiende y once tienen uno o dos. Cada artículo nuevo de salud se publica en `noindex` hasta que Karla confirme la revisión clínica (`src/data/revisionClinica.js`).
 

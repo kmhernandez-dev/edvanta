@@ -12,7 +12,7 @@ import { requireOpenEnrollment } from './access.js';
 import { recomputeEnrollment } from './progress.js';
 import { pedagogyProgress } from './pedagogia-core.js';
 import { conCreditoDeVideo } from '../videos-youtube.js';
-import { REVISION_DE_CLASES } from '../revision-de-clases.js';
+import { revisionDeCurso } from '../revision-de-clases.js';
 import { accesoAlCurso, exigirCursoCompleto, snapshotSegunAcceso, unidadGratis } from './acceso-pago.js';
 
 const MAX_TIME_REPORT_S = 60;
@@ -180,7 +180,7 @@ export async function courseForParticipant(db, user, courseId, { now = new Date(
       prerequisites: live.prerequisites || '',
       durationMinutes: live.duration_minutes,
       // Solo los cursos de Edvanta: los de una empresa no los revisa Karla.
-      revision: live.kind === 'edvanta' ? REVISION_DE_CLASES : null,
+      revision: null,
     },
   };
   // Las direcciones del aula (/aula/curso-de-…/clase/<clase>) salen de las
@@ -190,6 +190,8 @@ export async function courseForParticipant(db, user, courseId, { now = new Date(
     `SELECT slug FROM public_slugs WHERE entity = 'aula' AND entity_id = $1 AND is_current LIMIT 1`,
     [courseId],
   );
+  // Solo los cursos de Edvanta, y solo si su texto se revisó (revision-de-clases.js).
+  snapshot.course.revision = live.kind === 'edvanta' ? revisionDeCurso(curso?.slug) : null;
   const clases = await many(db, 'SELECT id, slug FROM aula_lessons WHERE course_id = $1 AND slug IS NOT NULL', [courseId]);
   const slugDe = new Map(clases.map((c) => [Number(c.id), c.slug]));
   // En los cursos de Edvanta, cada video de YouTube lleva su crédito (canal y

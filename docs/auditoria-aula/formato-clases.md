@@ -1,6 +1,6 @@
 # Formato de las clases del aula
 
-Generado por `node scripts/auditar-formato-clases.mjs` sobre las migraciones del repositorio (incluye `194_formato_unico_de_clases.sql`). Lo editado a mano en el panel de producción no aparece aquí. Detalle por clase: `formato-clases.csv`.
+Generado por `node scripts/auditar-formato-clases.mjs` sobre las migraciones del repositorio (incluye `202_formato_unico_de_clases.sql`). Lo editado a mano en el panel de producción no aparece aquí. Detalle por clase: `formato-clases.csv`.
 
 ## El formato de referencia (cursos de Farmacoterapia)
 
@@ -43,9 +43,9 @@ El generador automático (`scripts/generar-experiencias-catalogo.mjs`) armó la 
 
 Estas son las clases que hay que escribir con contenido propio, como las de Farmacoterapia, para que queden completas.
 
-## Qué hizo la migración 194
+## Qué hizo la migración 202
 
-Las migraciones de experiencias (120 a 189) retiraron todos los bloques de texto de cada clase, no solo el resumen corto. En Farmacoterapia quedaron los encabezados «La clase en texto» y «Referencias» sin nada debajo. `194_formato_unico_de_clases.sql` devuelve ese texto a su lugar, sin escribir contenido nuevo:
+Las migraciones de experiencias (120 a 189) retiraron todos los bloques de texto de cada clase, no solo el resumen corto. En Farmacoterapia quedaron los encabezados «La clase en texto» y «Referencias» sin nada debajo. `202_formato_unico_de_clases.sql` devuelve ese texto a su lugar, sin escribir contenido nuevo:
 
 - 2.041 textos restituidos en 1.696 clases de 61 cursos;
 - el resumen de cada clase vuelve como «En esta clase»;

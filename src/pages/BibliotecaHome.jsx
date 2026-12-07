@@ -77,8 +77,8 @@ export default function BibliotecaHome() {
   const [kit, setKit] = useState(null);
 
   useEffect(() => updatePageSeo({
-    title: 'Edvanta | Educación farmacéutica para profesionales, pacientes e instituciones',
-    description: 'Cursos virtuales y en vivo de farmacia clínica, farmacología, calidad y asuntos regulatorios, guías editables y rutas profesionales para el sector farmacéutico.',
+    title: 'Edvanta | Cursos de farmacia online con certificado',
+    description: 'Cursos online de farmacia clínica, farmacología, calidad y regulación con certificado. Primera unidad gratis, guías, vademécum y grupos de apoyo.',
     canonical: 'https://edvanta.co/',
   }), []);
 

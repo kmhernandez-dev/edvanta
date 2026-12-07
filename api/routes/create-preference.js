@@ -12,6 +12,7 @@ import { MercadoPagoConfig, Preference } from 'mercadopago';
 import { randomUUID } from 'node:crypto';
 import { query } from '../db.js';
 import { getServerProduct } from '../lib/catalog.js';
+import { CATEGORIA_DIGITAL, DESCRIPTOR, impuestosMP, itemMP, pagadorMP } from '../lib/mp-preferencia.js';
 
 const DOWNLOADS_PLACEHOLDER = 'PEGA_AQUI_EL_LINK';
 
@@ -67,13 +68,15 @@ export async function createPreferenceRoute(req, res) {
       });
     }
     const qty = Math.max(1, parseInt(raw?.qty, 10) || 1);
-    items.push({
+    items.push(itemMP({
       id: serverProduct.id,
       title: serverProduct.name,
+      description: serverProduct.description,
+      categoria: CATEGORIA_DIGITAL,
       quantity: qty,
       unit_price: serverProduct.price,
       currency_id: serverProduct.currency_id,
-    });
+    }));
     for (let i = 0; i < qty; i++) productIds.push(serverProduct.id);
   }
 
@@ -101,7 +104,10 @@ export async function createPreferenceRoute(req, res) {
         },
         auto_return: 'approved',
         external_reference: externalReference,
-        statement_descriptor: 'BIBLIOTECA KH',
+        statement_descriptor: DESCRIPTOR,
+        // Datos del comprador (si el carrito los manda) e IVA (mp-preferencia.js).
+        ...(pagadorMP({ email: req.body?.payer?.email || req.body?.email, nombre: req.body?.payer?.name }) ? { payer: pagadorMP({ email: req.body?.payer?.email || req.body?.email, nombre: req.body?.payer?.name }) } : {}),
+        ...(impuestosMP() ? { taxes: impuestosMP() } : {}),
         metadata: { product_ids: productIds, external_reference: externalReference },
         notification_url: `${apiUrl}/api/mp-webhook`,
       },

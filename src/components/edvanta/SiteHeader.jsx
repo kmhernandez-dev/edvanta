@@ -21,7 +21,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { ArrowRight, ChevronDown, Menu, MonitorPlay, Search, ShoppingCart, UserRound, X } from 'lucide-react';
+import { ArrowRight, ChevronDown, Globe2, Menu, MonitorPlay, Search, ShoppingCart, UserRound, X } from 'lucide-react';
 import { useAuth } from '../../context/AuthContext';
 import { useCart } from '../../context/CartContext';
 import { trackEvent } from '../../utils/analytics';
@@ -230,6 +230,14 @@ export default function SiteHeader() {
               <span className="hidden sm:inline">Aula virtual</span>
               <span className="sr-only sm:hidden">Aula virtual</span>
             </Link>
+            <Link
+              to="/br"
+              onClick={() => trackEvent('nav_click', { item: 'brasil' })}
+              className="hidden items-center gap-1.5 text-[13.5px] font-semibold text-[#176B3A] transition-colors hover:text-edvanta-teal sm:inline-flex"
+            >
+              <Globe2 className="h-4 w-4" aria-hidden="true" />
+              Brasil
+            </Link>
           </nav>
         </div>
       </div>
@@ -238,7 +246,8 @@ export default function SiteHeader() {
       <div className="border-b border-edvanta-border bg-white">
         <div className="mx-auto flex h-20 max-w-7xl items-center gap-4 px-4 sm:px-6 lg:px-8">
           <Link to="/" className="shrink-0" aria-label="Edvanta, ir al inicio">
-            <img src="/img/logo-edvanta.png" alt="Edvanta" width="931" height="512" className="h-11 w-auto sm:h-[52px]" />
+            {/* WebP de 19 KB (el PNG pesaba 132 KB y retrasaba el LCP en móvil, 30-nov-2026). */}
+            <img src="/img/logo-edvanta.webp" alt="Edvanta" width="320" height="176" fetchpriority="high" className="h-11 w-auto sm:h-[52px]" />
           </Link>
 
           <nav aria-label="Navegación principal" className="hidden items-center gap-0.5 xl:flex">

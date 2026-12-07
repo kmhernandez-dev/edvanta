@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect } from 'react';
+import { lazy, Suspense, useEffect, useState } from 'react';
 import { Routes, Route, Navigate, useLocation } from 'react-router-dom';
 
 const BibliotecaHome = lazy(() => import('./pages/BibliotecaHome'));
@@ -79,6 +79,11 @@ const HojaDeVidaCrear = lazy(() => import('./pages/HojaDeVidaCrear'));
 const CorreosRRHH = lazy(() => import('./pages/empleo/CorreosRRHH'));
 const BuscarPage = lazy(() => import('./pages/BuscarPage'));
 const ComunidadPage = lazy(() => import('./pages/ComunidadPage'));
+const ComunidadTemas = lazy(() => import('./pages/ComunidadTemas'));
+const ComunidadCluster = lazy(() => import('./pages/ComunidadCluster'));
+const ComunidadTema = lazy(() => import('./pages/ComunidadTema'));
+const WebinarsIndex = lazy(() => import('./pages/WebinarsIndex'));
+const WebinarDetalle = lazy(() => import('./pages/WebinarDetalle'));
 const ComunidadesIndex = lazy(() => import('./pages/ComunidadesIndex'));
 const ComunidadDetalle = lazy(() => import('./pages/ComunidadDetalle'));
 const ExamenesIndex = lazy(() => import('./pages/ExamenesIndex'));
@@ -122,8 +127,18 @@ const Alianzas = lazy(() => import('./pages/edvanta/Alianzas'));
 const RecursosEstudiantes = lazy(() => import('./pages/edvanta/RecursosEstudiantes'));
 const AutorPage = lazy(() => import('./pages/edvanta/AutorPage'));
 const PaginaEditorial = lazy(() => import('./pages/edvanta/PaginaEditorial'));
+const EdvantaBrasil = lazy(() => import('./pages/brasil/EdvantaBrasil'));
+const BrasilCatalogo = lazy(() => import('./pages/brasil/BrasilPaginas').then((module) => ({ default: module.BrasilCatalogo })));
+const BrasilArtigo = lazy(() => import('./pages/brasil/BrasilPaginas').then((module) => ({ default: module.BrasilArtigo })));
+const BrasilProduto = lazy(() => import('./pages/brasil/BrasilPaginas').then((module) => ({ default: module.BrasilProduto })));
 
 function RouteFallback() {
+  // En la primera carga, el texto que ya traía la página se queda a la vista
+  // hasta que el contenido esté listo (main.jsx lo guardó). Al navegar dentro
+  // del sitio ya no hay texto guardado y se ve el aviso de carga.
+  const [inicial] = useState(() => (typeof window !== 'undefined' ? window.__EDVANTA_HTML_INICIAL__ || null : null));
+  useEffect(() => { window.__EDVANTA_HTML_INICIAL__ = null; }, []);
+  if (inicial) return <div dangerouslySetInnerHTML={{ __html: inicial }} />;
   return (
     <div className="flex min-h-screen items-center justify-center bg-edvanta-bg text-sm font-semibold text-slate-600">
       Cargando contenido...
@@ -152,7 +167,7 @@ function RedirigeA({ to }) {
  */
 function StoreGlobals() {
   const { pathname } = useLocation();
-  if (pathname === '/aula' || pathname.startsWith('/aula/')) return null;
+  if (pathname === '/aula' || pathname.startsWith('/aula/') || pathname === '/br' || pathname.startsWith('/br/')) return null;
   return (
     <>
       <CartDrawer />
@@ -313,8 +328,13 @@ export default function App() {
         {/* Buscador global del ecosistema Edvanta */}
         <Route path="/buscar" element={<BuscarPage />} />
 
-        {/* Landing de la comunidad QF */}
+        {/* Comunidad QF: hub, rutas de contenido y webinars */}
         <Route path="/comunidad" element={<ComunidadPage />} />
+        <Route path="/comunidad/temas" element={<ComunidadTemas />} />
+        <Route path="/comunidad/temas/:cluster" element={<ComunidadCluster />} />
+        <Route path="/comunidad/temas/:cluster/:tema" element={<ComunidadTema />} />
+        <Route path="/webinars" element={<WebinarsIndex />} />
+        <Route path="/webinars/:slug" element={<WebinarDetalle />} />
 
         {/* Una comunidad por enfermedad (pacientes y cuidadores) */}
         <Route path="/comunidades" element={<ComunidadesIndex />} />
@@ -350,8 +370,6 @@ export default function App() {
 
         {/* Enfermedades tiroideas (FST) */}
         <Route path="/enfermedades/:slug" element={<EnfermedadPage />} />
-        <Route path="/levotiroxina" element={<EnfermedadPage slug="levotiroxina" />} />
-        <Route path="/nutricion-tiroidea" element={<EnfermedadPage slug="nutricion-tiroidea" />} />
 
         {/* Aula virtual empresarial de Edvanta */}
         <Route path="/aula/*" element={<AulaApp />} />
@@ -419,6 +437,15 @@ export default function App() {
         <Route path="/articulos" element={<ArticulosIndex />} />
         <Route path="/articulos/categoria/:categoria" element={<ArticulosIndex />} />
         <Route path="/articulos/:slug" element={<ArticuloPage />} />
+
+        {/* Edvanta Brasil: edición regional en portugués de Brasil. */}
+        <Route path="/br" element={<EdvantaBrasil />} />
+        <Route path="/br/artigos" element={<BrasilCatalogo tipo="artigos" />} />
+        <Route path="/br/artigos/:slug" element={<BrasilArtigo />} />
+        <Route path="/br/cursos" element={<BrasilCatalogo tipo="cursos" />} />
+        <Route path="/br/cursos/:slug" element={<BrasilProduto tipo="cursos" />} />
+        <Route path="/br/guias" element={<BrasilCatalogo tipo="guias" />} />
+        <Route path="/br/guias/:slug" element={<BrasilProduto tipo="guias" />} />
 
         {/* Cursos y rutas profesionales Edvanta */}
         {/* Una sola ficha pública por curso propio: se ve antes de entrar. */}
@@ -525,7 +552,7 @@ export default function App() {
 
         {/* Escuelas y páginas que cambiaron de nombre: la vieja lleva a la
             nueva también al navegar dentro del sitio (nginx responde el 301). */}
-        {DIRECCIONES_ANTIGUAS.filter((d) => d.tipo === 'escuela' || d.tipo === 'página').map((d) => (
+        {DIRECCIONES_ANTIGUAS.filter((d) => d.tipo === 'escuela' || d.tipo === 'página' || d.tipo === 'artículo' || d.tipo === 'enfermedad').map((d) => (
           <Route key={d.antigua} path={d.antigua} element={<RedirigeA to={d.nueva} />} />
         ))}
 

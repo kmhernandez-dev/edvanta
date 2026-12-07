@@ -27,7 +27,7 @@
 import { nombreDeCurso, resolverSlug } from './slugs-publicos.js';
 import { caracteresDeExperiencia, faqDeExperiencia, htmlDeExperiencia, textoDeExperiencia } from './experiencia.js';
 import { videosDeClase } from './videos-youtube.js';
-import { REVISION_DE_CLASES, fechaLarga, personaRevisora } from './revision-de-clases.js';
+import { REVISION_DE_CLASES, fechaDelTexto, fechaLarga, personaRevisora, revisionDeCurso } from './revision-de-clases.js';
 import { htmlDeLecturasDeClase, lecturasDeClase, urlsAbsolutas } from './enlaces-de-salud.js';
 import { busquedasDeClase } from './keywords-clases.js';
 import { sanitizeRichText } from './aula/richtext.js';
@@ -50,7 +50,7 @@ const ENCABEZADOS_DE_TEXTO = new Set(['La clase en texto', 'Referencias']);
 
 /**
  * La parte en texto de la clase, con el formato de Farmacoterapia
- * (194_formato_unico_de_clases.sql): «En esta clase», «La clase en
+ * (202_formato_unico_de_clases.sql): «En esta clase», «La clase en
  * texto», ejemplo aplicado, puntos clave y referencias. Los enlaces de
  * «Para profundizar» y las actividades quedan en el aula.
  */
@@ -170,7 +170,8 @@ export async function clasePublica(db, slugCurso, slugClase) {
     clase: clases[i],
     numero: i + 1,
     total: clases.length,
-    revision: REVISION_DE_CLASES,
+    revision: revisionDeCurso(vigente),
+    modificada: fechaDelTexto(vigente),
     anterior: clases[i - 1] ? { titulo: clases[i - 1].titulo, ruta: rutaDeClase(vigente, clases[i - 1].slug) } : null,
     siguiente: clases[i + 1] ? { titulo: clases[i + 1].titulo, ruta: rutaDeClase(vigente, clases[i + 1].slug) } : null,
     indice: clases.map((c) => ({ titulo: c.titulo, unidad: c.unidad, ruta: rutaDeClase(vigente, c.slug) })),
@@ -300,6 +301,8 @@ export function datosDeClase(datos, { canonical, cursoUrl, inicio }) {
   const imagen = imagenDeClase(datos, inicio);
   const { vademecum, articulos } = lecturasDe(datos);
   const relacionadas = urlsAbsolutas([...vademecum, ...articulos], sitio);
+  // Sin revisión vigente no se declara quién la revisó.
+  const revision = datos.revision === undefined ? REVISION_DE_CLASES : datos.revision;
   const pagina = {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
@@ -310,8 +313,10 @@ export function datosDeClase(datos, { canonical, cursoUrl, inicio }) {
     inLanguage: 'es-CO',
     mainEntity: { '@id': `${canonical}#clase` },
     breadcrumb: { '@id': `${canonical}#migas` },
-    reviewedBy: personaRevisora(sitio),
-    lastReviewed: REVISION_DE_CLASES.fecha,
+    ...(revision ? { reviewedBy: personaRevisora(sitio), lastReviewed: revision.fecha } : {}),
+    // E-E-A-T (chequeo GEO/SEO, 2-dic-2026): quién publica y cuándo cambió.
+    author: { '@type': 'Organization', name: 'Edvanta', url: inicio },
+    dateModified: datos.modificada || REVISION_DE_CLASES.fecha,
     primaryImageOfPage: imagen ? { '@type': 'ImageObject', url: imagen } : undefined,
     relatedLink: relacionadas.length ? relacionadas : undefined,
   };
@@ -349,7 +354,9 @@ export function datosDeClase(datos, { canonical, cursoUrl, inicio }) {
       { '@type': 'ListItem', position: 4, name: datos.clase.titulo, item: canonical },
     ],
   };
-  return [pagina, recurso, migas, faqDeClase(exp, canonical, queSigueDeClase(datos))].filter(Boolean);
+  // Solo las preguntas de repaso propias de la clase: las del curso son iguales
+  // en las 1.583 clases y no van como FAQ (plan de recuperación, 30-nov).
+  return [pagina, recurso, migas, faqDeExperiencia(exp, canonical)].filter(Boolean);
 }
 
 // ── Lo que sigue en el curso ────────────────────────────────
@@ -404,20 +411,6 @@ export function queSigueDeClase(datos) {
   return { intro, enUnidad, despues: despues.map((u) => ({ nombre: u.nombre, clases: u.clases.length, ruta: u.clases[0].ruta })), preguntas, conCertificado };
 }
 
-/** Une las preguntas de repaso de la clase y las del curso en un solo FAQPage. */
-function faqDeClase(exp, canonical, sigue) {
-  const base = faqDeExperiencia(exp, canonical) || {
-    '@context': 'https://schema.org', '@type': 'FAQPage', '@id': `${canonical}#preguntas`, mainEntity: [],
-  };
-  return {
-    ...base,
-    mainEntity: [
-      ...base.mainEntity,
-      ...sigue.preguntas.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
-    ],
-  };
-}
-
 /** HTML de «Lo que sigue en el curso». */
 export function htmlDeQueSigue(sigue, curso) {
   const li = (c) => `<li><a href="${esc(c.ruta)}">${esc(c.titulo)}</a></li>`;
@@ -431,7 +424,8 @@ export function htmlDeQueSigue(sigue, curso) {
 
 /** Verificación: quién revisó la clase y cuándo. */
 export function htmlDeRevision(revision = REVISION_DE_CLASES) {
-  return `<p class="revision">Verificada por <a href="${esc(revision.perfil)}">${esc(revision.nombre)}</a>, ${esc(revision.profesion.toLowerCase())} · Última revisión: <time datetime="${esc(revision.fecha)}">${esc(fechaLarga(revision.fecha))}</time></p>`;
+  if (!revision) return '';
+  return `<p class="revision">Verificada por <a href="${esc(revision.perfil)}">${esc(revision.nombre)}</a>, ${esc(revision.profesion.toLowerCase())} · Revisada el <time datetime="${esc(revision.fecha)}">${esc(fechaLarga(revision.fecha))}</time></p>`;
 }
 
 /** El video con su crédito: canal, YouTube y la licencia estándar de YouTube. */

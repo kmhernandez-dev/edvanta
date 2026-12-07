@@ -1,0 +1,6768 @@
+{
+ "generado": "2026-12-02",
+ "csv": "seo/articulos/keywords-2026-11-29.csv",
+ "total": {
+  "keywords": 573,
+  "posicionadas": 187,
+  "oportunidades": 386,
+  "paginasQuePosicionan": 49,
+  "porTipo": {
+   "mejorar": 45,
+   "crear": 11,
+   "ficha": 4,
+   "pagina": 1,
+   "consolidar": 1
+  },
+  "clicsHoy": 113,
+  "potencial": 19167
+ },
+ "grupos": [
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/como-consultar-registro-sanitario-invima",
+   "slugPropuesto": "como-consultar-registro-sanitario-invima",
+   "provisional": false,
+   "tema": "Registro sanitario INVIMA",
+   "acciones": "Reforzar /articulos/como-consultar-registro-sanitario-invima (paso a paso, capturas, FAQ) · Empujar a top 10: mejorar contenido, título y enlaces internos",
+   "estado": "existe",
+   "carpeta": "salud",
+   "archivo": "public/articulos/articulos_edvanta/salud/como-consultar-registro-sanitario-invima.md",
+   "palabras": 1955,
+   "clinico": true,
+   "revisadoPorKarla": true,
+   "nKeywords": 62,
+   "volumen": 51410,
+   "posPonderada": 18.8,
+   "mejorPos": 15,
+   "kdMedio": 22,
+   "intencion": "navigational",
+   "clicsHoy": 8,
+   "clicsMeta": 3488,
+   "potencial": 3480,
+   "puntaje": 3480,
+   "keywordPrincipal": "invima registro sanitario",
+   "relacionadas": [
+    "/articulos/invima-alerta-sobre-suplementos-dietarios-sin-registro-sanitario"
+   ],
+   "relacionadasGeneradas": 22,
+   "cursos": [
+    "/curso-de-registro-sanitario-de-medicamentos-ante-el-invima"
+   ],
+   "sugerencia": "Golpe rápido: ya está en la página 2 de Google; ampliar, cubrir las keywords que faltan y afinar título y respuesta inicial. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar. Búsqueda sobre todo navegacional: el primer resultado será el sitio oficial; apuntar al paso a paso y al fragmento destacado.",
+   "keywords": [
+    {
+     "keyword": "invima registro sanitario",
+     "volumen": 12100,
+     "kd": 19,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "registro sanitario invima",
+     "volumen": 12100,
+     "kd": 17,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "consultar registro sanitario",
+     "volumen": 2900,
+     "kd": 12,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "registro sanitario",
+     "volumen": 2900,
+     "kd": 8,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "consulta registro sanitario",
+     "volumen": 2900,
+     "kd": 26,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "consulta registro sanitario invima",
+     "volumen": 2400,
+     "kd": 25,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "invima registro sanitario consulta",
+     "volumen": 2400,
+     "kd": 24,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "invima consulta registro sanitario",
+     "volumen": 2400,
+     "kd": 22,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "consultar registro sanitario invima",
+     "volumen": 2400,
+     "kd": 22,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "registro sanitario invima consulta",
+     "volumen": 1300,
+     "kd": 20,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "consulta de registro sanitario invima",
+     "volumen": 720,
+     "kd": 19,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "registro sanitario consultar",
+     "volumen": 720,
+     "kd": 28,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "registro sanitario consulta",
+     "volumen": 720,
+     "kd": 32,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "consultar registro sanitario colombia",
+     "volumen": 590,
+     "kd": 22,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "consulta registro sanitario colombia",
+     "volumen": 590,
+     "kd": 24,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "consulta de registro sanitario",
+     "volumen": 480,
+     "kd": 20,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "consulta invima registro sanitario",
+     "volumen": 320,
+     "kd": 24,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "registro de invima",
+     "volumen": 260,
+     "kd": 23,
+     "intencion": "informational",
+     "pos": 18,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "consulta registro invima alimentos",
+     "volumen": 260,
+     "kd": 23,
+     "intencion": "informational",
+     "pos": 25,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "consulta invima registros",
+     "volumen": 210,
+     "kd": 24,
+     "intencion": "informational",
+     "pos": 16,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "registro invima medicamentos",
+     "volumen": 210,
+     "kd": 21,
+     "intencion": "informational",
+     "pos": 15,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "descargar registro sanitario invima",
+     "volumen": 170,
+     "kd": 14,
+     "intencion": "transactional",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "registro sanitario que es",
+     "volumen": 140,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "que es el registro sanitario",
+     "volumen": 140,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "qué es un registro sanitario",
+     "volumen": 110,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "que es un registro sanitario",
+     "volumen": 110,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "verificacion registro sanitario invima",
+     "volumen": 90,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "cajas de registro sanitario",
+     "volumen": 90,
+     "kd": 52,
+     "intencion": "commercial",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "verificar registro sanitario invima",
+     "volumen": 90,
+     "kd": 35,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "qué es registro sanitario",
+     "volumen": 90,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "que es registro sanitario",
+     "volumen": 90,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "caja de registro sanitario",
+     "volumen": 90,
+     "kd": 52,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "registro para sanitario",
+     "volumen": 70,
+     "kd": 8,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "registro sanitario invima pdf",
+     "volumen": 70,
+     "kd": 4,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "registro sanitario de predio pecuario",
+     "volumen": 70,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "registro sanitario de medicamentos",
+     "volumen": 50,
+     "kd": 16,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "buscar registro sanitario invima",
+     "volumen": 50,
+     "kd": null,
+     "intencion": "transactional",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "que es registro sanitario invima",
+     "volumen": 50,
+     "kd": 52,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "descargar certificado registro sanitario de predio pecuario",
+     "volumen": 50,
+     "kd": null,
+     "intencion": "transactional",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "que es el registro sanitario invima",
+     "volumen": 50,
+     "kd": 52,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "invima verificar registro sanitario",
+     "volumen": 50,
+     "kd": 35,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "caja de registro sanitario pvc",
+     "volumen": 50,
+     "kd": null,
+     "intencion": "transactional",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "que es un registro sanitario invima",
+     "volumen": 50,
+     "kd": 52,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "buscar registro sanitario",
+     "volumen": 50,
+     "kd": 55,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "invima verificacion registro sanitario",
+     "volumen": 50,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "registro sanitario consulta invima",
+     "volumen": 40,
+     "kd": 22,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "digemid registro sanitario",
+     "volumen": 40,
+     "kd": null,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "registro sanitario en colombia",
+     "volumen": 40,
+     "kd": 13,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "invima registro sanitario gratis",
+     "volumen": 40,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "registro sanitario rsa",
+     "volumen": 40,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "registro sanitario colombia",
+     "volumen": 40,
+     "kd": 13,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "listado de productos que no requieren registro sanitario invima",
+     "volumen": 40,
+     "kd": 1,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "registro sanitario digemid",
+     "volumen": 40,
+     "kd": null,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "consultar registro sanitario invima colombia",
+     "volumen": 40,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "consulta registro sanitario invima colombia",
+     "volumen": 40,
+     "kd": null,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "verificacion de registro sanitario invima",
+     "volumen": 30,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "invima registro sanitario consulta en linea",
+     "volumen": 30,
+     "kd": null,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "consulta de registro sanitario colombia",
+     "volumen": 30,
+     "kd": 22,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "registro sanitario cofepris",
+     "volumen": 30,
+     "kd": 54,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "como verificar un registro sanitario en colombia",
+     "volumen": 30,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "consulte su registro sanitario",
+     "volumen": 30,
+     "kd": null,
+     "intencion": "transactional",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "invima agil registro sanitario",
+     "volumen": 30,
+     "kd": null,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    }
+   ],
+   "rank": 1,
+   "lote": 1
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/cefalexina-para-que-sirve",
+   "slugPropuesto": "cefalexina-para-que-sirve",
+   "provisional": false,
+   "tema": "cefalexina",
+   "acciones": "Mantener; bajo valor comercial y competencia muy fuerte · Mejorar contenido y enlaces internos",
+   "estado": "existe",
+   "carpeta": "salud",
+   "archivo": "public/articulos/articulos_edvanta/salud/cefalexina-para-que-sirve.md",
+   "palabras": 1651,
+   "clinico": true,
+   "revisadoPorKarla": true,
+   "nKeywords": 7,
+   "volumen": 42100,
+   "posPonderada": 60.6,
+   "mejorPos": 43,
+   "kdMedio": 0,
+   "intencion": "informational",
+   "clicsHoy": 42,
+   "clicsMeta": 4631,
+   "potencial": 4589,
+   "puntaje": 1606,
+   "keywordPrincipal": "cefalexina para que sirve",
+   "relacionadas": [],
+   "relacionadasGeneradas": 3,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "cefalexina para que sirve",
+     "volumen": 40500,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 61,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "antibiotico cefalexina",
+     "volumen": 390,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 46,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "cefalexina para que sirve para la garganta",
+     "volumen": 320,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 47,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "para que sirve el medicamento cefalexina",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 50,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "cefalexina 500 sirve para la garganta",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 45,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "cefalexina que es",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 79,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "cefalexina sirve para la gripe",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 43,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 2,
+   "lote": 1
+  },
+  {
+   "tipo": "crear",
+   "destino": "/articulos/regente-de-farmacia",
+   "slugPropuesto": "regente-de-farmacia",
+   "provisional": true,
+   "tema": "Regencia de farmacia",
+   "acciones": "Crear página pilar regencia de farmacia (qué es, cómo estudiar, funciones, salario) + enlazar cursos",
+   "estado": "por crear",
+   "carpeta": "",
+   "archivo": "",
+   "palabras": null,
+   "clinico": false,
+   "revisadoPorKarla": null,
+   "nKeywords": 72,
+   "volumen": 28000,
+   "posPonderada": null,
+   "mejorPos": null,
+   "kdMedio": 11,
+   "intencion": "informational",
+   "clicsHoy": 0,
+   "clicsMeta": 1380,
+   "potencial": 1380,
+   "puntaje": 828,
+   "keywordPrincipal": "regente de farmacia",
+   "relacionadas": [
+    "/articulos/cursos-para-regentes-y-auxiliares-de-farmacia"
+   ],
+   "relacionadasGeneradas": 0,
+   "cursos": [],
+   "sugerencia": "Antes de crear, evaluar si se amplía /articulos/cursos-para-regentes-y-auxiliares-de-farmacia (misma búsqueda: evita canibalizar). Mismo tema que #10: decidir con la SERP si van en una sola página o en varias.",
+   "keywords": [
+    {
+     "keyword": "regente de farmacia",
+     "volumen": 6600,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regencia de farmacia",
+     "volumen": 6600,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "tecnologia de regencia en farmacia",
+     "volumen": 880,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "tecnólogo en regencia de farmacia",
+     "volumen": 880,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "tecnologo en regencia de farmacia",
+     "volumen": 880,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "tecnologia en regencia de farmacia",
+     "volumen": 880,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "tecnología en regencia de farmacia",
+     "volumen": 880,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "tecnologia regencia de farmacia",
+     "volumen": 880,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "día del regente de farmacia",
+     "volumen": 720,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "que es regente de farmacia",
+     "volumen": 590,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regente de farmacia virtual",
+     "volumen": 590,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "que es regencia de farmacia",
+     "volumen": 590,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regencia de farmacia virtual",
+     "volumen": 590,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "dia del regente de farmacia en colombia",
+     "volumen": 320,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "cuanto gana un regente de farmacia en colombia",
+     "volumen": 320,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "día del regente de farmacia en colombia",
+     "volumen": 320,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regencia de farmacia virtual gratis",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "vacantes regente de farmacia",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "que es un regente de farmacia",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "vacante regente de farmacia",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regente de farmacia que es",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regencia de farmacia que es",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "feliz dia del regente de farmacia",
+     "volumen": 170,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "que hace un regente de farmacia",
+     "volumen": 140,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "curso regente de farmacia",
+     "volumen": 140,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regente de farmacia universidad del tolima",
+     "volumen": 140,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regente de farmacia cali",
+     "volumen": 140,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regencia de farmacia uis",
+     "volumen": 140,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "valor semestre regencia de farmacia virtual",
+     "volumen": 140,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regencia de farmacia cali",
+     "volumen": 140,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regencia de farmacia universidad del tolima",
+     "volumen": 140,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "curso de regencia de farmacia",
+     "volumen": 140,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "tecnico en regencia de farmacia",
+     "volumen": 110,
+     "kd": 48,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regencia de farmacia bucaramanga",
+     "volumen": 110,
+     "kd": 55,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "técnico en regencia de farmacia",
+     "volumen": 110,
+     "kd": 48,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regente de farmacia pasto",
+     "volumen": 90,
+     "kd": null,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regente de farmacia vacantes",
+     "volumen": 90,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "vacantes regente de farmacia medellín",
+     "volumen": 90,
+     "kd": null,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regencia de farmacia pasto",
+     "volumen": 90,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "universidad del tolima regencia de farmacia",
+     "volumen": 90,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regencia de farmacia barranquilla",
+     "volumen": 90,
+     "kd": 20,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "valor semestre regencia de farmacia",
+     "volumen": 90,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "donde puedo estudiar regencia de farmacia",
+     "volumen": 90,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "donde estudiar regencia de farmacia virtual",
+     "volumen": 90,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "cuando es el dia del regente de farmacia",
+     "volumen": 70,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regente de farmacia medellin",
+     "volumen": 70,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "donde estudiar regente de farmacia",
+     "volumen": 70,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regencia de farmacia bogotá",
+     "volumen": 70,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regencia de farmacia medellin",
+     "volumen": 70,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "estudiar regencia de farmacia",
+     "volumen": 70,
+     "kd": 54,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regencia de farmacia pereira",
+     "volumen": 70,
+     "kd": null,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regencia de farmacia uptc",
+     "volumen": 70,
+     "kd": 52,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "donde estudiar regencia de farmacia",
+     "volumen": 70,
+     "kd": 10,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "estudiar regencia de farmacia virtual",
+     "volumen": 70,
+     "kd": null,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regencia de farmacia en medellin",
+     "volumen": 70,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regente de farmacia de lunes a viernes",
+     "volumen": 50,
+     "kd": null,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regente de farmacia donde estudiar",
+     "volumen": 50,
+     "kd": null,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "cuánto gana un regente de farmacia",
+     "volumen": 50,
+     "kd": 55,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "oferta laboral regente de farmacia",
+     "volumen": 50,
+     "kd": null,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regente de farmacia medellín",
+     "volumen": 50,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "donde estudiar regente de farmacia en medellin",
+     "volumen": 50,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "funciones de un regente de farmacia",
+     "volumen": 50,
+     "kd": 51,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "funciones del regente de farmacia",
+     "volumen": 50,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "cuanto gana un regente de farmacia",
+     "volumen": 50,
+     "kd": 55,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "unab regencia de farmacia",
+     "volumen": 50,
+     "kd": null,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regencia de farmacia medellín",
+     "volumen": 50,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regencia de farmacia villavicencio",
+     "volumen": 50,
+     "kd": 52,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regencia de farmacia udea",
+     "volumen": 50,
+     "kd": 54,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "donde estudiar regencia de farmacia en medellin",
+     "volumen": 50,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regencia de farmacia manizales",
+     "volumen": 50,
+     "kd": 52,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "dia del regente de farmacia en colombia 2025",
+     "volumen": 40,
+     "kd": null,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "cuanto dura la carrera de regente de farmacia",
+     "volumen": 40,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    }
+   ],
+   "rank": 3,
+   "lote": "en espera"
+  },
+  {
+   "tipo": "crear",
+   "destino": "/articulos/empleo-auxiliar-de-farmacia",
+   "slugPropuesto": "empleo-auxiliar-de-farmacia",
+   "provisional": true,
+   "tema": "Auxiliar de farmacia",
+   "acciones": "Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos",
+   "estado": "por crear",
+   "carpeta": "",
+   "archivo": "",
+   "palabras": null,
+   "clinico": false,
+   "revisadoPorKarla": null,
+   "nKeywords": 23,
+   "volumen": 15490,
+   "posPonderada": null,
+   "mejorPos": null,
+   "kdMedio": 10,
+   "intencion": "informational",
+   "clicsHoy": 0,
+   "clicsMeta": 911,
+   "potencial": 911,
+   "puntaje": 547,
+   "keywordPrincipal": "empleo auxiliar de farmacia",
+   "relacionadas": [
+    "/articulos/cursos-para-regentes-y-auxiliares-de-farmacia",
+    "/articulos/funciones-auxiliar-de-farmacia"
+   ],
+   "relacionadasGeneradas": 0,
+   "cursos": [],
+   "sugerencia": "Son búsquedas de empleo: Google muestra ofertas y portales (Computrabajo, elempleo). Una guía solo compite si responde requisitos, salario con fuente y dónde buscar; validar con la SERP antes de escribir. Mismo tema que #7: decidir con la SERP si van en una sola página o en varias.",
+   "keywords": [
+    {
+     "keyword": "empleo auxiliar de farmacia",
+     "volumen": 1300,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "auxiliar de farmacia empleos",
+     "volumen": 1300,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "empleo de auxiliar de farmacia",
+     "volumen": 1300,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "empleos auxiliar de farmacia",
+     "volumen": 1300,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "empleo como auxiliar de farmacia",
+     "volumen": 1300,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "empleos de auxiliar de farmacia",
+     "volumen": 1300,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "auxiliar de farmacia empleo",
+     "volumen": 1300,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "trabajo de auxiliar de farmacia",
+     "volumen": 720,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "trabajo de auxiliar en farmacia",
+     "volumen": 720,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "trabajo auxiliar de farmacia",
+     "volumen": 720,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "auxiliar de farmacia trabajo",
+     "volumen": 720,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "trabajo como auxiliar de farmacia",
+     "volumen": 720,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "trabajo de auxiliar farmacia",
+     "volumen": 720,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "trabajos auxiliar de farmacia",
+     "volumen": 720,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "computrabajo auxiliar de farmacia",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "auxiliar de farmacia computrabajo",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "trabajo auxiliar de farmacia de lunes a viernes",
+     "volumen": 170,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "trabajo auxiliar de farmacia de lunes a viernes bogotá",
+     "volumen": 170,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "auxiliar de farmacia empleo medellin",
+     "volumen": 140,
+     "kd": 52,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "empleo auxiliar de farmacia medellin",
+     "volumen": 140,
+     "kd": 52,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "oferta de empleo auxiliar de farmacia",
+     "volumen": 110,
+     "kd": 57,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "ofertas de empleo auxiliar de farmacia",
+     "volumen": 110,
+     "kd": 57,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "empleo auxiliar de farmacia barranquilla",
+     "volumen": 90,
+     "kd": null,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    }
+   ],
+   "rank": 4,
+   "lote": "en espera"
+  },
+  {
+   "tipo": "crear",
+   "destino": "/articulos/buenas-practicas-de-manufactura",
+   "slugPropuesto": "buenas-practicas-de-manufactura",
+   "provisional": true,
+   "tema": "BPM",
+   "acciones": "Guía 'qué son las BPM' enlazada al curso BPM",
+   "estado": "por crear",
+   "carpeta": "",
+   "archivo": "",
+   "palabras": null,
+   "clinico": false,
+   "revisadoPorKarla": null,
+   "nKeywords": 26,
+   "volumen": 10200,
+   "posPonderada": null,
+   "mejorPos": null,
+   "kdMedio": 5,
+   "intencion": "informational",
+   "clicsHoy": 0,
+   "clicsMeta": 622,
+   "potencial": 622,
+   "puntaje": 373,
+   "keywordPrincipal": "buenas practicas de manufactura",
+   "relacionadas": [
+    "/articulos/ops-bpm-servicios-de-sangre",
+    "/articulos/cursos-gratis-bpm-gmp"
+   ],
+   "relacionadasGeneradas": 44,
+   "cursos": [
+    "/curso-de-bpm-en-la-industria-farmaceutica",
+    "/curso-de-buenas-practicas-de-manufactura-bpm"
+   ],
+   "sugerencia": "Antes de crear, evaluar si se amplía /articulos/ops-calidad-buenas-practicas-manufactura (misma búsqueda: evita canibalizar).",
+   "keywords": [
+    {
+     "keyword": "buenas practicas de manufactura",
+     "volumen": 2400,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "buenas practicas de manufactura que es",
+     "volumen": 2400,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "buenas practicas de manufactura en alimentos",
+     "volumen": 1000,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "que es buenas practicas de manufactura en alimentos",
+     "volumen": 590,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "qué son las buenas practicas de manufactura",
+     "volumen": 480,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "que son las buenas practicas de manufactura",
+     "volumen": 480,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "que son las buenas practicas de manufactura en alimentos",
+     "volumen": 390,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "bpm buenas practicas de manufactura",
+     "volumen": 320,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "buenas practicas de manufactura alimentaria",
+     "volumen": 320,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "certificado buenas practicas de manufactura",
+     "volumen": 320,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "buenas practicas de manufactura certificacion",
+     "volumen": 320,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "cursos de buenas practicas de manufactura",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "certificado de buenas practicas de manufactura",
+     "volumen": 170,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "que son buenas practicas de manufactura",
+     "volumen": 140,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "ejemplos de buenas practicas de manufactura en alimentos",
+     "volumen": 90,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "que son buenas practicas de manufactura en alimentos",
+     "volumen": 70,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "manual de buenas practicas de manufactura",
+     "volumen": 70,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "capacitacion en buenas practicas de manufactura",
+     "volumen": 70,
+     "kd": 52,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "buenas practicas de manufactura pdf",
+     "volumen": 50,
+     "kd": 15,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "buenas practicas de manufactura en colombia",
+     "volumen": 50,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "curso de buenas practicas de manufactura",
+     "volumen": 50,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "buenas practicas de manufactura curso",
+     "volumen": 50,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "buenas practicas de manufactura colombia",
+     "volumen": 50,
+     "kd": 15,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "ejemplo de buenas practicas de manufactura",
+     "volumen": 40,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "buenas practicas de manufactura y haccp",
+     "volumen": 40,
+     "kd": 55,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "que significa buenas practicas de manufactura",
+     "volumen": 30,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    }
+   ],
+   "rank": 5,
+   "lote": "en espera"
+  },
+  {
+   "tipo": "crear",
+   "destino": "/articulos/tecnovigilancia",
+   "slugPropuesto": "tecnovigilancia",
+   "provisional": true,
+   "tema": "Tecnovigilancia",
+   "acciones": "Crear guía tecnovigilancia + reporte + curso",
+   "estado": "por crear",
+   "carpeta": "",
+   "archivo": "",
+   "palabras": null,
+   "clinico": false,
+   "revisadoPorKarla": null,
+   "nKeywords": 40,
+   "volumen": 10940,
+   "posPonderada": null,
+   "mejorPos": null,
+   "kdMedio": 13,
+   "intencion": "informational",
+   "clicsHoy": 0,
+   "clicsMeta": 569,
+   "potencial": 569,
+   "puntaje": 341,
+   "keywordPrincipal": "tecnovigilancia",
+   "relacionadas": [],
+   "relacionadasGeneradas": 0,
+   "cursos": [],
+   "sugerencia": "",
+   "keywords": [
+    {
+     "keyword": "tecnovigilancia",
+     "volumen": 3600,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "tecnovigilancia invima",
+     "volumen": 1600,
+     "kd": 20,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "tecnovigilancia reporte",
+     "volumen": 720,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "reportes tecnovigilancia",
+     "volumen": 590,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "reporte tecnovigilancia",
+     "volumen": 590,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "qué es tecnovigilancia",
+     "volumen": 390,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "que es tecnovigilancia",
+     "volumen": 390,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "tecnovigilancia que es",
+     "volumen": 320,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "invima tecnovigilancia",
+     "volumen": 320,
+     "kd": 16,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "reporte tecnovigilancia invima",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "que es la tecnovigilancia",
+     "volumen": 170,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "reporte de tecnovigilancia",
+     "volumen": 170,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "qué es la tecnovigilancia",
+     "volumen": 170,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "reportes de tecnovigilancia",
+     "volumen": 170,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "invima reporte tecnovigilancia",
+     "volumen": 110,
+     "kd": null,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "reporte trimestral tecnovigilancia",
+     "volumen": 90,
+     "kd": 51,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "tecnovigilancia reporte trimestral",
+     "volumen": 90,
+     "kd": 51,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "red nacional de tecnovigilancia",
+     "volumen": 90,
+     "kd": null,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "tecnovigilancia reporte en cero",
+     "volumen": 90,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "programa de tecnovigilancia",
+     "volumen": 90,
+     "kd": 10,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "tecnovigilancia reporte trimestral en cero",
+     "volumen": 70,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "programa nacional de tecnovigilancia",
+     "volumen": 70,
+     "kd": 54,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "tecnovigilancia invima reporte",
+     "volumen": 70,
+     "kd": null,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "reporte en cero tecnovigilancia",
+     "volumen": 70,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "que es tecnovigilancia en salud",
+     "volumen": 70,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "reporte invima tecnovigilancia",
+     "volumen": 50,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "reporte de tecnovigilancia invima",
+     "volumen": 50,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "manual de tecnovigilancia",
+     "volumen": 50,
+     "kd": 49,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "inscripcion tecnovigilancia",
+     "volumen": 50,
+     "kd": null,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "curso de tecnovigilancia",
+     "volumen": 40,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "invima tecnovigilancia reporte",
+     "volumen": 40,
+     "kd": null,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "reporte tecnovigilancia en cero",
+     "volumen": 40,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "reporte tecnovigilancia en cero invima",
+     "volumen": 40,
+     "kd": 15,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "que es tecnovigilancia en farmacia",
+     "volumen": 30,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "reportes tecnovigilancia invima",
+     "volumen": 30,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "que es la tecnovigilancia en salud",
+     "volumen": 30,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "resolucion tecnovigilancia",
+     "volumen": 30,
+     "kd": null,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "los actores del programa de tecnovigilancia son",
+     "volumen": 30,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "formato de tecnovigilancia invima pdf",
+     "volumen": 30,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "los principios que rigen el programa de tecnovigilancia son",
+     "volumen": 30,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    }
+   ],
+   "rank": 6,
+   "lote": "en espera"
+  },
+  {
+   "tipo": "crear",
+   "destino": "/articulos/auxiliar-de-farmacia",
+   "slugPropuesto": "auxiliar-de-farmacia",
+   "provisional": true,
+   "tema": "Auxiliar de farmacia",
+   "acciones": "Página pilar 'cómo ser auxiliar de farmacia' + funciones + curso",
+   "estado": "por crear",
+   "carpeta": "",
+   "archivo": "",
+   "palabras": null,
+   "clinico": false,
+   "revisadoPorKarla": null,
+   "nKeywords": 33,
+   "volumen": 7320,
+   "posPonderada": null,
+   "mejorPos": null,
+   "kdMedio": 8,
+   "intencion": "informational",
+   "clicsHoy": 0,
+   "clicsMeta": 441,
+   "potencial": 441,
+   "puntaje": 264,
+   "keywordPrincipal": "auxiliar de farmacia",
+   "relacionadas": [
+    "/articulos/cursos-para-regentes-y-auxiliares-de-farmacia",
+    "/articulos/funciones-auxiliar-de-farmacia"
+   ],
+   "relacionadasGeneradas": 0,
+   "cursos": [],
+   "sugerencia": "Antes de crear, evaluar si se amplía /articulos/cursos-para-regentes-y-auxiliares-de-farmacia, /articulos/funciones-auxiliar-de-farmacia (misma búsqueda: evita canibalizar). Mismo tema que #4: decidir con la SERP si van en una sola página o en varias.",
+   "keywords": [
+    {
+     "keyword": "auxiliar de farmacia",
+     "volumen": 1900,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "auxiliar de farmacia vacantes",
+     "volumen": 480,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "vacantes auxiliar de farmacia",
+     "volumen": 480,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "vacante auxiliar de farmacia",
+     "volumen": 480,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "auxiliar de farmacia bucaramanga",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "commercial",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "vacantes de auxiliar de farmacia barranquilla hoy",
+     "volumen": 170,
+     "kd": 0,
+     "intencion": "commercial",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "funciones de un auxiliar de farmacia",
+     "volumen": 170,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "funciones del auxiliar de farmacia",
+     "volumen": 170,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "auxiliar de farmacia en medellin",
+     "volumen": 170,
+     "kd": 0,
+     "intencion": "commercial",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "auxiliar de farmacia funciones",
+     "volumen": 170,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "como inscribirse en el rethus auxiliar de farmacia",
+     "volumen": 170,
+     "kd": 0,
+     "intencion": "transactional",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "auxiliar de farmacia cali",
+     "volumen": 170,
+     "kd": 0,
+     "intencion": "commercial",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "funciones auxiliar de farmacia",
+     "volumen": 170,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "estudio de auxiliar de farmacia",
+     "volumen": 140,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "auxiliar de farmacia cursos",
+     "volumen": 140,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "auxiliar de farmacia estudiar",
+     "volumen": 140,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "vacantes auxiliar de farmacia medellín",
+     "volumen": 140,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "curso de farmacia auxiliar",
+     "volumen": 140,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "curso auxiliar de farmacia",
+     "volumen": 140,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "auxiliar de farmacia curso",
+     "volumen": 140,
+     "kd": 0,
+     "intencion": "commercial",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "cursos auxiliar de farmacia",
+     "volumen": 140,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "curso de auxiliar en farmacia",
+     "volumen": 140,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "estudiar auxiliar de farmacia",
+     "volumen": 140,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "día del auxiliar de farmacia",
+     "volumen": 140,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "auxiliar de farmacia barranquilla",
+     "volumen": 110,
+     "kd": 0,
+     "intencion": "commercial",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "auxiliar de farmacia virtual",
+     "volumen": 110,
+     "kd": 49,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "auxiliar de farmacia bogotá",
+     "volumen": 110,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "donde estudiar auxiliar de farmacia en bogotá",
+     "volumen": 90,
+     "kd": 46,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "cuanto gana un auxiliar de farmacia",
+     "volumen": 90,
+     "kd": 60,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "cuanto gana un auxiliar de farmacia en colombia",
+     "volumen": 90,
+     "kd": 21,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "curso de auxiliar de farmacia",
+     "volumen": 90,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "cuánto gana un auxiliar de farmacia",
+     "volumen": 90,
+     "kd": 60,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "cursos de auxiliar de farmacia",
+     "volumen": 90,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    }
+   ],
+   "rank": 7,
+   "lote": "en espera"
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/amoxicilina-para-que-sirve",
+   "slugPropuesto": "amoxicilina-para-que-sirve",
+   "provisional": false,
+   "tema": "amoxicilina",
+   "acciones": "Mejorar contenido y enlaces internos · Mantener; bajo valor comercial y competencia muy fuerte",
+   "estado": "existe",
+   "carpeta": "salud",
+   "archivo": "public/articulos/articulos_edvanta/salud/amoxicilina-para-que-sirve.md",
+   "palabras": 1318,
+   "clinico": true,
+   "revisadoPorKarla": true,
+   "nKeywords": 19,
+   "volumen": 6820,
+   "posPonderada": 68,
+   "mejorPos": 49,
+   "kdMedio": 0,
+   "intencion": "informational",
+   "clicsHoy": 6,
+   "clicsMeta": 750,
+   "potencial": 744,
+   "puntaje": 260,
+   "keywordPrincipal": "amoxicilina para amigdalitis",
+   "relacionadas": [
+    "/articulos/amoxicilina-con-acido-clavulanico-para-que-sirve"
+   ],
+   "relacionadasGeneradas": 6,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "amoxicilina para amigdalitis",
+     "volumen": 480,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 49,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "amoxicilina tabletas",
+     "volumen": 480,
+     "kd": 0,
+     "intencion": "transactional",
+     "pos": 68,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "antibióticos amoxicilina",
+     "volumen": 480,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 103,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "como se toma la amoxicilina",
+     "volumen": 480,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 61,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "amoxicilina efectos secundarios",
+     "volumen": 390,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 71,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "cada cuantas horas se toma la amoxicilina",
+     "volumen": 390,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 64,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "efectos secundarios amoxicilina",
+     "volumen": 390,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 70,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "efectos secundarios de la amoxicilina",
+     "volumen": 390,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 69,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "la amoxicilina sirve para la amigdalitis",
+     "volumen": 390,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 70,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "la amoxicilina sirve para la cistitis",
+     "volumen": 390,
+     "kd": 1,
+     "intencion": "informational",
+     "pos": 62,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "para que sirve el amoxicilina",
+     "volumen": 390,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 70,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "para qué sirve el amoxicilina",
+     "volumen": 390,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 71,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "amoxicilina para infeccion urinaria",
+     "volumen": 320,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 73,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "amoxicilina como tomar",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 49,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "amoxicilina para dolor de garganta",
+     "volumen": 260,
+     "kd": 5,
+     "intencion": "informational",
+     "pos": 68,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "cómo tomar amoxicilina",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 60,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "para que sirve la amoxicilina 500",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 66,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "amoxicilina para que sirve para la garganta",
+     "volumen": 210,
+     "kd": 2,
+     "intencion": "informational",
+     "pos": 70,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "contraindicaciones de la amoxicilina",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 69,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 8,
+   "lote": 1
+  },
+  {
+   "tipo": "crear",
+   "destino": "/articulos/farmacovigilancia",
+   "slugPropuesto": "farmacovigilancia",
+   "provisional": true,
+   "tema": "Farmacovigilancia",
+   "acciones": "Página pilar 'qué es farmacovigilancia' + reporte RAM + INVIMA, enlazar curso",
+   "estado": "por crear",
+   "carpeta": "",
+   "archivo": "",
+   "palabras": null,
+   "clinico": false,
+   "revisadoPorKarla": null,
+   "nKeywords": 49,
+   "volumen": 9160,
+   "posPonderada": null,
+   "mejorPos": null,
+   "kdMedio": 18,
+   "intencion": "informational",
+   "clicsHoy": 0,
+   "clicsMeta": 551,
+   "potencial": 551,
+   "puntaje": 248,
+   "keywordPrincipal": "farmacovigilancia",
+   "relacionadas": [
+    "/articulos/farmacovigilancia-reporte-ram-paso-a-paso",
+    "/articulos/farmacovigilancia-industrial-resolucion-invima-2024015321",
+    "/articulos/cursos-de-farmacovigilancia",
+    "/articulos/cursos-gratis-farmacovigilancia-en-ensayos-clinicos"
+   ],
+   "relacionadasGeneradas": 10,
+   "cursos": [],
+   "sugerencia": "Antes de crear, evaluar si se amplía /articulos/farmacovigilancia-reporte-ram-paso-a-paso, /articulos/farmacovigilancia-industrial-resolucion-invima-2024015321, /articulos/cursos-de-farmacovigilancia (misma búsqueda: evita canibalizar). Mismo tema que #60: decidir con la SERP si van en una sola página o en varias.",
+   "keywords": [
+    {
+     "keyword": "farmacovigilancia",
+     "volumen": 2400,
+     "kd": 34,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "que es farmacovigilancia",
+     "volumen": 1000,
+     "kd": 9,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "farmacovigilancia que es",
+     "volumen": 1000,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "qué es farmacovigilancia",
+     "volumen": 1000,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "farmacovigilancia invima",
+     "volumen": 590,
+     "kd": 9,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "invima farmacovigilancia",
+     "volumen": 590,
+     "kd": 13,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "que es la farmacovigilancia",
+     "volumen": 320,
+     "kd": 2,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "farmacovigilancia y tecnovigilancia",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "tecnovigilancia y farmacovigilancia",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "farmacovigilancia reportes",
+     "volumen": 110,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "farmacovigilancia reporte",
+     "volumen": 110,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "qué es la red nacional de farmacovigilancia",
+     "volumen": 90,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "reporte farmacovigilancia",
+     "volumen": 70,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "programa de farmacovigilancia",
+     "volumen": 70,
+     "kd": 10,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "reportes farmacovigilancia",
+     "volumen": 70,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "manual de farmacovigilancia",
+     "volumen": 50,
+     "kd": 48,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "inscripcion farmacovigilancia",
+     "volumen": 50,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "qué es el programa nacional de farmacovigilancia",
+     "volumen": 50,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "reportes de farmacovigilancia",
+     "volumen": 50,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "curso de farmacovigilancia",
+     "volumen": 50,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "farmacovigilancia en colombia",
+     "volumen": 50,
+     "kd": 15,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "curso farmacovigilancia",
+     "volumen": 50,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "red nacional de farmacovigilancia",
+     "volumen": 50,
+     "kd": 52,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "asociación colombiana de farmacovigilancia",
+     "volumen": 50,
+     "kd": null,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "farmacovigilancia colombia",
+     "volumen": 50,
+     "kd": 15,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "farmacovigilancia curso",
+     "volumen": 50,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "programa nacional de farmacovigilancia",
+     "volumen": 50,
+     "kd": 51,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "reporte de farmacovigilancia",
+     "volumen": 50,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "farmacovigilancia pasiva",
+     "volumen": 40,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "farmacovigilancia activa",
+     "volumen": 40,
+     "kd": 54,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "diplomado farmacovigilancia",
+     "volumen": 40,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "diplomado en farmacovigilancia",
+     "volumen": 40,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "normatividad de farmacovigilancia en colombia",
+     "volumen": 30,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "farmacovigilancia ejemplos",
+     "volumen": 30,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "objetivos de la farmacovigilancia",
+     "volumen": 30,
+     "kd": 12,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "farmacovigilancia pdf",
+     "volumen": 30,
+     "kd": 54,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "que es farmacovigilancia y tecnovigilancia",
+     "volumen": 30,
+     "kd": 51,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "inscripción farmacovigilancia invima",
+     "volumen": 30,
+     "kd": null,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "prm farmacovigilancia",
+     "volumen": 30,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "reporte farmacovigilancia invima",
+     "volumen": 30,
+     "kd": 13,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "que es farmacovigilancia en farmacia",
+     "volumen": 30,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "farmacovigilancia en farmacia",
+     "volumen": 30,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "reporte de farmacovigilancia invima",
+     "volumen": 30,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "reportes farmacovigilancia invima",
+     "volumen": 30,
+     "kd": 13,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "farmacovigilancia inscripcion",
+     "volumen": 30,
+     "kd": null,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "formato de farmacovigilancia",
+     "volumen": 30,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "farmacovigilancia activa y pasiva",
+     "volumen": 30,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "inscripcion farmacovigilancia invima",
+     "volumen": 30,
+     "kd": null,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "curso farmacovigilancia invima",
+     "volumen": 30,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    }
+   ],
+   "rank": 9,
+   "lote": "en espera"
+  },
+  {
+   "tipo": "crear",
+   "destino": "/articulos/empleo-como-regente-de-farmacia",
+   "slugPropuesto": "empleo-como-regente-de-farmacia",
+   "provisional": true,
+   "tema": "Regencia de farmacia",
+   "acciones": "Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos",
+   "estado": "por crear",
+   "carpeta": "",
+   "archivo": "",
+   "palabras": null,
+   "clinico": false,
+   "revisadoPorKarla": null,
+   "nKeywords": 26,
+   "volumen": 12270,
+   "posPonderada": null,
+   "mejorPos": null,
+   "kdMedio": 15,
+   "intencion": "navigational",
+   "clicsHoy": 0,
+   "clicsMeta": 411,
+   "potencial": 411,
+   "puntaje": 185,
+   "keywordPrincipal": "empleo como regente de farmacia",
+   "relacionadas": [
+    "/articulos/cursos-para-regentes-y-auxiliares-de-farmacia"
+   ],
+   "relacionadasGeneradas": 0,
+   "cursos": [],
+   "sugerencia": "Búsqueda sobre todo navegacional: el primer resultado será el sitio oficial; apuntar al paso a paso y al fragmento destacado. Son búsquedas de empleo: Google muestra ofertas y portales (Computrabajo, elempleo). Una guía solo compite si responde requisitos, salario con fuente y dónde buscar; validar con la SERP antes de escribir. Mismo tema que #3: decidir con la SERP si van en una sola página o en varias.",
+   "keywords": [
+    {
+     "keyword": "empleo como regente de farmacia",
+     "volumen": 1300,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "empleo de regente de farmacia",
+     "volumen": 1300,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regente de farmacia empleo",
+     "volumen": 1300,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "empleos regente de farmacia",
+     "volumen": 1300,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "empleos de regente de farmacia",
+     "volumen": 1300,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regente de farmacia empleos",
+     "volumen": 1300,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "empleo regente de farmacia",
+     "volumen": 1300,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regencia de farmacia empleo",
+     "volumen": 1300,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "trabajo regente de farmacia",
+     "volumen": 320,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regente de farmacia trabajo",
+     "volumen": 320,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "computrabajo regente de farmacia",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "trabajo de regente de farmacia",
+     "volumen": 140,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "empleo regente de farmacia bogota",
+     "volumen": 110,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "ofertas de empleo regente de farmacia",
+     "volumen": 90,
+     "kd": null,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "oferta de empleo regente de farmacia",
+     "volumen": 90,
+     "kd": null,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regente de farmacia empleo bogotá",
+     "volumen": 90,
+     "kd": null,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regente de farmacia empleo medellin",
+     "volumen": 70,
+     "kd": 52,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "empleo regente de farmacia medellin",
+     "volumen": 70,
+     "kd": 52,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "empleos regente de farmacia cali",
+     "volumen": 50,
+     "kd": 52,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "empleo regente de farmacia medellín",
+     "volumen": 50,
+     "kd": 52,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "empleo regente de farmacia cali",
+     "volumen": 50,
+     "kd": 52,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "empleos regente de farmacia medellín",
+     "volumen": 50,
+     "kd": 52,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regente de farmacia empleo bucaramanga",
+     "volumen": 40,
+     "kd": null,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "regente de farmacia computrabajo",
+     "volumen": 40,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "empleo para regente de farmacia",
+     "volumen": 40,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "empleo regente de farmacia bucaramanga",
+     "volumen": 40,
+     "kd": null,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    }
+   ],
+   "rank": 10,
+   "lote": "en espera"
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/buscapina-para-que-sirve",
+   "slugPropuesto": "buscapina-para-que-sirve",
+   "provisional": false,
+   "tema": "buscapina",
+   "acciones": "Empujar a top 10: mejorar contenido, título y enlaces internos · Mantener; bajo valor comercial y competencia muy fuerte · Mejorar contenido y enlaces internos",
+   "estado": "existe",
+   "carpeta": "salud",
+   "archivo": "public/articulos/articulos_edvanta/salud/buscapina-para-que-sirve.md",
+   "palabras": 1256,
+   "clinico": true,
+   "revisadoPorKarla": true,
+   "nKeywords": 14,
+   "volumen": 4000,
+   "posPonderada": 56.5,
+   "mejorPos": 18,
+   "kdMedio": 0,
+   "intencion": "informational",
+   "clicsHoy": 6,
+   "clicsMeta": 424,
+   "potencial": 417,
+   "puntaje": 146,
+   "keywordPrincipal": "buscapina para desinflamar",
+   "relacionadas": [
+    "/articulos/invima-alerta-por-buscapina-compositum-nf-falsificada-del-lote-f0537a"
+   ],
+   "relacionadasGeneradas": 0,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "buscapina para desinflamar",
+     "volumen": 480,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 54,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "componentes de la buscapina",
+     "volumen": 480,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 60,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "buscapina compuesta que contiene",
+     "volumen": 390,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 65,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "la buscapina sirve para el dolor de estómago",
+     "volumen": 390,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 55,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "buscapina sirve para la diarrea",
+     "volumen": 320,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 50,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "buscapina duo para que sirve",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 65,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "buscapina pastillas",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 18,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "pastilla buscapina",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "transactional",
+     "pos": 22,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "buscamint componentes",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": 80,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "buscapina compuesta cada cuánto se toma",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 75,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "buscapina compuesta componentes",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 65,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "componentes de la buscapina compuesta",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 42,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "que contiene la buscapina",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 69,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "que contiene la buscapina compuesta",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 66,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 11,
+   "lote": 1
+  },
+  {
+   "tipo": "consolidar",
+   "destino": "",
+   "slugPropuesto": null,
+   "provisional": false,
+   "tema": "Servicio farmacéutico",
+   "acciones": "Consolidar las 12 URLs en una página fuerte",
+   "estado": "por crear",
+   "carpeta": "",
+   "archivo": "",
+   "palabras": null,
+   "clinico": false,
+   "revisadoPorKarla": null,
+   "nKeywords": 11,
+   "volumen": 1580,
+   "posPonderada": null,
+   "mejorPos": null,
+   "kdMedio": 4,
+   "intencion": "informational",
+   "clicsHoy": 0,
+   "clicsMeta": 174,
+   "potencial": 174,
+   "puntaje": 104,
+   "keywordPrincipal": "servicio farmaceutico",
+   "relacionadas": [
+    "/articulos/indicadores-servicio-farmaceutico",
+    "/articulos/medir-impacto-capacitacion-servicio-farmaceutico"
+   ],
+   "relacionadasGeneradas": 0,
+   "cursos": [
+    "/curso-de-aseguramiento-de-la-calidad-farmaceutica",
+    "/curso-de-asuntos-regulatorios-farmaceuticos-en-colombia",
+    "/curso-de-auditoria-de-calidad-farmaceutica",
+    "/curso-de-bpm-en-la-industria-farmaceutica"
+   ],
+   "sugerencia": "Elegir en Search Console la URL más fuerte, fusionar el contenido y redirigir (301) las demás.",
+   "keywords": [
+    {
+     "keyword": "servicio farmaceutico",
+     "volumen": 880,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "procesos generales del servicio farmaceutico",
+     "volumen": 110,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "procesos del servicio farmaceutico",
+     "volumen": 110,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "que es servicio farmaceutico",
+     "volumen": 110,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "que es un servicio farmaceutico",
+     "volumen": 90,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "modelo de gestion del servicio farmaceutico",
+     "volumen": 70,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "funciones del servicio farmaceutico",
+     "volumen": 50,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "objetivos del servicio farmaceutico",
+     "volumen": 50,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "areas del servicio farmaceutico",
+     "volumen": 40,
+     "kd": 15,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "servicio farmaceutico dependiente",
+     "volumen": 40,
+     "kd": 16,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "servicio farmaceutico independiente",
+     "volumen": 30,
+     "kd": 16,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    }
+   ],
+   "rank": 12,
+   "lote": "decidir"
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/omeprazol-para-que-sirve",
+   "slugPropuesto": "omeprazol-para-que-sirve",
+   "provisional": false,
+   "tema": "omeprazol",
+   "acciones": "Mantener; bajo valor comercial y competencia muy fuerte · Mejorar contenido y enlaces internos",
+   "estado": "existe",
+   "carpeta": "salud",
+   "archivo": "public/articulos/articulos_edvanta/salud/omeprazol-para-que-sirve.md",
+   "palabras": 1450,
+   "clinico": true,
+   "revisadoPorKarla": true,
+   "nKeywords": 9,
+   "volumen": 2690,
+   "posPonderada": 69.3,
+   "mejorPos": 47,
+   "kdMedio": 1,
+   "intencion": "informational",
+   "clicsHoy": 3,
+   "clicsMeta": 296,
+   "potencial": 293,
+   "puntaje": 103,
+   "keywordPrincipal": "omeprazol para que es",
+   "relacionadas": [],
+   "relacionadasGeneradas": 8,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "omeprazol para que es",
+     "volumen": 480,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 61,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "para que sirve la pastilla omeprazol",
+     "volumen": 480,
+     "kd": 4,
+     "intencion": "informational",
+     "pos": 83,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "se puede tomar omeprazol en la noche",
+     "volumen": 320,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 86,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "como tomar omeprazol",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 67,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "para que sirve omeprazol 20 mg",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 61,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "para qué sirve omeprazol 20 mg",
+     "volumen": 260,
+     "kd": 1,
+     "intencion": "informational",
+     "pos": 68,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "omeprazol dosis adulto",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 47,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "omeprazol para la gastritis",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 68,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "que es el omeprazol",
+     "volumen": 210,
+     "kd": 3,
+     "intencion": "informational",
+     "pos": 70,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 13,
+   "lote": 2
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/acido-folico-para-que-sirve",
+   "slugPropuesto": "acido-folico-para-que-sirve",
+   "provisional": false,
+   "tema": "acido folico",
+   "acciones": "Mantener; bajo valor comercial y competencia muy fuerte · Mejorar contenido y enlaces internos",
+   "estado": "existe",
+   "carpeta": "salud",
+   "archivo": "public/articulos/articulos_edvanta/salud/acido-folico-para-que-sirve.md",
+   "palabras": 1526,
+   "clinico": true,
+   "revisadoPorKarla": true,
+   "nKeywords": 11,
+   "volumen": 2630,
+   "posPonderada": 74.8,
+   "mejorPos": 41,
+   "kdMedio": 9,
+   "intencion": "informational",
+   "clicsHoy": 3,
+   "clicsMeta": 289,
+   "potencial": 287,
+   "puntaje": 100,
+   "keywordPrincipal": "acido folico como tomarlo",
+   "relacionadas": [],
+   "relacionadasGeneradas": 0,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "acido folico como tomarlo",
+     "volumen": 320,
+     "kd": 4,
+     "intencion": "informational",
+     "pos": 72,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "como tomar acido folico",
+     "volumen": 260,
+     "kd": 4,
+     "intencion": "informational",
+     "pos": 71,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "cuál es el ácido fólico",
+     "volumen": 260,
+     "kd": 39,
+     "intencion": "informational",
+     "pos": 85,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "qué es el ácido fólico y para qué sirve",
+     "volumen": 260,
+     "kd": 5,
+     "intencion": "informational",
+     "pos": 89,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "ácido fólico como tomar",
+     "volumen": 260,
+     "kd": 4,
+     "intencion": "informational",
+     "pos": 68,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "ácido fólico para quedar embarazada",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "transactional",
+     "pos": 74,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "beneficios de tomar acido folico",
+     "volumen": 210,
+     "kd": 3,
+     "intencion": "informational",
+     "pos": 41,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "beneficios de tomar ácido fólico",
+     "volumen": 210,
+     "kd": 4,
+     "intencion": "informational",
+     "pos": 85,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "qué es ácido fólico y para qué sirve",
+     "volumen": 210,
+     "kd": 9,
+     "intencion": "informational",
+     "pos": 84,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "ácido fólico 5 mg para que sirve",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 69,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "ácido fólico que vitamina es",
+     "volumen": 170,
+     "kd": 22,
+     "intencion": "informational",
+     "pos": 85,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 14,
+   "lote": 2
+  },
+  {
+   "tipo": "crear",
+   "destino": "/articulos/empleo-como-visitador-medico",
+   "slugPropuesto": "empleo-como-visitador-medico",
+   "provisional": true,
+   "tema": "Visitador médico",
+   "acciones": "Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos",
+   "estado": "por crear",
+   "carpeta": "",
+   "archivo": "",
+   "palabras": null,
+   "clinico": false,
+   "revisadoPorKarla": null,
+   "nKeywords": 13,
+   "volumen": 2990,
+   "posPonderada": null,
+   "mejorPos": null,
+   "kdMedio": 0,
+   "intencion": "informational",
+   "clicsHoy": 0,
+   "clicsMeta": 166,
+   "potencial": 166,
+   "puntaje": 99,
+   "keywordPrincipal": "empleo como visitador medico",
+   "relacionadas": [],
+   "relacionadasGeneradas": 0,
+   "cursos": [],
+   "sugerencia": "Son búsquedas de empleo: Google muestra ofertas y portales (Computrabajo, elempleo). Una guía solo compite si responde requisitos, salario con fuente y dónde buscar; validar con la SERP antes de escribir. Mismo tema que #36: decidir con la SERP si van en una sola página o en varias.",
+   "keywords": [
+    {
+     "keyword": "empleo como visitador medico",
+     "volumen": 390,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "empleo visitador medico",
+     "volumen": 390,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "empleos visitador medico",
+     "volumen": 390,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "visitador medico empleo",
+     "volumen": 390,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "visitador a medico empleo",
+     "volumen": 390,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "visitador medico empleos",
+     "volumen": 390,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "trabajo visitador medico",
+     "volumen": 140,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "trabajos visitador medico",
+     "volumen": 140,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "visitador medico trabajo",
+     "volumen": 140,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "trabajo como visitador medico",
+     "volumen": 140,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "trabajo como visitador medico sin experiencia",
+     "volumen": 30,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "trabajo de visitador medico",
+     "volumen": 30,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "trabajo visitador medico sin experiencia",
+     "volumen": 30,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    }
+   ],
+   "rank": 15,
+   "lote": "en espera"
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/vademecum/orlistat",
+   "slugPropuesto": "orlistat",
+   "provisional": false,
+   "tema": "orlistat",
+   "acciones": "Empujar a top 10: mejorar contenido, título y enlaces internos · Mantener; bajo valor comercial y competencia muy fuerte · Mejorar contenido y enlaces internos",
+   "estado": "existe",
+   "carpeta": "vademécum (monografía)",
+   "archivo": "src/data/vademecum/monografias/orlistat.js",
+   "palabras": null,
+   "clinico": true,
+   "revisadoPorKarla": null,
+   "nKeywords": 6,
+   "volumen": 2460,
+   "posPonderada": 47,
+   "mejorPos": 24,
+   "kdMedio": 3,
+   "intencion": "informational",
+   "clicsHoy": 4,
+   "clicsMeta": 271,
+   "potencial": 267,
+   "puntaje": 93,
+   "keywordPrincipal": "orlistat pastilla",
+   "relacionadas": [
+    "/articulos/orlistat-para-bajar-de-peso"
+   ],
+   "relacionadasGeneradas": 4,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "orlistat pastilla",
+     "volumen": 1000,
+     "kd": 0,
+     "intencion": "transactional",
+     "pos": 55,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "orlistat que es",
+     "volumen": 390,
+     "kd": 9,
+     "intencion": "informational",
+     "pos": 24,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "orlistat contraindicaciones",
+     "volumen": 390,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 51,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "pastas orlistat",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 49,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "medicamento orlistat",
+     "volumen": 210,
+     "kd": 5,
+     "intencion": "informational",
+     "pos": 52,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "orlistat dosis",
+     "volumen": 210,
+     "kd": 2,
+     "intencion": "informational",
+     "pos": 37,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 16,
+   "lote": 2
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/atorvastatina-para-que-sirve",
+   "slugPropuesto": "atorvastatina-para-que-sirve",
+   "provisional": false,
+   "tema": "atorvastatina",
+   "acciones": "Empujar a top 10: mejorar contenido, título y enlaces internos · Mantener; bajo valor comercial y competencia muy fuerte",
+   "estado": "existe",
+   "carpeta": "salud",
+   "archivo": "public/articulos/articulos_edvanta/salud/atorvastatina-para-que-sirve.md",
+   "palabras": 1962,
+   "clinico": true,
+   "revisadoPorKarla": true,
+   "nKeywords": 10,
+   "volumen": 2430,
+   "posPonderada": 54.5,
+   "mejorPos": 19,
+   "kdMedio": 1,
+   "intencion": "informational",
+   "clicsHoy": 5,
+   "clicsMeta": 267,
+   "potencial": 263,
+   "puntaje": 92,
+   "keywordPrincipal": "qué efectos secundarios tiene la atorvastatina",
+   "relacionadas": [],
+   "relacionadasGeneradas": 4,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "qué efectos secundarios tiene la atorvastatina",
+     "volumen": 390,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 61,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "atorvastatina dosis",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 19,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "atorvastatina contraindicaciones",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 64,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "para que sirve la atorvastatina 40 mg",
+     "volumen": 260,
+     "kd": 3,
+     "intencion": "informational",
+     "pos": 62,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "atorvastatina como se toma",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 53,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "atorvastatina de 40 mg para que sirve",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 59,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "atorvastatina de 40 mg para qué sirve",
+     "volumen": 210,
+     "kd": 1,
+     "intencion": "commercial",
+     "pos": 52,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "atorvastatina para que sirve de 20 mg",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "commercial",
+     "pos": 53,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "para que sirve las pastillas atorvastatina",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 57,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "para que sirven las pastillas atorvastatina",
+     "volumen": 210,
+     "kd": 3,
+     "intencion": "informational",
+     "pos": 64,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 17,
+   "lote": 2
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/presion-alta-sintomas-y-como-bajarla",
+   "slugPropuesto": "presion-alta-sintomas-y-como-bajarla",
+   "provisional": false,
+   "tema": "presion alta",
+   "acciones": "Mantener; bajo valor comercial y competencia muy fuerte · Mejorar contenido y enlaces internos",
+   "estado": "existe",
+   "carpeta": "salud",
+   "archivo": "public/articulos/articulos_edvanta/salud/presion-alta-sintomas-y-como-bajarla.md",
+   "palabras": 1806,
+   "clinico": true,
+   "revisadoPorKarla": true,
+   "nKeywords": 7,
+   "volumen": 2050,
+   "posPonderada": 77.4,
+   "mejorPos": 45,
+   "kdMedio": 21,
+   "intencion": "informational",
+   "clicsHoy": 2,
+   "clicsMeta": 225,
+   "potencial": 223,
+   "puntaje": 78,
+   "keywordPrincipal": "cuando es presion alta",
+   "relacionadas": [
+    "/articulos/alimentos-para-bajar-la-presion-alta",
+    "/articulos/medicamentos-para-la-presion-alta",
+    "/articulos/presion-alta-en-el-embarazo",
+    "/articulos/presion-alta-preguntas-frecuentes"
+   ],
+   "relacionadasGeneradas": 0,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "cuando es presion alta",
+     "volumen": 390,
+     "kd": 18,
+     "intencion": "informational",
+     "pos": 99,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "cuando es presión alta",
+     "volumen": 390,
+     "kd": 20,
+     "intencion": "informational",
+     "pos": 78,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "presión alta cuanto es",
+     "volumen": 320,
+     "kd": 24,
+     "intencion": "informational",
+     "pos": 84,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "presión alta cuánto es",
+     "volumen": 320,
+     "kd": 22,
+     "intencion": "informational",
+     "pos": 73,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "cuáles son los síntomas de la tensión alta",
+     "volumen": 210,
+     "kd": 25,
+     "intencion": "informational",
+     "pos": 67,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "presion arterial 140/90",
+     "volumen": 210,
+     "kd": 28,
+     "intencion": "informational",
+     "pos": 45,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "que hacer si tengo la presion alta",
+     "volumen": 210,
+     "kd": 10,
+     "intencion": "informational",
+     "pos": 76,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 18,
+   "lote": 2
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/metformina-para-que-sirve",
+   "slugPropuesto": "metformina-para-que-sirve",
+   "provisional": false,
+   "tema": "metformina",
+   "acciones": "Empujar a top 10: mejorar contenido, título y enlaces internos · Mantener; bajo valor comercial y competencia muy fuerte",
+   "estado": "existe",
+   "carpeta": "salud",
+   "archivo": "public/articulos/articulos_edvanta/salud/metformina-para-que-sirve.md",
+   "palabras": 2607,
+   "clinico": true,
+   "revisadoPorKarla": true,
+   "nKeywords": 6,
+   "volumen": 2030,
+   "posPonderada": 55.7,
+   "mejorPos": 14,
+   "kdMedio": 3,
+   "intencion": "informational",
+   "clicsHoy": 4,
+   "clicsMeta": 223,
+   "potencial": 219,
+   "puntaje": 77,
+   "keywordPrincipal": "como se toma la metformina",
+   "relacionadas": [
+    "/articulos/metformina-y-alcohol"
+   ],
+   "relacionadasGeneradas": 4,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "como se toma la metformina",
+     "volumen": 590,
+     "kd": 3,
+     "intencion": "informational",
+     "pos": 57,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "como tomar la metformina",
+     "volumen": 390,
+     "kd": 7,
+     "intencion": "informational",
+     "pos": 57,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "metformina para que es",
+     "volumen": 320,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 63,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "metformina presentacion",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 75,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "para que sirve la metformina 500 mg",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 56,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "clorhidrato de metformina",
+     "volumen": 210,
+     "kd": 5,
+     "intencion": "informational",
+     "pos": 14,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 19,
+   "lote": 2
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/higado-graso-sintomas-y-tratamiento",
+   "slugPropuesto": "higado-graso-sintomas-y-tratamiento",
+   "provisional": false,
+   "tema": "higado graso",
+   "acciones": "Mantener; bajo valor comercial y competencia muy fuerte · Mejorar contenido y enlaces internos",
+   "estado": "existe",
+   "carpeta": "salud",
+   "archivo": "public/articulos/articulos_edvanta/salud/higado-graso-sintomas-y-tratamiento.md",
+   "palabras": 734,
+   "clinico": true,
+   "revisadoPorKarla": true,
+   "nKeywords": 6,
+   "volumen": 2010,
+   "posPonderada": 74.4,
+   "mejorPos": 47,
+   "kdMedio": 11,
+   "intencion": "informational",
+   "clicsHoy": 2,
+   "clicsMeta": 221,
+   "potencial": 219,
+   "puntaje": 77,
+   "keywordPrincipal": "causas higado graso",
+   "relacionadas": [],
+   "relacionadasGeneradas": 5,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Tiene 734 palabras: se queda corta. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "causas higado graso",
+     "volumen": 390,
+     "kd": 8,
+     "intencion": "informational",
+     "pos": 80,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "higado graso causas",
+     "volumen": 390,
+     "kd": 8,
+     "intencion": "informational",
+     "pos": 88,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "hígado graso: causas",
+     "volumen": 390,
+     "kd": 8,
+     "intencion": "informational",
+     "pos": 75,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "que causa el hígado graso",
+     "volumen": 320,
+     "kd": 10,
+     "intencion": "informational",
+     "pos": 47,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "sintomas de higado graso inflamado",
+     "volumen": 260,
+     "kd": 8,
+     "intencion": "informational",
+     "pos": 75,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "síntomas de hígado graso inflamado",
+     "volumen": 260,
+     "kd": 25,
+     "intencion": "informational",
+     "pos": 78,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 20,
+   "lote": 3
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/infeccion-urinaria-sintomas-tratamiento",
+   "slugPropuesto": "infeccion-urinaria-sintomas-tratamiento",
+   "provisional": false,
+   "tema": "infeccion urinaria",
+   "acciones": "Mantener; bajo valor comercial y competencia muy fuerte",
+   "estado": "existe",
+   "carpeta": "salud",
+   "archivo": "public/articulos/articulos_edvanta/salud/infeccion-urinaria-sintomas-tratamiento.md",
+   "palabras": 744,
+   "clinico": true,
+   "revisadoPorKarla": true,
+   "nKeywords": 4,
+   "volumen": 1650,
+   "posPonderada": 76.4,
+   "mejorPos": 66,
+   "kdMedio": 14,
+   "intencion": "informational",
+   "clicsHoy": 2,
+   "clicsMeta": 182,
+   "potencial": 180,
+   "puntaje": 63,
+   "keywordPrincipal": "tratamiento para infección urinaria",
+   "relacionadas": [],
+   "relacionadasGeneradas": 5,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Tiene 744 palabras: se queda corta. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "tratamiento para infección urinaria",
+     "volumen": 480,
+     "kd": 25,
+     "intencion": "commercial",
+     "pos": 66,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "cuáles son los síntomas de una infección urinaria",
+     "volumen": 390,
+     "kd": 9,
+     "intencion": "informational",
+     "pos": 89,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "mal de orin",
+     "volumen": 390,
+     "kd": 5,
+     "intencion": "informational",
+     "pos": 77,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "mal de orín",
+     "volumen": 390,
+     "kd": 15,
+     "intencion": "informational",
+     "pos": 76,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 21,
+   "lote": 3
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/diclofenaco-para-que-sirve",
+   "slugPropuesto": "diclofenaco-para-que-sirve",
+   "provisional": false,
+   "tema": "diclofenaco",
+   "acciones": "Mantener; bajo valor comercial y competencia muy fuerte",
+   "estado": "existe",
+   "carpeta": "salud",
+   "archivo": "public/articulos/articulos_edvanta/salud/diclofenaco-para-que-sirve.md",
+   "palabras": 1768,
+   "clinico": true,
+   "revisadoPorKarla": true,
+   "nKeywords": 5,
+   "volumen": 1600,
+   "posPonderada": 74.5,
+   "mejorPos": 69,
+   "kdMedio": 0,
+   "intencion": "informational",
+   "clicsHoy": 2,
+   "clicsMeta": 176,
+   "potencial": 174,
+   "puntaje": 61,
+   "keywordPrincipal": "diclofenaco crema para que sirve",
+   "relacionadas": [
+    "/articulos/fda-detecta-diclofenaco-y-dexametasona-no-declarados-en-rx7-articulaciones"
+   ],
+   "relacionadasGeneradas": 4,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "diclofenaco crema para que sirve",
+     "volumen": 480,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 69,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "diclofenaco gel 1 para que sirve",
+     "volumen": 390,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 72,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "diclofenaco efectos secundarios",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 78,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "diclofenaco pastillas para que sirve",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 81,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "diclofenaco sirve para el dolor de muela",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 79,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 22,
+   "lote": 1
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/sertralina-para-que-sirve",
+   "slugPropuesto": "sertralina-para-que-sirve",
+   "provisional": false,
+   "tema": "sertralina",
+   "acciones": "Mantener; bajo valor comercial y competencia muy fuerte",
+   "estado": "existe",
+   "carpeta": "salud",
+   "archivo": "public/articulos/articulos_edvanta/salud/sertralina-para-que-sirve.md",
+   "palabras": 1404,
+   "clinico": true,
+   "revisadoPorKarla": true,
+   "nKeywords": 5,
+   "volumen": 1600,
+   "posPonderada": 80.6,
+   "mejorPos": 70,
+   "kdMedio": 0,
+   "intencion": "informational",
+   "clicsHoy": 2,
+   "clicsMeta": 176,
+   "potencial": 174,
+   "puntaje": 61,
+   "keywordPrincipal": "la sertralina da sueño",
+   "relacionadas": [],
+   "relacionadasGeneradas": 3,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "la sertralina da sueño",
+     "volumen": 480,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 100,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "para qué sirve la sertralina de 25 mg",
+     "volumen": 390,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 70,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "sertralina 50 mg efectos secundarios",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 73,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "sertralina para que es",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 71,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "para que sirve la pastilla sertralina",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 77,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 23,
+   "lote": 3
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/ibuprofeno-para-que-sirve",
+   "slugPropuesto": "ibuprofeno-para-que-sirve",
+   "provisional": false,
+   "tema": "ibuprofeno",
+   "acciones": "Mantener; bajo valor comercial y competencia muy fuerte",
+   "estado": "existe",
+   "carpeta": "salud",
+   "archivo": "public/articulos/articulos_edvanta/salud/ibuprofeno-para-que-sirve.md",
+   "palabras": 1708,
+   "clinico": true,
+   "revisadoPorKarla": true,
+   "nKeywords": 3,
+   "volumen": 1440,
+   "posPonderada": 59.7,
+   "mejorPos": 56,
+   "kdMedio": 0,
+   "intencion": "informational",
+   "clicsHoy": 1,
+   "clicsMeta": 158,
+   "potencial": 157,
+   "puntaje": 55,
+   "keywordPrincipal": "efectos secundarios del ibuprofeno",
+   "relacionadas": [],
+   "relacionadasGeneradas": 4,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "efectos secundarios del ibuprofeno",
+     "volumen": 480,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 58,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "ibuprofeno dosis adultos",
+     "volumen": 480,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 65,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "ibuprofeno efectos secundarios",
+     "volumen": 480,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 56,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 24,
+   "lote": 3
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/menu-semanal-saludable-para-bajar-de-peso",
+   "slugPropuesto": "menu-semanal-saludable-para-bajar-de-peso",
+   "provisional": false,
+   "tema": "menu semanal",
+   "acciones": "Mejorar contenido y enlaces internos · Mantener; bajo valor comercial y competencia muy fuerte",
+   "estado": "existe",
+   "carpeta": "salud",
+   "archivo": "public/articulos/articulos_edvanta/salud/menu-semanal-saludable-para-bajar-de-peso.md",
+   "palabras": 686,
+   "clinico": true,
+   "revisadoPorKarla": true,
+   "nKeywords": 4,
+   "volumen": 1430,
+   "posPonderada": 47,
+   "mejorPos": 38,
+   "kdMedio": 0,
+   "intencion": "informational",
+   "clicsHoy": 1,
+   "clicsMeta": 157,
+   "potencial": 156,
+   "puntaje": 55,
+   "keywordPrincipal": "menu saludable para una semana",
+   "relacionadas": [
+    "/articulos/menu-semanal-hipotiroidismo"
+   ],
+   "relacionadasGeneradas": 0,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Tiene 686 palabras: se queda corta. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "menu saludable para una semana",
+     "volumen": 390,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 45,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "menú saludable para la semana",
+     "volumen": 390,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 50,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "menú saludable para una semana",
+     "volumen": 390,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 38,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "menú semanal",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 59,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 25,
+   "lote": 3
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/doxiciclina-para-que-sirve",
+   "slugPropuesto": "doxiciclina-para-que-sirve",
+   "provisional": false,
+   "tema": "doxiciclina",
+   "acciones": "Empujar a top 10: mejorar contenido, título y enlaces internos · Mantener; bajo valor comercial y competencia muy fuerte · Mejorar contenido y enlaces internos",
+   "estado": "existe",
+   "carpeta": "salud",
+   "archivo": "public/articulos/articulos_edvanta/salud/doxiciclina-para-que-sirve.md",
+   "palabras": 1700,
+   "clinico": true,
+   "revisadoPorKarla": true,
+   "nKeywords": 5,
+   "volumen": 1280,
+   "posPonderada": 59.8,
+   "mejorPos": 20,
+   "kdMedio": 0,
+   "intencion": "informational",
+   "clicsHoy": 3,
+   "clicsMeta": 141,
+   "potencial": 138,
+   "puntaje": 48,
+   "keywordPrincipal": "doxiciclina dosis adultos",
+   "relacionadas": [],
+   "relacionadasGeneradas": 3,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "doxiciclina dosis adultos",
+     "volumen": 390,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 84,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "qué es doxiciclina",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 56,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "doxiciclina mk",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 20,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "doxiciclina jarabe",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 50,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "doxiclat para que sirve",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 69,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 26,
+   "lote": 3
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/losartan-para-que-sirve",
+   "slugPropuesto": "losartan-para-que-sirve",
+   "provisional": false,
+   "tema": "losartan",
+   "acciones": "Mejorar contenido y enlaces internos",
+   "estado": "existe",
+   "carpeta": "salud",
+   "archivo": "public/articulos/articulos_edvanta/salud/losartan-para-que-sirve.md",
+   "palabras": 2978,
+   "clinico": true,
+   "revisadoPorKarla": true,
+   "nKeywords": 4,
+   "volumen": 1260,
+   "posPonderada": 46.7,
+   "mejorPos": 41,
+   "kdMedio": 0,
+   "intencion": "informational",
+   "clicsHoy": 1,
+   "clicsMeta": 139,
+   "potencial": 137,
+   "puntaje": 48,
+   "keywordPrincipal": "para que sirve el losartan 50 mg",
+   "relacionadas": [],
+   "relacionadasGeneradas": 117,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "para que sirve el losartan 50 mg",
+     "volumen": 480,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 50,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "losartán para que es",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 50,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "losartán presentacion",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 41,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "qué efectos secundarios tiene el losartán",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 43,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 27,
+   "lote": 4
+  },
+  {
+   "tipo": "ficha",
+   "destino": "/curso-de-registro-sanitario-de-medicamentos-ante-el-invima",
+   "slugPropuesto": null,
+   "provisional": false,
+   "tema": "",
+   "acciones": "Empujar a top 10: mejorar contenido, título y enlaces internos",
+   "estado": "página de la app",
+   "carpeta": "",
+   "archivo": "",
+   "palabras": null,
+   "clinico": false,
+   "revisadoPorKarla": null,
+   "nKeywords": 1,
+   "volumen": 480,
+   "posPonderada": 13,
+   "mejorPos": 13,
+   "kdMedio": 2,
+   "intencion": "informational",
+   "clicsHoy": 5,
+   "clicsMeta": 53,
+   "potencial": 48,
+   "puntaje": 48,
+   "keywordPrincipal": "curso invima",
+   "relacionadas": [],
+   "relacionadasGeneradas": 0,
+   "cursos": [],
+   "sugerencia": "Ficha de curso: va por el workflow /edvanta-geo-seo (título, H1 y contenido de la ficha).",
+   "keywords": [
+    {
+     "keyword": "curso invima",
+     "volumen": 480,
+     "kd": 2,
+     "intencion": "informational",
+     "pos": 13,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 28,
+   "lote": "GEO/SEO"
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/cursos-de-seguridad-y-salud-en-el-trabajo-sst-gratis",
+   "slugPropuesto": "cursos-de-seguridad-y-salud-en-el-trabajo-sst-gratis",
+   "provisional": false,
+   "tema": "seguridad salud",
+   "acciones": "Mantener; bajo valor comercial y competencia muy fuerte",
+   "estado": "existe",
+   "carpeta": "mejores-cursos",
+   "archivo": "public/articulos/articulos_edvanta/mejores-cursos/cursos-de-seguridad-y-salud-en-el-trabajo-sst-gratis.md",
+   "palabras": 974,
+   "clinico": false,
+   "revisadoPorKarla": false,
+   "nKeywords": 5,
+   "volumen": 1200,
+   "posPonderada": 57.5,
+   "mejorPos": 51,
+   "kdMedio": 0,
+   "intencion": "informational",
+   "clicsHoy": 1,
+   "clicsMeta": 132,
+   "potencial": 131,
+   "puntaje": 46,
+   "keywordPrincipal": "curso 50 horas sst",
+   "relacionadas": [
+    "/articulos/que-es-seguridad-y-salud-en-el-trabajo"
+   ],
+   "relacionadasGeneradas": 0,
+   "cursos": [
+    "/curso-de-seguridad-y-salud-en-el-trabajo"
+   ],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Tiene 974 palabras: se queda corta.",
+   "keywords": [
+    {
+     "keyword": "curso 50 horas sst",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 60,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "curso de 50 horas",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 60,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "curso sst",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 58,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "curso de sst",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 51,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "cursos de sst",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 57,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 29,
+   "lote": 4
+  },
+  {
+   "tipo": "ficha",
+   "destino": "",
+   "slugPropuesto": null,
+   "provisional": false,
+   "tema": "Cursos INVIMA",
+   "acciones": "Optimizar título/H1 de la página del curso INVIMA (virtual, vigiflow)",
+   "estado": "por crear",
+   "carpeta": "",
+   "archivo": "",
+   "palabras": null,
+   "clinico": false,
+   "revisadoPorKarla": null,
+   "nKeywords": 9,
+   "volumen": 690,
+   "posPonderada": null,
+   "mejorPos": null,
+   "kdMedio": 0,
+   "intencion": "informational",
+   "clicsHoy": 0,
+   "clicsMeta": 76,
+   "potencial": 76,
+   "puntaje": 46,
+   "keywordPrincipal": "invima curso virtual",
+   "relacionadas": [
+    "/articulos/farmacovigilancia-industrial-resolucion-invima-2024015321",
+    "/articulos/invima-abre-consulta-para-actualizar-su-comision-revisora",
+    "/articulos/invima-advierte-que-dialux-se-comercializa-ilegalmente-como-suplemento",
+    "/articulos/invima-advierte-sobre-encefalopatia-hiperamonemica-asociada-a-sunitinib",
+    "/articulos/invima-alerta-por-buscapina-compositum-nf-falsificada-del-lote-f0537a",
+    "/articulos/invima-alerta-por-falsificacion-de-darzalex-sc-del-lote-pjs0c02"
+   ],
+   "relacionadasGeneradas": 88,
+   "cursos": [
+    "/curso-de-asuntos-regulatorios-sanitarios-ante-invima",
+    "/curso-de-gestion-documental-de-tramites-ante-el-invima",
+    "/curso-de-registro-sanitario-de-medicamentos-ante-el-invima",
+    "/curso-de-respuesta-a-requerimientos-del-invima"
+   ],
+   "sugerencia": "Ficha de curso: va por el workflow /edvanta-geo-seo (título, H1 y contenido de la ficha).",
+   "keywords": [
+    {
+     "keyword": "invima curso virtual",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "curso vigiflow invima",
+     "volumen": 110,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "invima curso vigiflow",
+     "volumen": 70,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "curso tecnovigilancia invima",
+     "volumen": 70,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "curso de tecnovigilancia invima",
+     "volumen": 50,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "vigiflow invima curso",
+     "volumen": 40,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "curso reactivovigilancia invima",
+     "volumen": 30,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "invima curso tecnovigilancia",
+     "volumen": 30,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "curso tecnovigilancia invima 2026",
+     "volumen": 30,
+     "kd": null,
+     "intencion": "commercial",
+     "pos": null,
+     "tipo": "oportunidad"
+    }
+   ],
+   "rank": 30,
+   "lote": "GEO/SEO"
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/asma-bronquial-sintomas-y-tratamiento",
+   "slugPropuesto": "asma-bronquial-sintomas-y-tratamiento",
+   "provisional": false,
+   "tema": "asma bronquial",
+   "acciones": "Mantener; bajo valor comercial y competencia muy fuerte · Mejorar contenido y enlaces internos",
+   "estado": "existe",
+   "carpeta": "salud",
+   "archivo": "public/articulos/articulos_edvanta/salud/asma-bronquial-sintomas-y-tratamiento.md",
+   "palabras": 1317,
+   "clinico": true,
+   "revisadoPorKarla": true,
+   "nKeywords": 4,
+   "volumen": 990,
+   "posPonderada": 61.8,
+   "mejorPos": 37,
+   "kdMedio": 11,
+   "intencion": "informational",
+   "clicsHoy": 1,
+   "clicsMeta": 109,
+   "potencial": 108,
+   "puntaje": 38,
+   "keywordPrincipal": "asma tratamiento",
+   "relacionadas": [],
+   "relacionadasGeneradas": 0,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "asma tratamiento",
+     "volumen": 260,
+     "kd": 13,
+     "intencion": "informational",
+     "pos": 76,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "asma tratamientos",
+     "volumen": 260,
+     "kd": 18,
+     "intencion": "informational",
+     "pos": 73,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "asma: tratamientos",
+     "volumen": 260,
+     "kd": 11,
+     "intencion": "informational",
+     "pos": 37,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "pastillas para el asma adulto",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "transactional",
+     "pos": 61,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 31,
+   "lote": 4
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/orlistat-para-bajar-de-peso",
+   "slugPropuesto": "orlistat-para-bajar-de-peso",
+   "provisional": false,
+   "tema": "orlistat peso",
+   "acciones": "Mantener; bajo valor comercial y competencia muy fuerte",
+   "estado": "existe",
+   "carpeta": "salud",
+   "archivo": "public/articulos/articulos_edvanta/salud/orlistat-para-bajar-de-peso.md",
+   "palabras": 599,
+   "clinico": true,
+   "revisadoPorKarla": true,
+   "nKeywords": 4,
+   "volumen": 990,
+   "posPonderada": 60.9,
+   "mejorPos": 52,
+   "kdMedio": 0,
+   "intencion": "informational",
+   "clicsHoy": 1,
+   "clicsMeta": 109,
+   "potencial": 108,
+   "puntaje": 38,
+   "keywordPrincipal": "orlistat para bajar de peso",
+   "relacionadas": [],
+   "relacionadasGeneradas": 0,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Tiene 599 palabras: se queda corta. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "orlistat para bajar de peso",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "transactional",
+     "pos": 71,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "para que sirve la pastilla orlistat",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 60,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "pastillas orlistat para que sirve",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 59,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "qué efectos secundarios tiene el orlistat",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 52,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 32,
+   "lote": 4
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/vademecum/medicamentos-anticoagulantes",
+   "slugPropuesto": "medicamentos-anticoagulantes",
+   "provisional": false,
+   "tema": "medicamentos anticoagulantes",
+   "acciones": "Empujar a top 10: mejorar contenido, título y enlaces internos · Mantener; bajo valor comercial y competencia muy fuerte",
+   "estado": "existe",
+   "carpeta": "vademécum (grupo)",
+   "archivo": "",
+   "palabras": null,
+   "clinico": true,
+   "revisadoPorKarla": null,
+   "nKeywords": 3,
+   "volumen": 960,
+   "posPonderada": 60,
+   "mejorPos": 28,
+   "kdMedio": 0,
+   "intencion": "informational",
+   "clicsHoy": 2,
+   "clicsMeta": 106,
+   "potencial": 104,
+   "puntaje": 36,
+   "keywordPrincipal": "anticoagulantes medicamentos",
+   "relacionadas": [],
+   "relacionadasGeneradas": 0,
+   "cursos": [
+    "/curso-de-anticoagulantes-y-antiagregantes"
+   ],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "anticoagulantes medicamentos",
+     "volumen": 320,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 28,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "anticoagulante medicamento",
+     "volumen": 320,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 77,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "anticoagulante medicamentos",
+     "volumen": 320,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 75,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 33,
+   "lote": 4
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/trimetoprim-sulfametoxazol-para-que-sirve",
+   "slugPropuesto": "trimetoprim-sulfametoxazol-para-que-sirve",
+   "provisional": false,
+   "tema": "trimetoprim sulfametoxazol",
+   "acciones": "Mantener; bajo valor comercial y competencia muy fuerte",
+   "estado": "existe",
+   "carpeta": "salud",
+   "archivo": "public/articulos/articulos_edvanta/salud/trimetoprim-sulfametoxazol-para-que-sirve.md",
+   "palabras": 1674,
+   "clinico": true,
+   "revisadoPorKarla": true,
+   "nKeywords": 4,
+   "volumen": 890,
+   "posPonderada": 59.2,
+   "mejorPos": 59,
+   "kdMedio": 0,
+   "intencion": "informational",
+   "clicsHoy": 1,
+   "clicsMeta": 98,
+   "potencial": 97,
+   "puntaje": 34,
+   "keywordPrincipal": "bactrim forte para que sirve",
+   "relacionadas": [],
+   "relacionadasGeneradas": 4,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "bactrim forte para que sirve",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 59,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "trimetoprima sulfametoxazol efectos secundarios",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 60,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "trimetoprima-sulfametoxazol efectos secundarios",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 59,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "trimetoprima/sulfametoxazol efectos secundarios",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 59,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 34,
+   "lote": 4
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/dieta-para-la-gastritis",
+   "slugPropuesto": "dieta-para-la-gastritis",
+   "provisional": false,
+   "tema": "dieta gastritis",
+   "acciones": "Mantener; bajo valor comercial y competencia muy fuerte",
+   "estado": "existe",
+   "carpeta": "salud",
+   "archivo": "public/articulos/articulos_edvanta/salud/dieta-para-la-gastritis.md",
+   "palabras": 520,
+   "clinico": true,
+   "revisadoPorKarla": true,
+   "nKeywords": 4,
+   "volumen": 890,
+   "posPonderada": 62.4,
+   "mejorPos": 54,
+   "kdMedio": 0,
+   "intencion": "informational",
+   "clicsHoy": 1,
+   "clicsMeta": 98,
+   "potencial": 97,
+   "puntaje": 34,
+   "keywordPrincipal": "recomendaciones gastritis",
+   "relacionadas": [],
+   "relacionadasGeneradas": 0,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Tiene 520 palabras: se queda corta. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "recomendaciones gastritis",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 74,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "dieta para gastritis",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 60,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "dieta para la gastritis",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 54,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "que comer para la gastritis",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 59,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 35,
+   "lote": 5
+  },
+  {
+   "tipo": "crear",
+   "destino": "/articulos/visitador-medico",
+   "slugPropuesto": "visitador-medico",
+   "provisional": true,
+   "tema": "Visitador médico",
+   "acciones": "Crear página visitador médico (qué hace, curso, empleo)",
+   "estado": "por crear",
+   "carpeta": "",
+   "archivo": "",
+   "palabras": null,
+   "clinico": false,
+   "revisadoPorKarla": null,
+   "nKeywords": 21,
+   "volumen": 2050,
+   "posPonderada": null,
+   "mejorPos": null,
+   "kdMedio": 30,
+   "intencion": "informational",
+   "clicsHoy": 0,
+   "clicsMeta": 105,
+   "potencial": 105,
+   "puntaje": 31,
+   "keywordPrincipal": "visitador medico",
+   "relacionadas": [],
+   "relacionadasGeneradas": 0,
+   "cursos": [],
+   "sugerencia": "Mismo tema que #15: decidir con la SERP si van en una sola página o en varias.",
+   "keywords": [
+    {
+     "keyword": "visitador medico",
+     "volumen": 590,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "dia del visitador medico",
+     "volumen": 110,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "visitador medico curso",
+     "volumen": 110,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "visitador medico cursos",
+     "volumen": 110,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "curso visitador medico",
+     "volumen": 110,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "cursos de visitador medico",
+     "volumen": 90,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "visitador medico vacantes",
+     "volumen": 90,
+     "kd": 57,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "vacantes visitador medico",
+     "volumen": 90,
+     "kd": 57,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "visitador medico barranquilla",
+     "volumen": 90,
+     "kd": 52,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "vacante visitador medico",
+     "volumen": 90,
+     "kd": 57,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "curso de visitador medico",
+     "volumen": 90,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "visitador medico bucaramanga",
+     "volumen": 70,
+     "kd": null,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "diplomado visitador medico",
+     "volumen": 70,
+     "kd": 49,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "visitador medico medellin",
+     "volumen": 50,
+     "kd": 55,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "visitador medico cali",
+     "volumen": 50,
+     "kd": 55,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "visitador medico sin experiencia",
+     "volumen": 50,
+     "kd": 52,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "visitador medico cuanto gana",
+     "volumen": 40,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "que es visitador medico",
+     "volumen": 40,
+     "kd": 10,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "cuanto gana un visitador medico en colombia",
+     "volumen": 40,
+     "kd": 59,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "cuanto gana un visitador medico",
+     "volumen": 40,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "visitador medico carrera",
+     "volumen": 30,
+     "kd": null,
+     "intencion": "navigational",
+     "pos": null,
+     "tipo": "oportunidad"
+    }
+   ],
+   "rank": 36,
+   "lote": "en espera"
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/azitromicina-para-que-sirve",
+   "slugPropuesto": "azitromicina-para-que-sirve",
+   "provisional": false,
+   "tema": "azitromicina",
+   "acciones": "Mejorar contenido y enlaces internos · Mantener; bajo valor comercial y competencia muy fuerte",
+   "estado": "existe",
+   "carpeta": "salud",
+   "archivo": "public/articulos/articulos_edvanta/salud/azitromicina-para-que-sirve.md",
+   "palabras": 1280,
+   "clinico": true,
+   "revisadoPorKarla": true,
+   "nKeywords": 2,
+   "volumen": 800,
+   "posPonderada": 52,
+   "mejorPos": 50,
+   "kdMedio": 0,
+   "intencion": "informational",
+   "clicsHoy": 1,
+   "clicsMeta": 88,
+   "potencial": 87,
+   "puntaje": 31,
+   "keywordPrincipal": "efectos secundarios de la azitromicina",
+   "relacionadas": [],
+   "relacionadasGeneradas": 3,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "efectos secundarios de la azitromicina",
+     "volumen": 480,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 50,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "azitromicina para que es",
+     "volumen": 320,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 55,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 37,
+   "lote": 5
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/pastillas-para-adelgazar-riesgos",
+   "slugPropuesto": "pastillas-para-adelgazar-riesgos",
+   "provisional": false,
+   "tema": "pastillas adelgazar",
+   "acciones": "Mantener; bajo valor comercial y competencia muy fuerte",
+   "estado": "existe",
+   "carpeta": "salud",
+   "archivo": "public/articulos/articulos_edvanta/salud/pastillas-para-adelgazar-riesgos.md",
+   "palabras": 654,
+   "clinico": true,
+   "revisadoPorKarla": true,
+   "nKeywords": 2,
+   "volumen": 780,
+   "posPonderada": 66.5,
+   "mejorPos": 55,
+   "kdMedio": 16,
+   "intencion": "transactional",
+   "clicsHoy": 1,
+   "clicsMeta": 86,
+   "potencial": 85,
+   "puntaje": 30,
+   "keywordPrincipal": "adelgazante pastillas",
+   "relacionadas": [],
+   "relacionadasGeneradas": 0,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Tiene 654 palabras: se queda corta. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "adelgazante pastillas",
+     "volumen": 390,
+     "kd": 21,
+     "intencion": "transactional",
+     "pos": 78,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "adelgazantes en pastillas",
+     "volumen": 390,
+     "kd": 11,
+     "intencion": "commercial",
+     "pos": 55,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 38,
+   "lote": 5
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/tsh-y-t4-libre",
+   "slugPropuesto": "tsh-y-t4-libre",
+   "provisional": false,
+   "tema": "tsh t4",
+   "acciones": "Mantener; bajo valor comercial y competencia muy fuerte",
+   "estado": "existe",
+   "carpeta": "feliz-sin-tiroides",
+   "archivo": "public/articulos/articulos_edvanta/feliz-sin-tiroides/tsh-y-t4-libre.md",
+   "palabras": 730,
+   "clinico": true,
+   "revisadoPorKarla": true,
+   "nKeywords": 3,
+   "volumen": 640,
+   "posPonderada": 63.7,
+   "mejorPos": 61,
+   "kdMedio": 0,
+   "intencion": "informational",
+   "clicsHoy": 1,
+   "clicsMeta": 70,
+   "potencial": 70,
+   "puntaje": 24,
+   "keywordPrincipal": "que es la tiroxina libre",
+   "relacionadas": [],
+   "relacionadasGeneradas": 0,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Tiene 730 palabras: se queda corta. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "que es la tiroxina libre",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 66,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "t4 libre que es",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 63,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "tsh y t4 libre",
+     "volumen": 170,
+     "kd": 0,
+     "intencion": "transactional",
+     "pos": 61,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 39,
+   "lote": 5
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/que-es-la-gestion-de-proyectos",
+   "slugPropuesto": "que-es-la-gestion-de-proyectos",
+   "provisional": false,
+   "tema": "gestion proyectos",
+   "acciones": "Mantener; bajo valor comercial y competencia muy fuerte",
+   "estado": "existe",
+   "carpeta": "edvanta",
+   "archivo": "public/articulos/articulos_edvanta/edvanta/que-es-la-gestion-de-proyectos.md",
+   "palabras": 1705,
+   "clinico": false,
+   "revisadoPorKarla": false,
+   "nKeywords": 2,
+   "volumen": 580,
+   "posPonderada": 91.9,
+   "mejorPos": 91,
+   "kdMedio": 1,
+   "intencion": "informational",
+   "clicsHoy": 1,
+   "clicsMeta": 64,
+   "potencial": 63,
+   "puntaje": 22,
+   "keywordPrincipal": "que es gestion de proyectos",
+   "relacionadas": [
+    "/articulos/como-iniciar-en-gestion-de-proyectos",
+    "/articulos/cursos-de-gestion-de-proyectos-con-certificado"
+   ],
+   "relacionadasGeneradas": 10,
+   "cursos": [
+    "/curso-de-certificado-profesional-de-gestion-de-proyectos-de-google",
+    "/curso-de-gestion-de-proyectos"
+   ],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes.",
+   "keywords": [
+    {
+     "keyword": "que es gestion de proyectos",
+     "volumen": 320,
+     "kd": 2,
+     "intencion": "informational",
+     "pos": 91,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "que gestion de proyectos",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 93,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 40,
+   "lote": 5
+  },
+  {
+   "tipo": "crear",
+   "destino": "/articulos/dispensacion-de-medicamentos",
+   "slugPropuesto": "dispensacion-de-medicamentos",
+   "provisional": true,
+   "tema": "Dispensación",
+   "acciones": "Guía dispensación de medicamentos + curso",
+   "estado": "por crear",
+   "carpeta": "",
+   "archivo": "",
+   "palabras": null,
+   "clinico": false,
+   "revisadoPorKarla": null,
+   "nKeywords": 3,
+   "volumen": 770,
+   "posPonderada": null,
+   "mejorPos": null,
+   "kdMedio": 17,
+   "intencion": "informational",
+   "clicsHoy": 0,
+   "clicsMeta": 47,
+   "potencial": 47,
+   "puntaje": 21,
+   "keywordPrincipal": "dispensacion de medicamentos",
+   "relacionadas": [
+    "/articulos/dispensacion-de-antibioticos-en-drogueria",
+    "/articulos/chmp-respalda-cambio-de-nyxoid-a-dispensacion-sin-receta"
+   ],
+   "relacionadasGeneradas": 0,
+   "cursos": [],
+   "sugerencia": "",
+   "keywords": [
+    {
+     "keyword": "dispensacion de medicamentos",
+     "volumen": 590,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "que es dispensacion de medicamentos",
+     "volumen": 140,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "proceso de dispensacion de medicamentos",
+     "volumen": 40,
+     "kd": 52,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    }
+   ],
+   "rank": 41,
+   "lote": "en espera"
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/medicamentos-para-la-presion-alta",
+   "slugPropuesto": "medicamentos-para-la-presion-alta",
+   "provisional": false,
+   "tema": "medicamentos presion",
+   "acciones": "Mantener; bajo valor comercial y competencia muy fuerte",
+   "estado": "existe",
+   "carpeta": "salud",
+   "archivo": "public/articulos/articulos_edvanta/salud/medicamentos-para-la-presion-alta.md",
+   "palabras": 1323,
+   "clinico": true,
+   "revisadoPorKarla": true,
+   "nKeywords": 2,
+   "volumen": 470,
+   "posPonderada": 66.2,
+   "mejorPos": 64,
+   "kdMedio": 0,
+   "intencion": "transactional",
+   "clicsHoy": 0,
+   "clicsMeta": 52,
+   "potencial": 51,
+   "puntaje": 18,
+   "keywordPrincipal": "pastillas para presion alta nombres",
+   "relacionadas": [],
+   "relacionadasGeneradas": 0,
+   "cursos": [
+    "/curso-de-control-de-calidad-de-medicamentos",
+    "/curso-de-estudios-de-estabilidad-de-medicamentos",
+    "/curso-de-etiquetado-e-insertos-de-medicamentos",
+    "/curso-de-medicamentos-vitales-no-disponibles"
+   ],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "pastillas para presion alta nombres",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "transactional",
+     "pos": 64,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "cual es el mejor medicamento para la hipertension arterial",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 69,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 42,
+   "lote": 5
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/funciones-auxiliar-de-farmacia",
+   "slugPropuesto": "funciones-auxiliar-de-farmacia",
+   "provisional": false,
+   "tema": "funciones auxiliar",
+   "acciones": "Mantener; bajo valor comercial y competencia muy fuerte",
+   "estado": "existe",
+   "carpeta": "salud",
+   "archivo": "public/articulos/articulos_edvanta/salud/funciones-auxiliar-de-farmacia.md",
+   "palabras": 658,
+   "clinico": true,
+   "revisadoPorKarla": false,
+   "nKeywords": 2,
+   "volumen": 420,
+   "posPonderada": 91.5,
+   "mejorPos": 86,
+   "kdMedio": 0,
+   "intencion": "informational",
+   "clicsHoy": 0,
+   "clicsMeta": 46,
+   "potencial": 46,
+   "puntaje": 16,
+   "keywordPrincipal": "auxiliar de servicios farmaceuticos",
+   "relacionadas": [],
+   "relacionadasGeneradas": 0,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Tiene 658 palabras: se queda corta. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "auxiliar de servicios farmaceuticos",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 97,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "auxiliar de servicios farmacéuticos",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 86,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 43,
+   "lote": 1
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/vademecum/warfarina",
+   "slugPropuesto": "warfarina",
+   "provisional": false,
+   "tema": "warfarina",
+   "acciones": "Mantener; bajo valor comercial y competencia muy fuerte",
+   "estado": "existe",
+   "carpeta": "vademécum (monografía)",
+   "archivo": "src/data/vademecum/monografias/warfarina.js",
+   "palabras": null,
+   "clinico": true,
+   "revisadoPorKarla": null,
+   "nKeywords": 2,
+   "volumen": 420,
+   "posPonderada": 82.5,
+   "mejorPos": 77,
+   "kdMedio": 0,
+   "intencion": "informational",
+   "clicsHoy": 0,
+   "clicsMeta": 46,
+   "potencial": 46,
+   "puntaje": 16,
+   "keywordPrincipal": "warfarina mecanismo de accion",
+   "relacionadas": [
+    "/articulos/warfarina-dieta-e-inr"
+   ],
+   "relacionadasGeneradas": 4,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "warfarina mecanismo de accion",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 77,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "warfarina mecanismo de acción",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 88,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 44,
+   "lote": 6
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/vademecum/rosuvastatina",
+   "slugPropuesto": "rosuvastatina",
+   "provisional": false,
+   "tema": "rosuvastatina",
+   "acciones": "Mantener; bajo valor comercial y competencia muy fuerte · Mejorar contenido y enlaces internos",
+   "estado": "existe",
+   "carpeta": "vademécum (monografía)",
+   "archivo": "src/data/vademecum/monografias/rosuvastatina.js",
+   "palabras": null,
+   "clinico": true,
+   "revisadoPorKarla": null,
+   "nKeywords": 2,
+   "volumen": 530,
+   "posPonderada": 56.1,
+   "mejorPos": 47,
+   "kdMedio": 0,
+   "intencion": "informational",
+   "clicsHoy": 0,
+   "clicsMeta": 42,
+   "potencial": 42,
+   "puntaje": 15,
+   "keywordPrincipal": "para qué sirve el medicamento rosuvastatina",
+   "relacionadas": [
+    "/articulos/rosuvastatina-para-que-sirve"
+   ],
+   "relacionadasGeneradas": 4,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "para qué sirve el medicamento rosuvastatina",
+     "volumen": 320,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 62,
+     "tipo": "posicionada"
+    },
+    {
+     "keyword": "contraindicaciones de la rosuvastatina",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": 47,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 45,
+   "lote": 6
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/anemia-sintomas-y-alimentos-con-hierro",
+   "slugPropuesto": "anemia-sintomas-y-alimentos-con-hierro",
+   "provisional": false,
+   "tema": "anemia alimentos",
+   "acciones": "Mantener; bajo valor comercial y competencia muy fuerte",
+   "estado": "existe",
+   "carpeta": "salud",
+   "archivo": "public/articulos/articulos_edvanta/salud/anemia-sintomas-y-alimentos-con-hierro.md",
+   "palabras": 726,
+   "clinico": true,
+   "revisadoPorKarla": true,
+   "nKeywords": 1,
+   "volumen": 390,
+   "posPonderada": 95,
+   "mejorPos": 95,
+   "kdMedio": 4,
+   "intencion": "informational",
+   "clicsHoy": 0,
+   "clicsMeta": 43,
+   "potencial": 43,
+   "puntaje": 15,
+   "keywordPrincipal": "10 consecuencias de la anemia",
+   "relacionadas": [],
+   "relacionadasGeneradas": 0,
+   "cursos": [
+    "/curso-de-manipulacion-de-alimentos",
+    "/curso-de-manipulacion-de-alimentos-en-edutin"
+   ],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Tiene 726 palabras: se queda corta. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "10 consecuencias de la anemia",
+     "volumen": 390,
+     "kd": 4,
+     "intencion": "informational",
+     "pos": 95,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 46,
+   "lote": 6
+  },
+  {
+   "tipo": "ficha",
+   "destino": "/curso-de-seguridad-y-salud-en-el-trabajo",
+   "slugPropuesto": null,
+   "provisional": false,
+   "tema": "",
+   "acciones": "Mantener; bajo valor comercial y competencia muy fuerte",
+   "estado": "página de la app",
+   "carpeta": "",
+   "archivo": "",
+   "palabras": null,
+   "clinico": false,
+   "revisadoPorKarla": null,
+   "nKeywords": 1,
+   "volumen": 390,
+   "posPonderada": 67,
+   "mejorPos": 67,
+   "kdMedio": 0,
+   "intencion": "informational",
+   "clicsHoy": 0,
+   "clicsMeta": 43,
+   "potencial": 43,
+   "puntaje": 15,
+   "keywordPrincipal": "seguridad y salud en el trabajo curso",
+   "relacionadas": [],
+   "relacionadasGeneradas": 0,
+   "cursos": [],
+   "sugerencia": "Ficha de curso: va por el workflow /edvanta-geo-seo (título, H1 y contenido de la ficha). Son búsquedas de empleo: Google muestra ofertas y portales (Computrabajo, elempleo). Una guía solo compite si responde requisitos, salario con fuente y dónde buscar; validar con la SERP antes de escribir.",
+   "keywords": [
+    {
+     "keyword": "seguridad y salud en el trabajo curso",
+     "volumen": 390,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 67,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 47,
+   "lote": "GEO/SEO"
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/vademecum/liraglutida",
+   "slugPropuesto": "liraglutida",
+   "provisional": false,
+   "tema": "liraglutida",
+   "acciones": "Mejorar contenido y enlaces internos",
+   "estado": "existe",
+   "carpeta": "vademécum (monografía)",
+   "archivo": "src/data/vademecum/monografias/liraglutida.js",
+   "palabras": null,
+   "clinico": true,
+   "revisadoPorKarla": null,
+   "nKeywords": 1,
+   "volumen": 210,
+   "posPonderada": 39,
+   "mejorPos": 39,
+   "kdMedio": 0,
+   "intencion": "informational",
+   "clicsHoy": 0,
+   "clicsMeta": 23,
+   "potencial": 23,
+   "puntaje": 14,
+   "keywordPrincipal": "liraglutida dosis",
+   "relacionadas": [
+    "/articulos/liraglutida-vs-semaglutida-vs-tirzepatida"
+   ],
+   "relacionadasGeneradas": 4,
+   "cursos": [],
+   "sugerencia": "Mejora media: reescritura parcial, preguntas frecuentes con la cola larga y más enlaces internos. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "liraglutida dosis",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 39,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 48,
+   "lote": 6
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/vademecum/naltrexona-bupropion",
+   "slugPropuesto": "naltrexona-bupropion",
+   "provisional": false,
+   "tema": "naltrexona bupropion",
+   "acciones": "Mejorar contenido y enlaces internos",
+   "estado": "existe",
+   "carpeta": "vademécum (monografía)",
+   "archivo": "src/data/vademecum/monografias/naltrexona-bupropion.js",
+   "palabras": null,
+   "clinico": true,
+   "revisadoPorKarla": null,
+   "nKeywords": 1,
+   "volumen": 210,
+   "posPonderada": 39,
+   "mejorPos": 39,
+   "kdMedio": 0,
+   "intencion": "informational",
+   "clicsHoy": 0,
+   "clicsMeta": 23,
+   "potencial": 23,
+   "puntaje": 14,
+   "keywordPrincipal": "naltrexona bupropión",
+   "relacionadas": [],
+   "relacionadasGeneradas": 4,
+   "cursos": [],
+   "sugerencia": "Mejora media: reescritura parcial, preguntas frecuentes con la cola larga y más enlaces internos. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "naltrexona bupropión",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 39,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 49,
+   "lote": 6
+  },
+  {
+   "tipo": "ficha",
+   "destino": "/curso-de-buenas-practicas-de-manufactura-bpm",
+   "slugPropuesto": null,
+   "provisional": false,
+   "tema": "",
+   "acciones": "Mantener; bajo valor comercial y competencia muy fuerte",
+   "estado": "página de la app",
+   "carpeta": "",
+   "archivo": "",
+   "palabras": null,
+   "clinico": false,
+   "revisadoPorKarla": null,
+   "nKeywords": 1,
+   "volumen": 320,
+   "posPonderada": 62,
+   "mejorPos": 62,
+   "kdMedio": 0,
+   "intencion": "informational",
+   "clicsHoy": 0,
+   "clicsMeta": 35,
+   "potencial": 35,
+   "puntaje": 12,
+   "keywordPrincipal": "curso bpm",
+   "relacionadas": [],
+   "relacionadasGeneradas": 0,
+   "cursos": [],
+   "sugerencia": "Ficha de curso: va por el workflow /edvanta-geo-seo (título, H1 y contenido de la ficha).",
+   "keywords": [
+    {
+     "keyword": "curso bpm",
+     "volumen": 320,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 62,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 50,
+   "lote": "GEO/SEO"
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/ciclo-phva-mejora-continua",
+   "slugPropuesto": "ciclo-phva-mejora-continua",
+   "provisional": false,
+   "tema": "ciclo phva",
+   "acciones": "Mantener; bajo valor comercial y competencia muy fuerte",
+   "estado": "existe",
+   "carpeta": "edvanta",
+   "archivo": "public/articulos/articulos_edvanta/edvanta/ciclo-phva-mejora-continua.md",
+   "palabras": 3584,
+   "clinico": false,
+   "revisadoPorKarla": false,
+   "nKeywords": 1,
+   "volumen": 320,
+   "posPonderada": 64,
+   "mejorPos": 64,
+   "kdMedio": 1,
+   "intencion": "informational",
+   "clicsHoy": 0,
+   "clicsMeta": 35,
+   "potencial": 35,
+   "puntaje": 12,
+   "keywordPrincipal": "phva ciclo",
+   "relacionadas": [],
+   "relacionadasGeneradas": 0,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes.",
+   "keywords": [
+    {
+     "keyword": "phva ciclo",
+     "volumen": 320,
+     "kd": 1,
+     "intencion": "informational",
+     "pos": 64,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 51,
+   "lote": 6
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/fosfomicina-para-que-sirve",
+   "slugPropuesto": "fosfomicina-para-que-sirve",
+   "provisional": false,
+   "tema": "fosfomicina",
+   "acciones": "Mantener; bajo valor comercial y competencia muy fuerte",
+   "estado": "existe",
+   "carpeta": "salud",
+   "archivo": "public/articulos/articulos_edvanta/salud/fosfomicina-para-que-sirve.md",
+   "palabras": 1654,
+   "clinico": true,
+   "revisadoPorKarla": true,
+   "nKeywords": 1,
+   "volumen": 260,
+   "posPonderada": 53,
+   "mejorPos": 53,
+   "kdMedio": 0,
+   "intencion": "informational",
+   "clicsHoy": 0,
+   "clicsMeta": 29,
+   "potencial": 28,
+   "puntaje": 10,
+   "keywordPrincipal": "para que sirve fosfomicina",
+   "relacionadas": [],
+   "relacionadasGeneradas": 4,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "para que sirve fosfomicina",
+     "volumen": 260,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 53,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 52,
+   "lote": 7
+  },
+  {
+   "tipo": "pagina",
+   "destino": "/carreras",
+   "slugPropuesto": null,
+   "provisional": false,
+   "tema": "",
+   "acciones": "Mejorar contenido y enlaces internos",
+   "estado": "página de la app",
+   "carpeta": "",
+   "archivo": "",
+   "palabras": null,
+   "clinico": false,
+   "revisadoPorKarla": null,
+   "nKeywords": 1,
+   "volumen": 210,
+   "posPonderada": 44,
+   "mejorPos": 44,
+   "kdMedio": 0,
+   "intencion": "informational",
+   "clicsHoy": 0,
+   "clicsMeta": 23,
+   "potencial": 23,
+   "puntaje": 8,
+   "keywordPrincipal": "carrera en farmaceutica",
+   "relacionadas": [],
+   "relacionadasGeneradas": 0,
+   "cursos": [],
+   "sugerencia": "Página de la app (hub): va por el workflow /edvanta-geo-seo.",
+   "keywords": [
+    {
+     "keyword": "carrera en farmaceutica",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 44,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 53,
+   "lote": "GEO/SEO"
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/metronidazol-para-que-sirve",
+   "slugPropuesto": "metronidazol-para-que-sirve",
+   "provisional": false,
+   "tema": "metronidazol",
+   "acciones": "Mantener; bajo valor comercial y competencia muy fuerte",
+   "estado": "existe",
+   "carpeta": "salud",
+   "archivo": "public/articulos/articulos_edvanta/salud/metronidazol-para-que-sirve.md",
+   "palabras": 1963,
+   "clinico": true,
+   "revisadoPorKarla": true,
+   "nKeywords": 1,
+   "volumen": 210,
+   "posPonderada": 69,
+   "mejorPos": 69,
+   "kdMedio": 0,
+   "intencion": "informational",
+   "clicsHoy": 0,
+   "clicsMeta": 23,
+   "potencial": 23,
+   "puntaje": 8,
+   "keywordPrincipal": "como tomar el metronidazol",
+   "relacionadas": [
+    "/articulos/nitroimidazoles-metronidazol-secnidazol"
+   ],
+   "relacionadasGeneradas": 3,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "como tomar el metronidazol",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 69,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 54,
+   "lote": 7
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/vademecum/prednisona",
+   "slugPropuesto": "prednisona",
+   "provisional": false,
+   "tema": "prednisona",
+   "acciones": "Mantener; bajo valor comercial y competencia muy fuerte",
+   "estado": "existe",
+   "carpeta": "vademécum (monografía)",
+   "archivo": "src/data/vademecum/monografias/prednisona.js",
+   "palabras": null,
+   "clinico": true,
+   "revisadoPorKarla": null,
+   "nKeywords": 1,
+   "volumen": 210,
+   "posPonderada": 51,
+   "mejorPos": 51,
+   "kdMedio": 0,
+   "intencion": "informational",
+   "clicsHoy": 0,
+   "clicsMeta": 23,
+   "potencial": 23,
+   "puntaje": 8,
+   "keywordPrincipal": "dosis de prednisona en adultos",
+   "relacionadas": [
+    "/articulos/prednisona-para-que-sirve"
+   ],
+   "relacionadasGeneradas": 6,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "dosis de prednisona en adultos",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 51,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 55,
+   "lote": 7
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/vademecum/medicamentos-para-la-hipertension-arterial",
+   "slugPropuesto": "medicamentos-para-la-hipertension-arterial",
+   "provisional": false,
+   "tema": "medicamentos hipertension",
+   "acciones": "Mantener; bajo valor comercial y competencia muy fuerte",
+   "estado": "existe",
+   "carpeta": "vademécum (grupo)",
+   "archivo": "",
+   "palabras": null,
+   "clinico": true,
+   "revisadoPorKarla": null,
+   "nKeywords": 1,
+   "volumen": 210,
+   "posPonderada": 70,
+   "mejorPos": 70,
+   "kdMedio": 0,
+   "intencion": "informational",
+   "clicsHoy": 0,
+   "clicsMeta": 23,
+   "potencial": 23,
+   "puntaje": 8,
+   "keywordPrincipal": "medicamento hipertension",
+   "relacionadas": [],
+   "relacionadasGeneradas": 0,
+   "cursos": [
+    "/curso-de-control-de-calidad-de-medicamentos",
+    "/curso-de-estudios-de-estabilidad-de-medicamentos",
+    "/curso-de-etiquetado-e-insertos-de-medicamentos",
+    "/curso-de-medicamentos-vitales-no-disponibles"
+   ],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "medicamento hipertension",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 70,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 56,
+   "lote": 7
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/vademecum/metformina",
+   "slugPropuesto": "metformina",
+   "provisional": false,
+   "tema": "metformina",
+   "acciones": "Mantener; bajo valor comercial y competencia muy fuerte",
+   "estado": "existe",
+   "carpeta": "vademécum (monografía)",
+   "archivo": "src/data/vademecum/monografias/metformina.js",
+   "palabras": null,
+   "clinico": true,
+   "revisadoPorKarla": null,
+   "nKeywords": 1,
+   "volumen": 210,
+   "posPonderada": 71,
+   "mejorPos": 71,
+   "kdMedio": 0,
+   "intencion": "informational",
+   "clicsHoy": 0,
+   "clicsMeta": 23,
+   "potencial": 23,
+   "puntaje": 8,
+   "keywordPrincipal": "metformina mecanismo de acción",
+   "relacionadas": [
+    "/articulos/metformina-para-que-sirve",
+    "/articulos/metformina-y-alcohol"
+   ],
+   "relacionadasGeneradas": 4,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "metformina mecanismo de acción",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 71,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 57,
+   "lote": 7
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/secnidazol-para-que-sirve",
+   "slugPropuesto": "secnidazol-para-que-sirve",
+   "provisional": false,
+   "tema": "secnidazol",
+   "acciones": "Mejorar contenido y enlaces internos",
+   "estado": "existe",
+   "carpeta": "salud",
+   "archivo": "public/articulos/articulos_edvanta/salud/secnidazol-para-que-sirve.md",
+   "palabras": 1787,
+   "clinico": true,
+   "revisadoPorKarla": true,
+   "nKeywords": 1,
+   "volumen": 210,
+   "posPonderada": 49,
+   "mejorPos": 49,
+   "kdMedio": 0,
+   "intencion": "informational",
+   "clicsHoy": 0,
+   "clicsMeta": 23,
+   "potencial": 23,
+   "puntaje": 8,
+   "keywordPrincipal": "secnidazol como se toma",
+   "relacionadas": [
+    "/articulos/nitroimidazoles-metronidazol-secnidazol"
+   ],
+   "relacionadasGeneradas": 3,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "secnidazol como se toma",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 49,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 58,
+   "lote": 7
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/vademecum/tirzepatida",
+   "slugPropuesto": "tirzepatida",
+   "provisional": false,
+   "tema": "tirzepatida",
+   "acciones": "Mejorar contenido y enlaces internos",
+   "estado": "existe",
+   "carpeta": "vademécum (monografía)",
+   "archivo": "src/data/vademecum/monografias/tirzepatida.js",
+   "palabras": null,
+   "clinico": true,
+   "revisadoPorKarla": null,
+   "nKeywords": 1,
+   "volumen": 210,
+   "posPonderada": 42,
+   "mejorPos": 42,
+   "kdMedio": 0,
+   "intencion": "informational",
+   "clicsHoy": 0,
+   "clicsMeta": 23,
+   "potencial": 23,
+   "puntaje": 8,
+   "keywordPrincipal": "tirzepatida dosis",
+   "relacionadas": [
+    "/articulos/anvisa-prohibe-plumas-de-tirzepatida-y-retatrutida-sin-registro",
+    "/articulos/anvisa-suspende-implantes-hormonales-irregulares-y-ordena-aprehension-de-tirzepatida",
+    "/articulos/liraglutida-vs-semaglutida-vs-tirzepatida",
+    "/articulos/tirzepatida-para-que-sirve"
+   ],
+   "relacionadasGeneradas": 4,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Es contenido de salud: el cambio vuelve a pasar por Karla antes de publicar.",
+   "keywords": [
+    {
+     "keyword": "tirzepatida dosis",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "informational",
+     "pos": 42,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 59,
+   "lote": 8
+  },
+  {
+   "tipo": "crear",
+   "destino": "/articulos/farmacovigilancia-empleo",
+   "slugPropuesto": "farmacovigilancia-empleo",
+   "provisional": true,
+   "tema": "Farmacovigilancia",
+   "acciones": "Guía de empleo y salario (regente/auxiliar/visitador) que lleve a los cursos",
+   "estado": "por crear",
+   "carpeta": "",
+   "archivo": "",
+   "palabras": null,
+   "clinico": false,
+   "revisadoPorKarla": null,
+   "nKeywords": 2,
+   "volumen": 180,
+   "posPonderada": null,
+   "mejorPos": null,
+   "kdMedio": null,
+   "intencion": "informational",
+   "clicsHoy": 0,
+   "clicsMeta": 11,
+   "potencial": 11,
+   "puntaje": 5,
+   "keywordPrincipal": "farmacovigilancia empleo",
+   "relacionadas": [
+    "/articulos/farmacovigilancia-reporte-ram-paso-a-paso",
+    "/articulos/farmacovigilancia-industrial-resolucion-invima-2024015321",
+    "/articulos/cursos-de-farmacovigilancia",
+    "/articulos/cursos-gratis-farmacovigilancia-en-ensayos-clinicos"
+   ],
+   "relacionadasGeneradas": 10,
+   "cursos": [],
+   "sugerencia": "Son búsquedas de empleo: Google muestra ofertas y portales (Computrabajo, elempleo). Una guía solo compite si responde requisitos, salario con fuente y dónde buscar; validar con la SERP antes de escribir. Mismo tema que #9: decidir con la SERP si van en una sola página o en varias.",
+   "keywords": [
+    {
+     "keyword": "farmacovigilancia empleo",
+     "volumen": 90,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    },
+    {
+     "keyword": "empleo farmacovigilancia",
+     "volumen": 90,
+     "kd": null,
+     "intencion": "informational",
+     "pos": null,
+     "tipo": "oportunidad"
+    }
+   ],
+   "rank": 60,
+   "lote": "en espera"
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/cursos-gratis-estudios-de-estabilidad",
+   "slugPropuesto": "cursos-gratis-estudios-de-estabilidad",
+   "provisional": false,
+   "tema": "estudios estabilidad",
+   "acciones": "Empujar a top 10: mejorar contenido, título y enlaces internos",
+   "estado": "existe",
+   "carpeta": "industria-cursos",
+   "archivo": "public/articulos/articulos_edvanta/industria-cursos/cursos-gratis-estudios-de-estabilidad.md",
+   "palabras": 1088,
+   "clinico": false,
+   "revisadoPorKarla": false,
+   "nKeywords": 1,
+   "volumen": 170,
+   "posPonderada": 21,
+   "mejorPos": 21,
+   "kdMedio": 0,
+   "intencion": "navigational",
+   "clicsHoy": 0,
+   "clicsMeta": 6,
+   "potencial": 5,
+   "puntaje": 3,
+   "keywordPrincipal": "resolucion 3157 de 2018",
+   "relacionadas": [],
+   "relacionadasGeneradas": 22,
+   "cursos": [
+    "/curso-de-estudios-de-estabilidad-de-medicamentos"
+   ],
+   "sugerencia": "Mejora media: reescritura parcial, preguntas frecuentes con la cola larga y más enlaces internos. Búsqueda sobre todo navegacional: el primer resultado será el sitio oficial; apuntar al paso a paso y al fragmento destacado.",
+   "keywords": [
+    {
+     "keyword": "resolucion 3157 de 2018",
+     "volumen": 170,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": 21,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 61,
+   "lote": 8
+  },
+  {
+   "tipo": "mejorar",
+   "destino": "/articulos/carrera-de-quimica-farmaceutica-en-colombia",
+   "slugPropuesto": "carrera-de-quimica-farmaceutica-en-colombia",
+   "provisional": false,
+   "tema": "carrera quimica",
+   "acciones": "Mejorar contenido y enlaces internos",
+   "estado": "existe",
+   "carpeta": "mejores-cursos",
+   "archivo": "public/articulos/articulos_edvanta/mejores-cursos/carrera-de-quimica-farmaceutica-en-colombia.md",
+   "palabras": 1043,
+   "clinico": false,
+   "revisadoPorKarla": false,
+   "nKeywords": 1,
+   "volumen": 210,
+   "posPonderada": 47,
+   "mejorPos": 47,
+   "kdMedio": 0,
+   "intencion": "navigational",
+   "clicsHoy": 0,
+   "clicsMeta": 7,
+   "potencial": 7,
+   "puntaje": 2,
+   "keywordPrincipal": "colegio nacional de químicos farmacéuticos de colombia",
+   "relacionadas": [],
+   "relacionadasGeneradas": 0,
+   "cursos": [],
+   "sugerencia": "Reescritura profunda: está lejos (posición > 40); revisar la intención en la SERP, ampliar y enlazar desde páginas fuertes. Búsqueda sobre todo navegacional: el primer resultado será el sitio oficial; apuntar al paso a paso y al fragmento destacado.",
+   "keywords": [
+    {
+     "keyword": "colegio nacional de químicos farmacéuticos de colombia",
+     "volumen": 210,
+     "kd": 0,
+     "intencion": "navigational",
+     "pos": 47,
+     "tipo": "posicionada"
+    }
+   ],
+   "rank": 62,
+   "lote": 8
+  }
+ ]
+}

@@ -117,7 +117,7 @@ Si alguna vez tuviste agranulocitosis con metamizol, no debes volver a tomarlo.
 
 ## Hioscina con dipirona
 
-En Colombia hay productos que combinan la dipirona con butilescopolamina, también llamada hioscina, como la Buscapina Compositum. La hioscina relaja el músculo del intestino y la dipirona calma el dolor, por eso la combinación se usa en cólicos. Suma los riesgos de ambos: la agranulocitosis y la presión baja de la dipirona, y la boca seca, las palpitaciones, la dificultad para orinar y el estreñimiento de la hioscina. No es intercambiable con la [Buscapina](/articulos/buscapina-para-que-sirve) sola, y no se toma junto con otra dipirona.
+En Colombia hay productos que combinan la dipirona con butilescopolamina, también llamada hioscina: en el Código Único de Medicamentos del INVIMA, consultado el 2 de diciembre de 2026, figuran cinco registros vigentes, cuatro inyectables y uno en grageas. **La Buscapina Compositum NF no es uno de ellos: lleva hioscina con paracetamol.** La hioscina relaja el músculo del intestino y la dipirona calma el dolor, por eso la combinación se usa en cólicos. Suma los riesgos de ambos: la agranulocitosis y la presión baja de la dipirona, y la boca seca, las palpitaciones, la dificultad para orinar y el estreñimiento de la hioscina. No es intercambiable con la [Buscapina](/articulos/buscapina-para-que-sirve) sola, y no se toma junto con otra dipirona.
 
 ## Otras combinaciones con dipirona
 

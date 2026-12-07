@@ -164,7 +164,18 @@ export function htmlDePagina(pagina, { hijos = [], enlaces = [], clases = null, 
   return partes.join('');
 }
 
-/** Datos estructurados: Drug para un medicamento, DrugClass para un grupo. */
+/**
+ * Datos estructurados del vademécum.
+ *
+ * 30-nov-2026, Search Console: en schema.org «Drug» también es un
+ * Product, y Google marcaba cada medicamento como fragmento de producto
+ * no válido (sin offers, review ni aggregateRating) y como ficha de
+ * comerciante sin imagen ni precio. Edvanta no vende medicamentos: cada
+ * monografía va como Substance con additionalType Drug, y el grupo como
+ * DrugClass sin la lista de Drug (las monografías se enlazan en el HTML).
+ */
+export const TIPO_DRUG = 'https://schema.org/Drug';
+
 export function jsonLdDePagina(pagina, { hijos = [] } = {}) {
   const url = `${SITIO}/vademecum/${pagina.slug}`;
   if (pagina.tipo === 'grupo') {
@@ -174,21 +185,17 @@ export function jsonLdDePagina(pagina, { hijos = [] } = {}) {
       name: pagina.nombre,
       description: pagina.seo.descripcion,
       url,
-      drug: hijos.map((h) => ({ '@type': 'Drug', name: h.nombre, url: `${SITIO}/vademecum/${h.slug}` })),
+      ...(hijos.length ? { relatedLink: hijos.map((h) => `${SITIO}/vademecum/${h.slug}`) } : {}),
     };
   }
   return {
     '@context': 'https://schema.org',
-    '@type': 'Drug',
+    '@type': 'Substance',
+    additionalType: TIPO_DRUG,
     name: pagina.nombre,
-    nonProprietaryName: pagina.nombre,
-    ...(pagina.marcas?.length ? { proprietaryName: pagina.marcas.join(', ') } : {}),
+    ...(pagina.marcas?.length ? { alternateName: pagina.marcas } : {}),
     description: pagina.seo.descripcion,
     url,
-    ...(pagina.clase ? { drugClass: { '@type': 'DrugClass', name: pagina.clase } } : {}),
-    ...(pagina.vias?.length ? { administrationRoute: pagina.vias.join('; ') } : {}),
-    ...(pagina.mecanismo ? { mechanismOfAction: pagina.mecanismo } : {}),
-    prescriptionStatus: 'https://schema.org/PrescriptionOnly',
     ...(pagina.atc ? { code: { '@type': 'MedicalCode', codeValue: pagina.atc, codingSystem: 'ATC' } } : {}),
   };
 }

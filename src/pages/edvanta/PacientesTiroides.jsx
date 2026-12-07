@@ -33,8 +33,8 @@ const CONDICIONES = [
   { nombre: 'Nódulos tiroideos', to: '/enfermedades/nodulos-tiroideos' },
   { nombre: 'Cáncer de tiroides', to: '/enfermedades/cancer-de-tiroides' },
   { nombre: 'Salud metabólica', to: '/enfermedades/salud-metabolica' },
-  { nombre: 'Levotiroxina', to: '/levotiroxina' },
-  { nombre: 'Nutrición y tiroides', to: '/nutricion-tiroidea' },
+  { nombre: 'Levotiroxina', to: '/enfermedades/levotiroxina' },
+  { nombre: 'Nutrición y tiroides', to: '/enfermedades/nutricion-tiroidea' },
   { nombre: 'Recetas para la tiroides', to: '/recetas' },
 ];
 

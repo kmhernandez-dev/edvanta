@@ -2,6 +2,8 @@
 
 **Fecha:** 25-nov-2026. **Detalle:** `seo/keywords-5000-clases.csv`. **Se regenera con:** `node scripts/plan-keywords-clases-5000.mjs` (después de `node scripts/auditar-formato-clases.mjs`).
 
+> **En espera (7-dic-2026).** Rige `seo/plan-recuperacion-core-update.md`: tras la caída del 22-nov no se publican páginas nuevas en serie. Este archivo es un mapa de búsquedas, no una orden de producción. Sirve para decidir qué preguntas se responden **dentro de páginas que ya existen** y, más adelante, qué páginas nuevas entran una por una con el workflow `/edvanta-articulos` y la revisión de Karla.
+
 ## De dónde salen
 
 De `seo/keywords-cursos.csv`: el autocompletado de Google (es-CO) recogido en noviembre para cada curso propio. Son búsquedas reales, sin volumen medido.

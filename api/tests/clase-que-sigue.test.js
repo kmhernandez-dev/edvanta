@@ -35,7 +35,7 @@ describe('Lo que sigue en el curso, por clase', () => {
     expect(libre).toMatch(/El curso es gratis y el certificado no tiene costo/);
   });
 
-  it('el HTML y el FAQPage llevan las mismas preguntas del curso', () => {
+  it('las preguntas del curso se ven en el HTML, pero el FAQPage solo lleva las de la clase', () => {
     const d = datos(60000);
     const html = htmlDeQueSigue(queSigueDeClase(d), d.curso);
     expect(html).toContain('<h2>Lo que sigue en el Curso de X</h2>');
@@ -44,8 +44,7 @@ describe('Lo que sigue en el curso, por clase', () => {
       .filter((x) => x['@type'] === 'FAQPage');
     expect(faq).toHaveLength(1);
     const nombres = faq[0].mainEntity.map((q) => q.name);
-    expect(nombres[0]).toBe('¿P?');
-    expect(nombres).toContain('¿Esta clase tiene certificado?');
-    expect(nombres).toContain('¿El certificado es un título profesional?');
+    expect(nombres).toEqual(['¿P?']);
+    expect(html).toContain('¿Esta clase tiene certificado?');
   });
 });

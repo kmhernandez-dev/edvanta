@@ -18,6 +18,8 @@
  * ============================================================
  */
 
+import { SLUGS_REEMPLAZADOS } from '../guiasMaterias.js';
+
 export const DIRECCIONES_ANTIGUAS = [
   // Herramientas: nombres en inglés o abreviados
   { antigua: '/herramientas/cv-builder', nueva: '/herramientas/creador-de-hoja-de-vida', tipo: 'herramienta' },
@@ -42,6 +44,9 @@ export const DIRECCIONES_ANTIGUAS = [
   // La puerta de pacientes pasó a Edvanta Contigo
   { antigua: '/pacientes', nueva: '/contigo', tipo: 'página' },
   { antigua: '/pacientes/tiroides', nueva: '/contigo/tiroides', tipo: 'página' },
+  // Repetían, palabra por palabra, /enfermedades/<slug> (auditoría del 2-dic-2026)
+  { antigua: '/levotiroxina', nueva: '/enfermedades/levotiroxina', tipo: 'enfermedad' },
+  { antigua: '/nutricion-tiroidea', nueva: '/enfermedades/nutricion-tiroidea', tipo: 'enfermedad' },
   // Escuelas: su nombre completo, no un recorte
   { antigua: '/escuelas/salud', nueva: '/escuelas/salud-y-farmacia-clinica', tipo: 'escuela' },
   { antigua: '/escuelas/calidad', nueva: '/escuelas/calidad-y-produccion-farmaceutica', tipo: 'escuela' },
@@ -81,6 +86,8 @@ export const DIRECCIONES_ANTIGUAS = [
   { antigua: '/rutas/datos-y-power-bi', nueva: '/rutas/datos-para-la-industria-farmaceutica', tipo: 'ruta' },
   { antigua: '/rutas/seguridad-ambiente-y-sostenibilidad', nueva: '/articulos/cursos-de-seguridad-y-salud-en-el-trabajo-sst-gratis', tipo: 'ruta' },
   { antigua: '/rutas/proyectos-y-mejora-de-procesos', nueva: '/articulos/cursos-de-gestion-de-proyectos-con-certificado', tipo: 'ruta' },
+  // Piezas de plantilla de materias reemplazadas por su guía (guiasMaterias.js).
+  ...[...SLUGS_REEMPLAZADOS].map(([vieja, guia]) => ({ antigua: `/articulos/${vieja}`, nueva: `/articulos/${guia}`, tipo: 'artículo' })),
 ];
 
 /*

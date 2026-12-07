@@ -340,7 +340,11 @@ export const F = {
   ftDomperidona: ft16('Domperidona Pensa 10 mg comprimidos EFG', '67523'),
   ftOndansetron: ft16('Ondansetrón Normon 8 mg comprimidos recubiertos con película EFG', '69379'),
   ftDimenhidrinato: ft16('Biodramina 50 mg comprimidos', '16409'),
-  ftButilescopolamina: ft16('Buscapina 10 mg comprimidos recubiertos', '18221'),
+  // Ficha revisada en octubre de 2026 (indicación solo digestiva, mayores de 12 años); consultada el 2-dic-2026.
+  ftButilescopolamina: {
+    texto: 'Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Buscapina 10 mg comprimidos recubiertos [Internet]. Madrid: AEMPS; revisión del texto: octubre de 2026 [citado 2 dic 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/18221/FT_18221.html',
+    url: 'https://cima.aemps.es/cima/dochtml/ft/18221/FT_18221.html',
+  },
   ftSimeticona: ft16('Aero Red 40 mg comprimidos masticables', '36658'),
   ftLoperamida: ft16('Loperamida Aurovitas 2 mg cápsulas duras', '87970'),
   ftBisacodilo: ft16('Dulcolax Bisacodilo 5 mg comprimidos gastrorresistentes', '28410'),
@@ -393,6 +397,10 @@ export const F = {
   },
   invimaCum17: {
     texto: `Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [${CITADO_17}]. Disponible en: https://www.datos.gov.co/d/i7cb-raxc`,
+    url: 'https://www.datos.gov.co/d/i7cb-raxc',
+  },
+  invimaCumDic02: {
+    texto: 'Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 2 dic 2026]. Disponible en: https://www.datos.gov.co/d/i7cb-raxc',
     url: 'https://www.datos.gov.co/d/i7cb-raxc',
   },
   cnt2013: pubmed("Coxib and traditional NSAID Trialists' (CNT) Collaboration; Bhala N, Emberson J, Merhi A, Abramson S, Arber N, Baron JA, et al. Vascular and upper gastrointestinal effects of non-steroidal anti-inflammatory drugs: meta-analyses of individual participant data from randomised trials. Lancet. 2013;382(9894):769-79. doi:10.1016/S0140-6736(13)60900-9", 23726390),
