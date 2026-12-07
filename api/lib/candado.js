@@ -23,6 +23,7 @@ export const CANDADOS = Object.freeze({
   ARRANQUE: 7_420_001,       // migraciones + direcciones + arranque del aula
   EMBUDO: 7_420_002,         // correos programados del embudo
   LIMPIEZA_SUBIDAS: 7_420_003,
+  CAMPANA: 7_420_004,        // campañas de correo por tandas (lib/aula/campana-gestion-calidad.js)
 });
 
 const espera = (ms) => new Promise((r) => setTimeout(r, ms));

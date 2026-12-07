@@ -317,6 +317,8 @@ Backend runtime:
 - `FROM_EMAIL`
 - `NOTIFY_EMAIL`
 - `ADMIN_TOKEN`
+- `CAMPANA_GESTION_CALIDAD` (empty = off, `simular` = only logs counts per segment, `enviar` = sends in batches), with `CAMPANA_GESTION_CALIDAD_POR_HORA` (50), `CAMPANA_GESTION_CALIDAD_POR_DIA` (80, Bogotá day) and `CAMPANA_GESTION_CALIDAD_TOPE` (500). Marketing email for the quality management course, only to people who opted in (`acepta_novedades`): `api/lib/aula/campana-gestion-calidad.js`, `docs/email-marketing/campana-gestion-calidad/PLAN-Y-TEXTOS.md`.
+- `BAJAS_SECRET` (optional): signs the one-click unsubscribe links (`/api/correos/baja`, table `correos_bajas`). Falls back to `JWT_SECRET`, which is only read.
 
 Never commit real values.
 
