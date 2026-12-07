@@ -14,8 +14,10 @@ Ajustado al plan de recuperación: 6 mejoras y ninguna página nueva. Regente de
 |---|---|---|
 | 1 | `/articulos/como-consultar-registro-sanitario-invima` | Publicado el 1-dic (1.888 palabras, 3 capturas del portal, revisión de Karla del 1-dic) |
 | 2 | `/articulos/buscapina-para-que-sirve` | Publicado el 3-dic con la revisión de Karla: 1.856 palabras, 100 % de sus keywords; corrige «Compositum con metamizol» (el CUM dice paracetamol) y actualiza dipirona y la monografía con la ficha AEMPS de octubre de 2026 |
-| 3 | `/articulos/cefalexina-para-que-sirve` | Pendiente: pasa el control de calidad y sigue en posición ~50; comparar con la SERP |
-| 4 | `/articulos/diclofenaco-para-que-sirve` | Pendiente |
+| 3 | `/articulos/cefalexina-para-que-sirve` | Publicado el 7-dic con la revisión de Karla: 2.034 palabras, las 7 keywords; el problema no era la longitud sino la plantilla duplicada (párrafos repetidos, dos «Cómo actúa», dos «Colombia», respuesta rota). Suma garganta (CDC 2025), gripe, cada cuánto (etiqueta FDA oct-2026) y alergia por tipo de reacción |
+| 4 | `/articulos/diclofenaco-para-que-sirve` | Publicado el 7-dic con la revisión de Karla: 2.283 palabras; «crema» = gel en el CUM (19 tópicos, ninguno crema); pastillas vigentes todas sódicas; dolor de muela con Cochrane 2015 (el sódico tiene eficacia limitada en dolor agudo) |
+
+**Lote 1 completo (6 de 6).** Siguiente: medir antes de abrir el lote 2.
 | 5 | `/articulos/funciones-auxiliar-de-farmacia` | Publicado el 3-dic con la revisión de Karla: 1.800 palabras, 99 % de las keywords de auxiliar y empleo (grupos #43, #7 y #4); corrige que el dispensador pueda recomendar medicamentos (Decreto 2200, art. 20) |
 | 6 | `/articulos/amoxicilina-para-que-sirve` | Publicado el 6-dic con la revisión de Karla: 2.176 palabras, las 19 keywords de su grupo; quita la plantilla (respuesta rota, errores genéricos, enlace a sí misma) y suma amigdalitis (CDC 2025), presentaciones del CUM y mononucleosis |
 
@@ -27,6 +29,8 @@ Ajustado al plan de recuperación: 6 mejoras y ninguna página nueva. Regente de
 | 2026-12-03 | 1 | `/articulos/buscapina-para-que-sirve` | mejorar y corregir (con dipirona y `/vademecum/butilescopolamina`) | d2ba18c | buscapina para desinflamar, componentes de la buscapina, buscapina compuesta que contiene (14 keywords, 4.000 búsquedas/mes) | 18-80 (CSV del 29-nov); 23,2 el 14-21-nov (GSC) | | |
 | 2026-12-03 | 1 | `/articulos/funciones-auxiliar-de-farmacia` | mejorar (absorbe «auxiliar de farmacia» y empleo) | «Artículos lote 1: auxiliar de farmacia» (ver `git log`) | auxiliar de farmacia, funciones del auxiliar de farmacia, empleo y vacantes (58 keywords, 23.230 búsquedas/mes) | 86-97 (CSV del 29-nov, «auxiliar de servicios farmacéuticos»); 10,0 el 14-21-nov (GSC) | | |
 | 2026-12-06 | 1 | `/articulos/amoxicilina-para-que-sirve` | mejorar (reescrita a mano) | c796a6a | amoxicilina para amigdalitis, amoxicilina tabletas, contraindicaciones de la amoxicilina, como se toma la amoxicilina (19 keywords, 6.820 búsquedas/mes) | 49-103, casi todas 60-71 (CSV del 29-nov) | | |
+| 2026-12-07 | 1 | `/articulos/diclofenaco-para-que-sirve` | mejorar (reescrita a mano) | 50a02f9 | diclofenaco crema para que sirve, diclofenaco gel 1 para que sirve, diclofenaco pastillas para que sirve, diclofenaco sirve para el dolor de muela (5 keywords, 1.600 búsquedas/mes) | 69-81 (CSV del 29-nov) | | |
+| 2026-12-07 | 1 | `/articulos/cefalexina-para-que-sirve` | mejorar (sin plantilla duplicada) | 50a02f9 | cefalexina para que sirve, cefalexina para la garganta, cefalexina sirve para la gripe (7 keywords, 42.100 búsquedas/mes) | 43-79; la principal en 61 (CSV del 29-nov) | | |
 
 Publicación del 1-dic (push a las 01:05 UTC del 2-dic): en vivo con el texto nuevo; IndexNow HTTP 200; indexación pedida en Search Console; medir el 15-dic y el 29-dic.
 
@@ -35,3 +39,5 @@ Publicación del 3-dic (d2ba18c): buscapina, dipirona y la monografía verificad
 **Trampa de Cloudflare:** las imágenes nuevas se pidieron mientras el despliegue cambiaba de contenedor y Cloudflare guardó el 404 unos minutos (el origen sí las servía: con `?v=…` daban 200). No pidas imágenes nuevas hasta confirmar que el despliegue terminó (`ssh edvanta status` en «finished» y `started_at` de `/api/health` posterior al push).
 
 Publicación del 6-dic (c796a6a, push a las 02:32 UTC del 7-dic): en vivo con el texto nuevo a los 140 s, `index,follow`; IndexNow HTTP 200; en la cola de indexación diaria de Search Console. Medir el 20-dic y el 3-ene.
+
+Publicación del 7-dic (50a02f9): diclofenaco y cefalexina en vivo a los 120 s, `index,follow`, títulos nuevos; IndexNow HTTP 200 (2 URL); al inicio de la cola de indexación diaria. Medir el 21-dic y el 4-ene. Cefalexina es la de más potencial del lote (40.500 búsquedas/mes en la principal).
