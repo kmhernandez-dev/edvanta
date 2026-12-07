@@ -590,6 +590,19 @@ const REVISADOS_POR_KARLA_2026_12_03 = [
   'dipirona-para-que-sirve',
 ];
 
+/**
+ * 6 de diciembre de 2026: Karla aprobó por escrito publicar amoxicilina
+ * reescrita («Sí, publícala») después de ver las afirmaciones con su fuente:
+ * ficha técnica de Clamoxyl (AEMPS, revisión de diciembre de 2024), guía de
+ * faringitis estreptocócica de los CDC (18-nov-2025) y presentaciones del CUM
+ * (ATC J01CA04, 72 registros vigentes).
+ */
+const KARLA_2026_12_06 = { ...KARLA_2026_11_09, reviewedAt: '2026-12-06' };
+
+const REVISADOS_POR_KARLA_2026_12_06 = [
+  'amoxicilina-para-que-sirve',
+];
+
 export const REVISION_CLINICA = Object.fromEntries([
   ...REVISADOS_POR_KARLA_2026_11_09.map((slug) => [slug, KARLA_2026_11_09]),
   ...REVISADOS_POR_KARLA_2026_11_12.map((slug) => [slug, KARLA_2026_11_12]),
@@ -602,6 +615,7 @@ export const REVISION_CLINICA = Object.fromEntries([
   ...GUIAS_REVISADAS_POR_KARLA_2026_11_22.map((slug) => [slug, KARLA_REVISORA_2026_11_22]),
   ...REVISADOS_POR_KARLA_2026_12_01.map((slug) => [slug, KARLA_2026_12_01]),
   ...REVISADOS_POR_KARLA_2026_12_03.map((slug) => [slug, KARLA_2026_12_03]),
+  ...REVISADOS_POR_KARLA_2026_12_06.map((slug) => [slug, KARLA_2026_12_06]),
 ]);
 
 /**
