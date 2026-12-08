@@ -11,8 +11,6 @@ El celecoxib es un antiinflamatorio del grupo de los coxibs que sirve para alivi
 
 El celecoxib es un inhibidor selectivo de la COX-2 indicado en adultos para el alivio sintomático de la artrosis, la artritis reumatoide y la espondilitis anquilosante. En el ensayo PRECISION, a dosis moderadas, no fue inferior al ibuprofeno ni al naproxeno en seguridad cardiovascular y produjo menos eventos digestivos. Está contraindicado en la alergia a sulfamidas, la cardiopatía isquémica y la insuficiencia cardiaca, y tiene interacciones por CYP2C9 y CYP2D6. La atención farmacéutica se centra en la selección del paciente, la dosis más baja y la revisión de interacciones.
 
-Pertenece al grupo farmacológico de Inhibidor selectivo de la COX-2 (coxib).
-
 ## ¿Para qué sirve el celecoxib?
 
 Según su ficha técnica, está indicado en adultos para el alivio de los síntomas de:
@@ -125,14 +123,6 @@ El metaanálisis CNT mostró que los coxibs aumentan los eventos vasculares mayo
 - Colombia: el CUM del INVIMA registra 13 registros sanitarios vigentes con celecoxib (código ATC M01AH01), consulta del 16-nov-2026.
 - Unión Europea: autorizado en adultos para artrosis, artritis reumatoide y espondilitis anquilosante.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
@@ -161,22 +151,9 @@ No es su indicación. Para dolores ocasionales, pregunta por opciones como el [a
 
 Es la presentación más registrada en Colombia  y la dosis de inicio habitual para la artrosis, la artritis reumatoide y la espondilitis anquilosante: 200 mg al día en una o dos tomas, con un máximo de 400 mg al día.
 
-### ¿Cuánto tarda en hacer efecto Celecoxib?
-
-2 a 3 horas; unas 4 horas con alimentos  Su efecto se mantiene mientras el medicamento permanece en el cuerpo; la semivida es de 8 a 12 horas. La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Celecoxib en el embarazo?
-
-- Embarazo: contraindicado, también en mujeres que puedan quedar embarazadas sin anticoncepción eficaz; en el segundo y tercer trimestre puede producir cierre prematuro del ductus arterioso y disfunción renal fetal. - Lactancia: pasa en muy baja proporción, pero quienes lo toman no deben amamantar.
-
-### ¿Qué efectos secundarios de Celecoxib son graves?
-
-Frecuentes: infecciones respiratorias altas, sinusitis, faringitis, infección urinaria, insomnio, mareo, cefalea, hipertensión, dispepsia, dolor abdominal, diarrea, náuseas, erupción, edema periférico y retención de líquidos. - La ficha técnica incluye el infarto de miocardio entre las reacciones frecuentes de los ensayos. - Graves: hemorragia y perforación digestiva, hepatitis e insuficiencia hepática, insuficiencia renal aguda, insuficiencia cardiaca, anafilaxia, síndrome de Stevens-Johnson, necrólisis epidérmica tóxica y DRESS.
-
 ## Artículos relacionados
 
 - [Monografía de Celecoxib en el vademécum](/vademecum/celecoxib)
-- [Celecoxib: para qué sirve](/articulos/celecoxib-para-que-sirve)
 - [Ibuprofeno: para qué sirve](/articulos/ibuprofeno-para-que-sirve)
 - [Naproxeno: para qué sirve](/articulos/naproxeno-para-que-sirve)
 - [Medicamentos para el dolor y la inflamación](/vademecum/medicamentos-para-el-dolor-y-la-inflamacion)

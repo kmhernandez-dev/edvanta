@@ -2,8 +2,6 @@
 
 La furosemida es un diurético de asa: bloquea el cotransportador Na+K+2Cl− de la rama ascendente del asa de Henle y produce una diuresis rápida y corta, de unas 3 a 6 horas tras una dosis oral. Su ficha técnica la indica en los edemas por insuficiencia cardiaca, cirrosis (ascitis) y enfermedad renal, los edemas por quemaduras y la hipertensión leve a moderada. Se usa la dosis más baja que logre el efecto: en adultos, medio a dos comprimidos de 40 mg al día al inicio y medio a uno de mantenimiento, con el estómago vacío. Sus riesgos son los de quitar líquido y electrolitos de más: hipopotasemia, hiponatremia, deshidratación y caída de la presión, sobre todo en mayores.
 
-Pertenece al grupo farmacológico de Diurético de asa.
-
 ## ¿Para qué sirve la furosemida?
 
 La furosemida es un diurético potente. Según su ficha técnica, se usa para tratar la hinchazón (edema) causada por la insuficiencia cardíaca, la cirrosis o algunas enfermedades del riñón, y también en algunos casos de presión arterial alta. En la insuficiencia cardíaca su función principal es eliminar el exceso de líquido que causa ahogo e hinchazón. Alivia los síntomas, pero no reemplaza a los medicamentos que protegen el corazón a largo plazo.
@@ -70,14 +68,6 @@ La ficha técnica pide la dosis más baja suficiente para el efecto deseado y su
 - Colombia: 10 registros sanitarios vigentes con el código ATC C03CA01; consulta del 16-nov-2026.
 - España: autorizada como Seguril 40 mg comprimidos e inyectable.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
@@ -105,23 +95,6 @@ Sí, si están formuladas juntas y con controles de potasio y función renal. No
 ### ¿Necesito suplementos de potasio?
 
 Solo si el médico los indica después de revisar tus exámenes. No uses suplementos de potasio ni sales que lo contengan por tu cuenta, porque puedes subir demasiado el potasio, especialmente si también tomas espironolactona.
-
-### ¿Cuánto tarda en hacer efecto Furosemida?
-
-1 a 1,5 horas con comprimidos  La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Furosemida en el embarazo?
-
-- Embarazo: atraviesa la placenta; solo por razones médicas y con control del crecimiento fetal. - Lactancia: pasa a la leche y puede inhibirla; no amamantar durante el tratamiento.
-
-### ¿Qué efectos secundarios de Furosemida son graves?
-
-## Artículos relacionados
-
-- [Monografía de Furosemida en el vademécum](/vademecum/furosemida)
-- [Furosemida: para qué sirve](/articulos/furosemida-para-que-sirve)
-- [Espironolactona: farmacología](/vademecum/espironolactona)
-- [Medicamentos para la hipertensión arterial](/vademecum/medicamentos-para-la-hipertension-arterial)
 
 ## Fuentes
 

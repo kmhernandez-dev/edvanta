@@ -11,8 +11,6 @@ El trimetoprim con sulfametoxazol (cotrimoxazol, conocido por marcas como Bactri
 
 El cotrimoxazol combina sulfametoxazol y trimetoprim en proporción 5:1. Está indicado en la neumonía por Pneumocystis y la toxoplasmosis, y es una alternativa en infecciones urinarias, respiratorias y diarreas cuando el antibiótico de primera línea no es apropiado. Su perfil de interacciones y la hiperpotasemia exigen revisar toda la farmacoterapia.
 
-Pertenece al grupo farmacológico de Sulfonamida con inhibidor de la dihidrofolato reductasa.
-
 ## ¿Para qué sirve el trimetoprim/sulfametoxazol?
 
 Según su ficha técnica, se usa en adultos y niños desde las 6 semanas para:
@@ -112,14 +110,6 @@ La ficha técnica separa con claridad las indicaciones sin restricción (Pneumoc
 
 Colombia: 31 registros sanitarios vigentes con trimetoprim, en tabletas de 80/400 y 160/800 mg, suspensión oral y solución inyectable. En Estados Unidos se comercializa como Bactrim.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
@@ -148,18 +138,9 @@ Porque la hiperpotasemia es un efecto muy frecuente, sobre todo en personas mayo
 
 Es mejor con algún alimento o bebida, para reducir las náuseas y otras molestias digestivas.
 
-### ¿Se puede usar Trimetoprim/sulfametoxazol en el embarazo?
-
-Evitarlo en el embarazo salvo que el beneficio supere el riesgo, por su efecto antifolato; si se usa, considerar suplemento de folato en dosis altas. Al final del embarazo puede precipitar hiperbilirrubinemia neonatal. Evitarlo en la lactancia si el niño es prematuro, tiene hiperbilirrubinemia o deficiencia de glucosa-6-fosfato deshidrogenasa.
-
-### ¿Qué efectos secundarios de Trimetoprim/sulfametoxazol son graves?
-
-- Muy frecuente: hiperpotasemia. - Frecuentes: candidiasis, cefalea, náuseas, diarrea y erupciones cutáneas. - Raras o muy raras: DRESS, alteraciones hematológicas (incluida anemia megaloblástica), meningitis aséptica, hipoglucemia e hiponatremia.
-
 ## Artículos relacionados
 
 - [Monografía de Trimetoprim/sulfametoxazol en el vademécum](/vademecum/trimetoprim-sulfametoxazol)
-- [Trimetoprim sulfametoxazol para qué sirve (para pacientes)](/articulos/trimetoprim-sulfametoxazol-para-que-sirve)
 
 ## Fuentes
 

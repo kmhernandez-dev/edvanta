@@ -11,8 +11,6 @@ La penicilina benzatínica es una penicilina de acción prolongada que se admini
 
 La penicilina benzatínica es una sal de depósito de penicilina G que se administra por vía intramuscular. Mantiene concentraciones durante días o semanas y es el tratamiento de elección para la sífilis y la profilaxis de la fiebre reumática. Sus riesgos principales son la anafilaxia, la reacción de Jarisch-Herxheimer y las reacciones locales. La atención farmacéutica incluye verificar la alergia, la vía, la dosis, la adherencia a la profilaxis y la educación sobre la sífilis y sus parejas.
 
-Pertenece al grupo farmacológico de Penicilina natural de depósito.
-
 ## ¿Para qué sirve la penicilina benzatínica?
 
 Está indicada en:
@@ -132,14 +130,6 @@ La adherencia a la profilaxis es un determinante mayor de la eficacia; la atenci
 - Estados Unidos: la FDA mantiene la etiqueta de Bicillin L-A.
 - Es un medicamento de uso institucional y requiere personal entrenado.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
@@ -168,22 +158,9 @@ Depende de la dosis y de la indicación. En la profilaxis de fiebre reumática s
 
 Puede ser parte de la reacción de Jarisch-Herxheimer en el tratamiento de la sífilis. Si la fiebre es alta, hay dificultad para respirar o una erupción grave, busca atención urgente.
 
-### ¿Cuánto tarda en hacer efecto Penicilina benzatínica?
-
-A las 12 a 24 horas de la inyección  Su efecto se mantiene mientras el medicamento permanece en el cuerpo; la semivida es de la sal de depósito mantiene niveles detectables durante 2 a 4 semanas. La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Penicilina benzatínica en el embarazo?
-
-- Embarazo: es el tratamiento de elección para la sífilis y previene la sífilis congénita. - Lactancia: pasa en pequeñas cantidades y se considera compatible; vigilar diarrea o candidiasis en el bebé. - Fertilidad: no se han descrito efectos adversos.
-
-### ¿Qué efectos secundarios de Penicilina benzatínica son graves?
-
-Las más frecuentes son dolor, inflamación y endurecimiento en el sitio de la inyección. - Frecuentes: dolor local, fiebre, malestar y cefalea. - Poco frecuentes: urticaria, rash y reacción de Jarisch-Herxheimer. - Raras: anafilaxia, reacción de Hoigné, convulsiones, neuropatía y reacciones cutáneas graves.
-
 ## Artículos relacionados
 
 - [Monografía de Penicilina benzatínica en el vademécum](/vademecum/penicilina-benzatinica)
-- [Penicilina benzatínica: para qué sirve](/articulos/penicilina-benzatinica-para-que-sirve)
 - [Penicilinas: tipos y usos](/articulos/penicilinas-tipos-y-usos)
 - [Betalactámicos: clasificación](/articulos/betalactamicos-clasificacion)
 

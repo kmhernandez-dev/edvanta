@@ -172,14 +172,6 @@ La hidroclorotiazida no tiene un ensayo pivotal propio con desenlaces cardiovasc
 - Unión Europea: la hidroclorotiazida está autorizada para las indicaciones descritas.
 - Estados Unidos: la FDA tiene etiquetas vigentes de hidroclorotiazida y de sus combinaciones; las indicaciones pueden variar.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
@@ -212,22 +204,9 @@ Sí, puede subirlo y desencadenar ataques de gota en algunas personas. Si tienes
 
 Según la ficha técnica consultada, no: está contraindicada en el embarazo. Si la tomas y quedas en embarazo, consulta pronto a tu médico para cambiar el tratamiento, sin suspenderla por tu cuenta.
 
-### ¿Cuánto tarda en hacer efecto Hidroclorotiazida?
-
-De 1 a 5 horas  Su efecto se mantiene mientras el medicamento permanece en el cuerpo; la semivida es de muy variable, de 5 a 25 horas; aumenta en insuficiencia renal. La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Hidroclorotiazida en el embarazo?
-
-- Embarazo: la hipertensión durante el embarazo es una contraindicación. Las tiazidas pueden reducir la perfusión placentaria y se han asociado con ictericia y trombocitopenia en el recién nacido; no se usan para tratar la preeclampsia. - Lactancia: la hidroclorotiazida pasa a la leche y puede inhibir la lactancia; se debe evitar en madres lactantes.
-
-### ¿Qué efectos secundarios de Hidroclorotiazida son graves?
-
-Las reacciones más frecuentes son hipopotasemia, aumento de lípidos, hiponatremia, hipomagnesemia, hiperuricemia, urticaria, erupción, disminución del apetito, náuseas leves, vómitos, hipotensión ortostática e impotencia. - Raras: trombocitopenia, cefalea, mareo, trastornos del sueño, depresión, parestesia, insuficiencia visual, fotosensibilidad, malestar abdominal, estreñimiento, diarrea, colestasis, ictericia, arritmias, hipercalcemia, hiperglucemia, glucosuria y empeoramiento del control diabético. - Muy raras: leucopenia, agranulocitosis, anemia hemolítica, reacciones de…
-
 ## Artículos relacionados
 
 - [Monografía de Hidroclorotiazida en el vademécum](/vademecum/hidroclorotiazida)
-- [Hidroclorotiazida: para qué sirve y efectos secundarios](/articulos/hidroclorotiazida-para-que-sirve)
 - [Medicamentos para la presión alta](/articulos/medicamentos-para-la-presion-alta)
 - [Guías de hipertensión 2024 y 2025: qué cambia para el QF](/articulos/guias-de-hipertension-2024-2025-que-cambia)
 

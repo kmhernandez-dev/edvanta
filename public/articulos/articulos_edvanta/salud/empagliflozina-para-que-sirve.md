@@ -2,8 +2,6 @@
 
 La empagliflozina es un inhibidor selectivo del SGLT2 que reduce la glucosa al aumentar su excreción urinaria. Además del control glucémico, tiene evidencia de reducción de eventos cardiovasculares, hospitalización por insuficiencia cardíaca y progresión de la enfermedad renal. Sus riesgos más importantes son la hipovolemia, las infecciones genitales, la cetoacidosis normoglucémica y la fascitis necrosante perineal.
 
-Pertenece al grupo farmacológico de Inhibidor selectivo del cotransportador de sodio-glucosa tipo 2 (SGLT2).
-
 ## ¿Para qué sirve la empagliflozina?
 
 La empagliflozina es un inhibidor del cotransportador de sodio-glucosa tipo 2 (SGLT2). Se usa en diabetes tipo 2, insuficiencia cardíaca y enfermedad renal crónica. Reduce la glucosa al aumentar su eliminación por la orina y tiene beneficios cardiovasculares y renales que van más allá de la glucosa.
@@ -113,14 +111,6 @@ Estos resultados no significan que la empagliflozina sustituya a otros tratamien
 - Unión Europea: Jardiance está autorizado para diabetes tipo 2, insuficiencia cardíaca crónica sintomática y enfermedad renal crónica.
 - Estados Unidos: la FDA tiene etiquetas vigentes para diabetes tipo 2, insuficiencia cardíaca y enfermedad renal crónica; las indicaciones pueden variar.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 - Náuseas, vómito, dolor abdominal o dificultad para respirar.
@@ -154,22 +144,9 @@ Es rara, pero puede aparecer con glucosa no muy alta. Síntomas digestivos, sed 
 
 Produce una pérdida modesta; no es un tratamiento para obesidad por sí sola.
 
-### ¿Cuánto tarda en hacer efecto Empagliflozina?
-
-Alrededor de 1,5 horas después de la dosis  Su efecto se mantiene mientras el medicamento permanece en el cuerpo; la semivida es de aproximadamente 12,4 horas. La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Empagliflozina en el embarazo?
-
-- Embarazo: no hay datos en humanos. Los estudios en animales muestran efectos adversos en el desarrollo posnatal; como medida de precaución, se prefiere evitar su uso durante el embarazo. - Lactancia: se desconoce si pasa a la leche humana; en animales se excreta en la leche y no se puede excluir el riesgo en el lactante. No debe usarse durante la lactancia. - Fertilidad: los estudios en animales no sugieren efectos perjudiciales directos; no hay estudios en humanos.
-
-### ¿Qué efectos secundarios de Empagliflozina son graves?
-
-Las reacciones más frecuentes son las infecciones genitales por hongos, el aumento de la micción y, cuando se combina con sulfonilureas o insulina, la hipoglucemia. - Frecuentes: moniliasis vaginal, vulvovaginitis, balanitis y otras infecciones genitales; infección del tracto urinario; hipoglucemia en combinación con sulfonilurea o insulina; aumento de la micción; disuria; sed; estreñimiento; prurito; exantema; urticaria; aumento de lípidos, creatinina y hematocrito. - Poco frecuentes: hipovolemia, disuria y otras reacciones urinarias. - Raras: fascitis necrosante del perineo (gangrena de…
-
 ## Artículos relacionados
 
 - [Monografía de Empagliflozina en el vademécum](/vademecum/empagliflozina)
-- [Empagliflozina: para qué sirve y efectos secundarios](/articulos/empagliflozina-para-que-sirve)
 - [Diabetes tipo 2: tratamiento y seguimiento](/articulos/diabetes-tipo-2-tratamiento)
 - [Medicamentos para la diabetes tipo 2: preguntas frecuentes](/articulos/medicamentos-diabetes-tipo-2-preguntas-frecuentes)
 - [Cursos de diabetes para profesionales de la salud](/articulos/cursos-de-diabetes-para-profesionales-de-la-salud)

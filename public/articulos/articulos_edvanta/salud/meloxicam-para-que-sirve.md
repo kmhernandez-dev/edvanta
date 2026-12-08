@@ -11,8 +11,6 @@ El meloxicam es un antiinflamatorio no esteroideo (AINE) que sirve para aliviar 
 
 El meloxicam es un antiinflamatorio no esteroideo de la familia de los oxicam con una semivida larga que permite una sola toma al día. Está indicado en las crisis agudas de artrosis y en el tratamiento a largo plazo de la artritis reumatoide y la espondilitis anquilosante. Sus riesgos son los de todo AINE: hemorragia y úlcera digestiva, retención de líquidos, deterioro de la función renal y eventos trombóticos. La atención farmacéutica se centra en no sumar AINE, proteger al paciente de riesgo y vigilar presión arterial y función renal.
 
-Pertenece al grupo farmacológico de AINE de la familia de los oxicam.
-
 ## ¿Para qué sirve el meloxicam?
 
 Según su ficha técnica, el meloxicam está indicado en adultos y mayores de 16 años para:
@@ -132,14 +130,6 @@ Su ventaja práctica es la toma única diaria; su límite es la dosis máxima de
 - Colombia: el CUM del INVIMA registra 60 registros sanitarios vigentes con meloxicam (código ATC M01AC06), sobre todo tabletas, y también solución inyectable y gel tópico. Consulta del 16-nov-2026.
 - Unión Europea: autorizado en adultos y mayores de 16 años para artrosis, artritis reumatoide y espondilitis anquilosante.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
@@ -188,22 +178,9 @@ No son sus indicaciones aprobadas. Para un dolor ocasional, pregunta por opcione
 
 Sí. En Colombia hay productos que combinan el meloxicam con otros principios activos, entre ellos uno con esomeprazol, un protector del estómago. El protector reduce la irritación del estómago, pero no quita los riesgos del meloxicam para el riñón, la presión y el corazón.
 
-### ¿Cuánto tarda en hacer efecto Meloxicam?
-
-5 a 6 horas con comprimidos  Su efecto se mantiene mientras el medicamento permanece en el cuerpo; la semivida es de 13 a 25 horas. La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Meloxicam en el embarazo?
-
-- Primer y segundo trimestre: no usar salvo que sea claramente necesario, con la dosis más baja y el menor tiempo. - Tercer trimestre: contraindicado por riesgo de cierre del ductus arterioso, hipertensión pulmonar y disfunción renal fetal, y de prolongación del parto. - Lactancia: no se recomienda.
-
-### ¿Qué efectos secundarios de Meloxicam son graves?
-
-Las más frecuentes son digestivas (dispepsia, náuseas, vómito, dolor abdominal, estreñimiento, flatulencia, diarrea) y la cefalea. - Poco frecuentes: hemorragia digestiva oculta o visible, anemia y angioedema. - Raras o muy raras: úlcera y perforación digestiva, asma en alérgicos a la aspirina, leucopenia, trombocitopenia, hepatitis, insuficiencia renal aguda, síndrome de Stevens-Johnson y necrólisis epidérmica tóxica. - En un metaanálisis de ensayos con AINE, todos aumentaron las complicaciones digestivas altas; el riesgo depende del fármaco y de la dosis.
-
 ## Artículos relacionados
 
 - [Monografía de Meloxicam en el vademécum](/vademecum/meloxicam)
-- [Meloxicam: para qué sirve](/articulos/meloxicam-para-que-sirve)
 - [Diclofenaco: para qué sirve](/articulos/diclofenaco-para-que-sirve)
 - [Medicamentos para el dolor y la inflamación](/vademecum/medicamentos-para-el-dolor-y-la-inflamacion)
 - [Curso gratis: Farmacología del Sistema Nervioso Central](/curso-de-farmacologia-del-sistema-nervioso-central)

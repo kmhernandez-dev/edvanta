@@ -11,8 +11,6 @@ El etoricoxib es un antiinflamatorio del grupo de los coxibs (inhibidores select
 
 El etoricoxib es un inhibidor selectivo de la COX-2 de una sola toma al día. Se usa en artrosis, artritis reumatoide, espondilitis anquilosante, gota aguda y dolor tras cirugía dental, cada indicación con su dosis máxima y, en el dolor agudo, con una duración limitada. Produce menos eventos digestivos altos que el diclofenaco, pero comparte el riesgo trombótico de los coxibs y puede subir la presión arterial. La atención farmacéutica se centra en la dosis por indicación, la presión arterial y el riesgo cardiovascular.
 
-Pertenece al grupo farmacológico de Inhibidor selectivo de la COX-2 (coxib).
-
 ## ¿Para qué sirve el etoricoxib?
 
 Según su ficha técnica, se usa en adultos y mayores de 16 años para:
@@ -130,14 +128,6 @@ El metaanálisis CNT mostró que los coxibs como clase aumentan los eventos vasc
 - Colombia: el CUM del INVIMA registra 56 registros sanitarios vigentes con etoricoxib (código ATC M01AH05), consulta del 16-nov-2026.
 - Unión Europea: autorizado en adultos y mayores de 16 años para las indicaciones descritas, con dosis máximas por indicación.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
@@ -186,22 +176,9 @@ Puede producir mareo y dolor de cabeza, que están entre sus efectos frecuentes.
 
 Sí. Es un antiinflamatorio no esteroideo del grupo de los coxibs, que bloquean de forma selectiva la COX-2.
 
-### ¿Cuánto tarda en hacer efecto Etoricoxib?
-
-Alrededor de 1 hora en ayunas  Su efecto se mantiene mientras el medicamento permanece en el cuerpo; la semivida es de unas 22 horas. La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Etoricoxib en el embarazo?
-
-- Embarazo: contraindicado; si ocurre un embarazo durante el tratamiento, se suspende. - Lactancia: no se recomienda; se desconoce si pasa a la leche humana.
-
-### ¿Qué efectos secundarios de Etoricoxib son graves?
-
-Frecuentes: edema y retención de líquidos, mareo, cefalea, hipertensión, palpitaciones, dispepsia, dolor abdominal, diarrea, náuseas, elevación de transaminasas y osteítis alveolar tras extracciones dentales. - Raras o tras la comercialización: infarto de miocardio, accidente cerebrovascular, insuficiencia cardiaca, crisis hipertensiva. - Úlcera, perforación y sangrado digestivo; hepatitis e insuficiencia hepática; fallo renal. - Angioedema, anafilaxia, síndrome de Stevens-Johnson y necrólisis epidérmica tóxica.
-
 ## Artículos relacionados
 
 - [Monografía de Etoricoxib en el vademécum](/vademecum/etoricoxib)
-- [Etoricoxib: para qué sirve](/articulos/etoricoxib-para-que-sirve)
 - [Celecoxib: farmacología](/vademecum/celecoxib)
 - [Medicamentos para el dolor y la inflamación](/vademecum/medicamentos-para-el-dolor-y-la-inflamacion)
 - [Curso gratis: Farmacología del Sistema Nervioso Central](/curso-de-farmacologia-del-sistema-nervioso-central)

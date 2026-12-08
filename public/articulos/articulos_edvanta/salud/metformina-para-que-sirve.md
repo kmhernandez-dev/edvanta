@@ -4,8 +4,6 @@
 
 La metformina es la biguanida de referencia para la diabetes tipo 2, especialmente en personas con sobrepeso. Reduce la producción hepática de glucosa y mejora la sensibilidad a la insulina sin estimular su secreción, por lo que no produce hipoglucemia por sí sola. Sus principales retos son la tolerancia gastrointestinal, la función renal, el déficit de vitamina B12 y la rara pero grave acidosis láctica.
 
-Pertenece al grupo farmacológico de Biguanida.
-
 ## ¿Para qué sirve la metformina?
 
 La metformina sirve para tratar la diabetes tipo 2, sobre todo en personas con sobrepeso, cuando la alimentación y el ejercicio no son suficientes para controlar el azúcar en la sangre. Puede usarse sola o junto con otros medicamentos para la diabetes o con insulina. En niños desde los 10 años también puede usarse, siempre con indicación médica.
@@ -154,14 +152,6 @@ El beneficio se observó en el grupo con sobrepeso tratado como primera línea; 
 - Unión Europea: la metformina está autorizada para las indicaciones descritas en la ficha técnica.
 - Estados Unidos: la FDA tiene etiquetas vigentes de metformina y de sus combinaciones; las indicaciones pueden variar.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
@@ -190,22 +180,9 @@ No se considera que cause daño renal, pero no se usa en enfermedad renal grave 
 
 No es un medicamento indicado para bajar de peso. Su uso es para la diabetes tipo 2. Algunas personas pierden algo de peso, pero no debe usarse con fines estéticos ni sin fórmula médica.
 
-### ¿Cuánto tarda en hacer efecto Metformina?
-
-Aproximadamente 2,5 horas después de la dosis  Su efecto se mantiene mientras el medicamento permanece en el cuerpo; la semivida es de aproximadamente 6,5 horas. La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Metformina en el embarazo?
-
-- Embarazo: la información limitada no sugiere un aumento de malformaciones, pero se recomienda tratar la diabetes con insulina durante el embarazo para mantener la glucosa lo más cerca posible de la normalidad. - Lactancia: la metformina pasa a la leche materna; no se han observado efectos adversos en los lactantes, pero la información es limitada y no se recomienda la lactancia durante el tratamiento.
-
-### ¿Qué efectos secundarios de Metformina son graves?
-
-Las reacciones adversas más frecuentes son gastrointestinales y aparecen al inicio del tratamiento: náuseas, vómitos, diarrea, dolor abdominal y pérdida de apetito. Suelen mejorar con el tiempo, con tomas más frecuentes y con un aumento lento de la dosis. - Muy frecuentes: trastornos gastrointestinales como náuseas, vómitos, diarrea, dolor abdominal y pérdida de apetito. - Frecuentes: alteraciones del gusto. - Muy raras: acidosis láctica, reducción de la absorción de vitamina B12, alteración de las pruebas hepáticas o hepatitis, eritema, prurito y urticaria. La acidosis láctica es una…
-
 ## Artículos relacionados
 
 - [Monografía de Metformina en el vademécum](/vademecum/metformina)
-- [Metformina: para qué sirve y cómo se toma](/articulos/metformina-para-que-sirve)
 - [Diabetes tipo 2: tratamiento y seguimiento](/articulos/diabetes-tipo-2-tratamiento)
 - [Medicamentos para la diabetes tipo 2: preguntas frecuentes](/articulos/medicamentos-diabetes-tipo-2-preguntas-frecuentes)
 

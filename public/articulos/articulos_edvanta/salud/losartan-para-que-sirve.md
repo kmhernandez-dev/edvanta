@@ -153,14 +153,6 @@ Estos resultados no significan que el losartán sea superior a otros ARA-II o a 
 
 La disponibilidad de genéricos hace que el precio varíe; la equivalencia terapéutica entre presentaciones autorizadas es responsabilidad del regulador, no del mostrador.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
@@ -189,22 +181,9 @@ La tos es mucho menos frecuente con losartán que con enalapril y otros medicame
 
 No tomes una dosis doble. Consulta a tu médico o químico farmacéutico para saber cómo actuar según tu horario y tu tratamiento; ellos pueden indicarte si debes tomarla ese mismo día o esperar a la siguiente.
 
-### ¿Cuánto tarda en hacer efecto Losartán?
-
-Alrededor de 1 hora para el losartán y 3 a 4 horas para el metabolito  Su efecto se mantiene mientras el medicamento permanece en el cuerpo; la semivida es de unas 2 horas el losartán y 6 a 9 horas el metabolito activo. La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Losartán en el embarazo?
-
-- Embarazo: no se recomienda en el primer trimestre y está contraindicado en el segundo y tercero. La exposición fetal a los ARA-II en el segundo y tercer trimestre puede causar disminución de la función renal, oligohidramnios, retraso de la osificación del cráneo e hipotensión, insuficiencia renal e hiperpotasemia en el recién nacido. - Lactancia: no hay información suficiente; no se recomienda y se prefieren alternativas con mejor perfil de seguridad, sobre todo en recién nacidos o prematuros. Las pacientes que planean un embarazo deben cambiar a un antihipertensivo con perfil de…
-
-### ¿Qué efectos secundarios de Losartán son graves?
-
-En los ensayos clínicos, la reacción adversa más frecuente fue el mareo. Las frecuencias varían según la indicación y la población: - Frecuentes: mareo, hipotensión (especialmente en insuficiencia cardíaca o depleción de volumen), hiperpotasemia, alteración de la función renal, anemia, astenia y fatiga. - Poco frecuentes: somnolencia, cefalea, insomnio, palpitaciones, angina, disnea, dolor abdominal, estreñimiento, diarrea, náuseas, vómitos, urticaria, prurito, erupción, edema y malestar general. - Raras: angioedema, vasculitis, hepatitis, pancreatitis, trombocitopenia, síncope,…
-
 ## Artículos relacionados
 
 - [Monografía de Losartán en el vademécum](/vademecum/losartan)
-- [Losartán: para qué sirve, cómo se toma y efectos secundarios](/articulos/losartan-para-que-sirve)
 - [Medicamentos para la presión alta](/articulos/medicamentos-para-la-presion-alta)
 - [Guías de hipertensión 2024 y 2025: qué cambia para el QF](/articulos/guias-de-hipertension-2024-2025-que-cambia)
 

@@ -10,8 +10,6 @@ La atorvastatina es una estatina: un medicamento que baja el colesterol LDL («m
 
 La atorvastatina es una estatina de alta intensidad que reduce el colesterol LDL al inhibir la HMG-CoA reductasa y aumentar los receptores LDL hepÃ¡ticos. Tiene evidencia de reducciÃ³n de eventos cardiovasculares en prevenciÃ³n primaria y secundaria. Su manejo exige vigilar sÃ­ntomas musculares, funciÃ³n hepÃ¡tica, interacciones por CYP3A4 y adherencia a largo plazo.
 
-Pertenece al grupo farmacológico de Inhibidor de la HMG-CoA reductasa (estatina).
-
 ## ¿Para qué sirve la atorvastatina?
 
 - Bajar el colesterol LDL y los triglicéridos.
@@ -130,14 +128,6 @@ Estos ensayos, junto con el metaanÃ¡lisis de CTT, sostienen la idea de que â�
 - UniÃ³n Europea: la atorvastatina estÃ¡ autorizada para las indicaciones descritas.
 - Estados Unidos: la FDA tiene etiquetas vigentes de atorvastatina y de sus combinaciones.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
@@ -162,18 +152,9 @@ Sí. A diferencia de otras estatinas, su efecto no depende de tomarla en la noch
 
 Ambas son estatinas potentes. La elección depende de la meta de colesterol, la tolerancia y las interacciones.
 
-### ¿Se puede usar Atorvastatina en el embarazo?
-
-- Embarazo: contraindicada. El colesterol es esencial para el desarrollo fetal y la inhibiciÃ³n de la HMG-CoA reductasa puede afectarlo; suspender antes de la concepciÃ³n o al confirmar el embarazo. - Lactancia: contraindicada; se desconoce si pasa a la leche humana y podrÃ­a causar reacciones graves en el lactante. - Fertilidad: los estudios en animales no muestran efectos sobre la fertilidad.
-
-### ¿Qué efectos secundarios de Atorvastatina son graves?
-
-Las reacciones mÃ¡s frecuentes son mialgia, artralgia, diarrea, dispepsia, nÃ¡useas, estreÃ±imiento, cefalea y elevaciÃ³n de transaminasas. - Frecuentes: nasofaringitis, reacciones alÃ©rgicas, hiperglucemia, cefalea, dolor faringolarÃ­ngeo, epistaxis, estreÃ±imiento, flatulencia, dispepsia, nÃ¡useas, diarrea, mialgia, artralgia, espasmos musculares, dolor de espalda, fatiga y pruebas hepÃ¡ticas anormales. - Poco frecuentes: hipoglucemia, aumento de peso, pesadillas, insomnio, mareo, parestesia, disgeusia, visiÃ³n borrosa, acÃºfenos, vÃ³mitos, pancreatitis, hepatitis, urticaria, alopecia,…
-
 ## Artículos relacionados
 
 - [Monografía de Atorvastatina en el vademécum](/vademecum/atorvastatina)
-- [Atorvastatina: para quÃ© sirve](/articulos/atorvastatina-para-que-sirve)
 - [Dislipidemias: manejo farmacolÃ³gico](/articulos/dislipidemias-manejo-farmacologico)
 - [Alimentos para bajar el colesterol](/articulos/alimentos-para-bajar-el-colesterol)
 

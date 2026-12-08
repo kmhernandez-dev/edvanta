@@ -2,8 +2,6 @@
 
 La tirzepatida es un péptido de 39 aminoácidos que activa dos receptores de incretinas, el de GIP y el de GLP-1. Se aplica una vez a la semana y su dosis se escala cada 4 semanas, desde 2,5 mg hasta mantenimientos de 5, 10 o 15 mg. En SURMOUNT-1, con 15 mg, la pérdida media de peso fue del 20,9 % a las 72 semanas.
 
-Pertenece al grupo farmacológico de Agonista de los receptores de GIP y GLP-1.
-
 ## ¿Para qué sirve la tirzepatida?
 
 La tirzepatida es un agonista dual de los receptores GIP y GLP-1. Se usa en diabetes tipo 2 y en obesidad o sobrepeso con comorbilidades. Mejora la glucosa, reduce el apetito y produce pérdida de peso, pero no es un tratamiento de venta libre ni reemplaza la alimentación y la actividad física.
@@ -103,14 +101,6 @@ La única contraindicación es la hipersensibilidad al principio activo o a los 
 - Unión Europea: Mounjaro está autorizado para la diabetes tipo 2 y el control del peso.
 - Estados Unidos: la indicación de control del peso se comercializa como Zepbound.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 - Dolor abdominal intenso que irradia a la espalda.
@@ -145,22 +135,9 @@ Sí, en obesidad o sobrepeso con comorbilidades y con indicación médica. No es
 
 En roedores se observaron tumores de células C; en humanos no se ha confirmado una relación causal. Se evita en personas con antecedente de carcinoma medular o MEN2.
 
-### ¿Cuánto tarda en hacer efecto Tirzepatida?
-
-8 a 72 horas  Su efecto se mantiene mientras el medicamento permanece en el cuerpo; la semivida es de unos 5 días. La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Tirzepatida en el embarazo?
-
-- Se recomienda anticoncepción en mujeres en edad fértil. - No se recomienda en el embarazo: los estudios en animales mostraron toxicidad reproductiva. Se suspende si la paciente desea un embarazo o queda en embarazo, y al menos 1 mes antes de un embarazo planificado por su larga semivida. - Lactancia: tras una dosis única de 5 mg, la concentración en la leche fue de indetectable a muy baja; se desconoce si la menor ingesta materna cambia la composición de la leche.
-
-### ¿Qué efectos secundarios de Tirzepatida son graves?
-
-En 13 estudios de fase 3 con 8.522 adultos, las reacciones más frecuentes fueron gastrointestinales, en su mayoría leves o moderadas, más frecuentes durante el escalado y decrecientes con el tiempo. | Frecuencia | Reacciones adversas (ficha técnica de Mounjaro) | | --- | --- | | Muy frecuentes (≥1/10) | Náuseas, diarrea, vómitos, dolor abdominal y estreñimiento (en los ensayos de control del peso); hipoglucemia con sulfonilurea o insulina  | | Frecuentes (≥1/100 a <1/10) | Reacciones de hipersensibilidad, mareos, hipotensión, dispepsia, distensión abdominal, eructos, flatulencia,…
-
 ## Artículos relacionados
 
 - [Monografía de Tirzepatida en el vademécum](/vademecum/tirzepatida)
-- [Tirzepatida: para qué sirve y cómo se usa](/articulos/tirzepatida-para-que-sirve)
 - [Liraglutida, semaglutida y tirzepatida: comparación para el QF](/articulos/liraglutida-vs-semaglutida-vs-tirzepatida)
 - [Ozempic, Wegovy y Mounjaro en Colombia](/articulos/ozempic-wegovy-mounjaro-aprobados-colombia)
 

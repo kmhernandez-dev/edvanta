@@ -2,8 +2,6 @@
 
 El salbutamol es el broncodilatador de rescate más conocido. Es un agonista selectivo de los receptores beta-2 que relaja el músculo liso de los bronquios: actúa en 5 minutos y su efecto dura de 4 a 6 horas. Su ficha técnica lo indica como medicación de rescate en el asma leve, moderada o grave, y para prevenir el broncoespasmo por ejercicio o por exposición a un alérgeno. El dato que más importa en la farmacia está en sus advertencias: quien lo necesita más de dos veces por semana debe ser reevaluado, porque el aumento del uso indica que el asma no está controlada. La técnica de inhalación y la cámara espaciadora son la otra mitad del tratamiento.
 
-Pertenece al grupo farmacológico de Agonista beta-2 de acción corta.
-
 ## ¿Para qué sirve el salbutamol?
 
 El salbutamol es un broncodilatador de acción corta (SABA) que relaja el músculo de las vías respiratorias y alivia el broncoespasmo. Se usa como rescate en asma y EPOC, no como tratamiento de fondo del asma.
@@ -83,14 +81,6 @@ La técnica es parte del tratamiento. Un inhalador mal usado deposita menos medi
 
 La cámara espaciadora facilita la coordinación y reduce el depósito en la boca y la garganta. En crisis graves, sigue el plan de acción escrito y busca atención si no mejora.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 - El alivio dura poco o necesitas el inhalador más de lo habitual.
@@ -122,20 +112,6 @@ La dosis y la frecuencia dependen del plan de acción y de la gravedad. El uso f
 ### ¿Produce taquicardia?
 
 Sí, puede acelerar el corazón y producir temblor. Si es intenso o hay dolor torácico, consulta.
-
-### ¿Se puede usar Salbutamol en el embarazo?
-
-- Embarazo: solo si el beneficio para la madre supera el riesgo para el feto. - Lactancia: probablemente pasa a la leche; no se recomienda salvo que el beneficio supere el riesgo.
-
-### ¿Qué efectos secundarios de Salbutamol son graves?
-
-## Artículos relacionados
-
-- [Monografía de Salbutamol en el vademécum](/vademecum/salbutamol)
-- [Salbutamol: para qué sirve y cómo usarlo](/articulos/salbutamol-para-que-sirve)
-- [Montelukast: farmacología](/vademecum/montelukast)
-- [Prednisolona: farmacología](/vademecum/prednisolona)
-- [Alergia y vías respiratorias](/vademecum/alergia-y-vias-respiratorias)
 
 ## Fuentes
 

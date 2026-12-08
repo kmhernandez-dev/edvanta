@@ -11,8 +11,6 @@ El levofloxacino es un antibiótico de la familia de las fluoroquinolonas. Se us
 
 El levofloxacino es una fluoroquinolona usada en infecciones respiratorias, urinarias, prostáticas y de piel cuando otras opciones no son adecuadas. Su amplio espectro se compensa con efectos adversos que pueden ser graves e incapacitantes: tendinopatía, neuropatía periférica, prolongación del QT, disglucemia y aneurisma de aorta. La atención farmacéutica se centra en la indicación, el ajuste renal, la separación de cationes y la vigilancia de estos riesgos.
 
-Pertenece al grupo farmacológico de Fluoroquinolona.
-
 ## ¿Para qué sirve el levofloxacino?
 
 Según la ficha técnica, está indicado en adultos para:
@@ -152,14 +150,6 @@ En infecciones urinarias complicadas, la elección debe guiarse por el antibiogr
 - Unión Europea: el levofloxacino está autorizado con advertencias sobre reacciones incapacitantes.
 - Estados Unidos: la FDA mantiene alertas sobre tendinopatía, neuropatía y otros efectos graves.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
@@ -188,22 +178,9 @@ Evita el ejercicio intenso y las cargas sobre el tendón de Aquiles, especialmen
 
 No hay una interacción directa grave descrita, pero el alcohol puede empeorar el mareo y la deshidratación. Pregunta a tu médico.
 
-### ¿Cuánto tarda en hacer efecto Levofloxacino?
-
-1 a 2 horas  Su efecto se mantiene mientras el medicamento permanece en el cuerpo; la semivida es de 6 a 8 horas. La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Levofloxacino en el embarazo?
-
-- Embarazo: no se recomienda salvo que no exista alternativa y el beneficio supere el riesgo. - Lactancia: se excreta en la leche; evitar o suspender la lactancia durante el tratamiento. - Niños y adolescentes: reservado para indicaciones específicas y valoración especializada.
-
-### ¿Qué efectos secundarios de Levofloxacino son graves?
-
-Las más frecuentes son náuseas, diarrea, estreñimiento, dolor abdominal y cefalea. - Frecuentes: mareo, insomnio, alteración del gusto y rash. - Poco frecuentes: tendinitis, neuropatía, ansiedad, confusión, palpitaciones y alteraciones de la glucemia. - Raras: rotura de tendón, aneurisma de aorta, convulsiones, hepatitis, pancreatitis, Stevens-Johnson y colitis pseudomembranosa.
-
 ## Artículos relacionados
 
 - [Monografía de Levofloxacino en el vademécum](/vademecum/levofloxacino)
-- [Levofloxacino: para qué sirve](/articulos/levofloxacino-para-que-sirve)
 - [Quinolonas: mecanismo, espectro y seguridad](/articulos/quinolonas-antibioticos)
 - [Antibióticos de uso ambulatorio](/vademecum/antibioticos-de-uso-ambulatorio)
 

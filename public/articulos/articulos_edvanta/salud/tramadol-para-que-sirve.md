@@ -11,8 +11,6 @@ El tramadol es un analgésico opioide que sirve para tratar el dolor moderado a 
 
 El tramadol es un analgésico opioide de acción central indicado en el dolor moderado a intenso en adultos y mayores de 12 años. Su efecto depende en parte del metabolito O-desmetiltramadol, formado por el CYP2D6, por lo que la respuesta y la toxicidad varían entre personas. Sus riesgos principales son la tolerancia y la dependencia, la depresión respiratoria con otros depresores, las convulsiones y el síndrome serotoninérgico. La atención farmacéutica se centra en la combinación con otros fármacos del sistema nervioso central, la duración y el plan de suspensión.
 
-Pertenece al grupo farmacológico de Analgésico opioide de acción central.
-
 ## ¿Para qué sirve el tramadol?
 
 Según su ficha técnica, se usa para el tratamiento del dolor moderado a intenso en adultos y adolescentes a partir de 12 años. Se formula, por ejemplo, después de una cirugía o en dolores que no ceden con analgésicos comunes como el [acetaminofén](/articulos/acetaminofen-para-que-sirve).
@@ -132,14 +130,6 @@ Las advertencias actuales de la ficha técnica sobre dependencia, uso con benzod
 - Colombia: el CUM del INVIMA registra 61 registros sanitarios vigentes que contienen tramadol, en solución oral, solución inyectable, cápsulas y tabletas, incluidas las de liberación prolongada. Consulta del 16-nov-2026.
 - Unión Europea: autorizado para el dolor moderado a intenso en adultos y mayores de 12 años.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
@@ -164,22 +154,9 @@ Sí, es uno de sus efectos frecuentes. Evita manejar y no lo combines con alcoho
 
 Solo si tu médico lo sabe y lo indica, porque la combinación puede causar síndrome serotoninérgico.
 
-### ¿Cuánto tarda en hacer efecto Tramadol?
-
-Unas 2 horas tras 100 mg orales  Su efecto se mantiene mientras el medicamento permanece en el cuerpo; la semivida es de unas 6 horas. La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Tramadol en el embarazo?
-
-- Embarazo: atraviesa la placenta; no hay datos suficientes y no debe usarse. El uso crónico puede causar abstinencia neonatal. - Lactancia: pasa cerca del 0,1 % de la dosis materna; no usar o suspender la lactancia durante el tratamiento (no suele ser necesario tras una dosis única).
-
-### ¿Qué efectos secundarios de Tramadol son graves?
-
-Frecuentes: náuseas, mareo, cefalea, somnolencia, estreñimiento, sequedad de boca, vómito, sudoración y fatiga. - Graves: depresión respiratoria, convulsiones, síndrome serotoninérgico, anafilaxia, colapso cardiovascular, alucinaciones, confusión y delirio. - Con el uso prolongado: tolerancia, dependencia y abstinencia al suspender.
-
 ## Artículos relacionados
 
 - [Monografía de Tramadol en el vademécum](/vademecum/tramadol)
-- [Tramadol: para qué sirve](/articulos/tramadol-para-que-sirve)
 - [Sertralina: para qué sirve](/articulos/sertralina-para-que-sirve)
 - [Medicamentos para el dolor y la inflamación](/vademecum/medicamentos-para-el-dolor-y-la-inflamacion)
 - [Curso gratis: Farmacología del Sistema Nervioso Central](/curso-de-farmacologia-del-sistema-nervioso-central)

@@ -11,8 +11,6 @@ El ketorolaco es un antiinflamatorio no esteroideo (AINE) con un efecto analgés
 
 El ketorolaco es un AINE con un efecto analgésico potente, indicado a corto plazo en el dolor leve o moderado posoperatorio. Su ficha técnica es de las más restrictivas del grupo: duración máxima de 7 días, dosis oral máxima de 40 mg al día y una larga lista de contraindicaciones por riesgo de sangrado digestivo, renal y hemorrágico. No debe combinarse con otro AINE ni con anticoagulantes a dosis plenas. La atención farmacéutica se centra en respetar la duración, la dosis y las contraindicaciones.
 
-Pertenece al grupo farmacológico de AINE (inhibidor de la ciclooxigenasa).
-
 ## ¿Para qué sirve el ketorolaco?
 
 Según su ficha técnica, el ketorolaco en tabletas está indicado para el tratamiento a corto plazo del dolor leve o moderado después de una cirugía. En Colombia también existe en solución inyectable, que se aplica en servicios de salud.
@@ -112,14 +110,6 @@ Fuera del posoperatorio a corto plazo, su relación beneficio-riesgo es desfavor
 - Colombia: el CUM del INVIMA registra 8 registros sanitarios vigentes que contienen ketorolaco; con el código ATC M01AB15 predominan las soluciones inyectables. Consulta del 16-nov-2026.
 - España: autorizado en comprimidos de 10 mg para el dolor posoperatorio a corto plazo.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
@@ -152,22 +142,9 @@ Para el dolor después de una cirugía, aplicado por personal de salud. En Colom
 
 Sí. En Colombia hay registrada una tableta sublingual de ketorolaco, que se deja disolver debajo de la lengua. Tiene las mismas precauciones que las demás presentaciones y el mismo límite de días.
 
-### ¿Cuánto tarda en hacer efecto Ketorolaco?
-
-En promedio 44 minutos tras 10 mg orales  Su efecto se mantiene mientras el medicamento permanece en el cuerpo; la semivida es de unas 5 horas en adultos; 7 horas en personas mayores. La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Ketorolaco en el embarazo?
-
-- Contraindicado en el embarazo, el parto y la lactancia. - Puede afectar la fertilidad; no se recomienda en mujeres que buscan un embarazo.
-
-### ¿Qué efectos secundarios de Ketorolaco son graves?
-
-Las más frecuentes son digestivas: dispepsia, náuseas, dolor abdominal, diarrea, estreñimiento, úlcera y hemorragia digestiva. - Graves: insuficiencia renal aguda, nefritis intersticial, insuficiencia cardiaca, infarto o ictus, broncoespasmo, hepatitis, anafilaxia, síndrome de Stevens-Johnson y convulsiones.
-
 ## Artículos relacionados
 
 - [Monografía de Ketorolaco en el vademécum](/vademecum/ketorolaco)
-- [Ketorolaco: para qué sirve](/articulos/ketorolaco-para-que-sirve)
 - [Ibuprofeno: para qué sirve](/articulos/ibuprofeno-para-que-sirve)
 - [Medicamentos para el dolor y la inflamación](/vademecum/medicamentos-para-el-dolor-y-la-inflamacion)
 - [Curso gratis: Farmacología del Sistema Nervioso Central](/curso-de-farmacologia-del-sistema-nervioso-central)

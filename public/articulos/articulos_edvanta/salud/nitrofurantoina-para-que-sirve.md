@@ -11,8 +11,6 @@ La nitrofurantoína es un antibiótico que se usa para la cistitis aguda, la inf
 
 La nitrofurantoína se usa en la cistitis aguda. Alcanza concentraciones útiles en la orina y conserva con frecuencia su actividad frente a enterobacterias productoras de BLEE y otras multirresistentes. Sus límites son estrictos: no se usa con aclaramiento de creatinina menor de 45 ml/min ni en tratamientos de más de 7 días, por el riesgo pulmonar y hepático.
 
-Pertenece al grupo farmacológico de Nitrofurano (antiséptico urinario).
-
 ## ¿Para qué sirve la nitrofurantoína?
 
 Según su ficha técnica, la nitrofurantoína está indicada para el tratamiento de la cistitis aguda en mujeres adultas, adolescentes y niñas mayores de 6 años. Mantiene con frecuencia su actividad contra bacterias resistentes a otros antibióticos, como las enterobacterias productoras de betalactamasas de espectro extendido (BLEE).
@@ -93,14 +91,6 @@ Su principal valor clínico es conservar actividad frente a uropatógenos multir
 
 Colombia: 5 registros sanitarios vigentes, en cápsulas y tabletas de 100 mg. En Estados Unidos existe como macrocristales y monohidrato (Macrobid).
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
@@ -129,18 +119,9 @@ No. La ficha técnica la contraindica en tratamientos prolongados por el riesgo 
 
 Con comida: los alimentos aumentan su absorción.
 
-### ¿Se puede usar Nitrofurantoína en el embarazo?
-
-No se han demostrado efectos teratógenos, pero se evita en las dos últimas semanas del embarazo por el riesgo de anemia hemolítica fetal. En la lactancia se evita si el niño tiene menos de 3 meses o hay sospecha de deficiencia de glucosa-6-fosfato deshidrogenasa.
-
-### ¿Qué efectos secundarios de Nitrofurantoína son graves?
-
-- Frecuentes: náuseas, vómito, dolor abdominal y diarrea; mareo; neuropatía periférica en pacientes de riesgo; reacciones cutáneas alérgicas y manifestaciones seudolúpicas. - Con tratamientos prolongados: fibrosis pulmonar, hepatitis crónica, cirrosis y hepatitis autoinmune.
-
 ## Artículos relacionados
 
 - [Monografía de Nitrofurantoína en el vademécum](/vademecum/nitrofurantoina)
-- [Nitrofurantoína para qué sirve (para pacientes)](/articulos/nitrofurantoina-para-que-sirve)
 
 ## Fuentes
 

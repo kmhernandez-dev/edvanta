@@ -11,8 +11,6 @@ El ciprofloxacino es un antibiótico del grupo de las fluoroquinolonas. Se usa p
 
 El ciprofloxacino es una fluoroquinolona bactericida de amplio espectro sobre gramnegativos. Las fichas técnicas actuales lo reservan, en la cistitis no complicada y en la exacerbación de la EPOC, para cuando otros antibióticos no son apropiados, por sus efectos adversos graves en tendones, nervios, aorta y ritmo cardiaco. Es además un inhibidor de la CYP1A2 con interacciones relevantes.
 
-Pertenece al grupo farmacológico de Fluoroquinolona.
-
 ## ¿Para qué sirve el ciprofloxacino?
 
 Según su ficha técnica, en adultos está indicado, entre otras, para:
@@ -109,14 +107,6 @@ La ficha técnica actual restringe su uso en la cistitis no complicada y en la e
 
 Colombia: 27 registros sanitarios vigentes, en tabletas, solución oftálmica, solución ótica y solución inyectable.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
@@ -145,18 +135,9 @@ Puede ser una tendinitis por el ciprofloxacino. Suspende el ejercicio intenso y 
 
 Solo en situaciones específicas y bajo indicación médica, por el riesgo sobre las articulaciones en crecimiento.
 
-### ¿Se puede usar Ciprofloxacino en el embarazo?
-
-Los datos en embarazadas no muestran toxicidad malformativa, pero por el daño en el cartílago inmaduro observado en animales es preferible evitarlo en el embarazo. Pasa a la leche y no debe usarse durante la lactancia.
-
-### ¿Qué efectos secundarios de Ciprofloxacino son graves?
-
-Las más notificadas son náuseas y diarrea. Las graves se describen en las advertencias.
-
 ## Artículos relacionados
 
 - [Monografía de Ciprofloxacino en el vademécum](/vademecum/ciprofloxacino)
-- [Ciprofloxacino para qué sirve (para pacientes)](/articulos/ciprofloxacino-para-que-sirve)
 
 ## Fuentes
 

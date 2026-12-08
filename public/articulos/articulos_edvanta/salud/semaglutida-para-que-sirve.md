@@ -2,8 +2,6 @@
 
 La semaglutida es un análogo del GLP-1 de acción prolongada que se administra una vez a la semana. Para el control del peso se usa en la dosis de mantenimiento de 2,4 mg (Wegovy), que se alcanza con un escalado de 16 semanas. Su larga semivida se debe a la unión a la albúmina, que se logró modificando la molécula del GLP-1 humano.
 
-Pertenece al grupo farmacológico de Agonista del receptor de GLP-1.
-
 ## ¿Para qué sirve la semaglutida?
 
 La semaglutida es un agonista del receptor de GLP-1 que se usa en tres escenarios: diabetes tipo 2, obesidad o sobrepeso con comorbilidades, y reducción del riesgo cardiovascular en personas con diabetes y enfermedad cardiovascular. No es un medicamento para bajar de peso «por estética» ni para usar sin evaluación médica.
@@ -127,14 +125,6 @@ La indicación depende de la aprobación de cada país y del criterio del equipo
 - Estados Unidos: la etiqueta de Wegovy incluye la solución inyectable y una presentación en comprimidos.
 - Productos ilegales: el INVIMA alertó en 2024 por la venta de una supuesta «semaglutida + vitamina B12» sin registro sanitario.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 - Dolor abdominal intenso que irradia a la espalda.
@@ -169,18 +159,9 @@ Varía. En los estudios de obesidad, la pérdida media es de alrededor de 10 a 1
 
 En roedores se observaron tumores de células C; en humanos no se ha confirmado una relación causal. Por precaución, se evita en personas con antecedente de carcinoma medular de tiroides o MEN2.
 
-### ¿Se puede usar Semaglutida en el embarazo?
-
-- Se recomienda anticoncepción en mujeres en edad fértil durante el tratamiento. - No debe usarse en el embarazo: los estudios en animales mostraron toxicidad reproductiva. Se suspende si la paciente desea un embarazo o queda en embarazo, y al menos 2 meses antes de un embarazo planeado por su larga semivida. - No debe usarse durante la lactancia: en ratas se excretó en la leche. - Se desconoce su efecto sobre la fertilidad humana.
-
-### ¿Qué efectos secundarios de Semaglutida son graves?
-
-Las más frecuentes son gastrointestinales y aparecen sobre todo durante el escalado. | Frecuencia | Reacciones adversas (ficha técnica de Wegovy) | | --- | --- | | Muy frecuentes (≥1/10) | Cefalea, náuseas, vómitos, diarrea, estreñimiento, dolor abdominal, fatiga  | | Frecuentes (≥1/100 a <1/10) | Mareo, disgeusia, disestesia, gastritis, reflujo gastroesofágico, dispepsia, eructos, flatulencia, distensión abdominal, colelitiasis, pérdida de cabello, reacciones en el lugar de inyección; en diabetes tipo 2, hipoglucemia y retinopatía diabética  | | Poco frecuentes (≥1/1.000 a <1/100)…
-
 ## Artículos relacionados
 
 - [Monografía de Semaglutida en el vademécum](/vademecum/semaglutida)
-- [Semaglutida: para qué sirve, dosis y efectos](/articulos/semaglutida-para-que-sirve)
 - [Ozempic para bajar de peso: lo que debes saber](/articulos/ozempic-para-bajar-de-peso)
 - [Liraglutida, semaglutida y tirzepatida: comparación para el QF](/articulos/liraglutida-vs-semaglutida-vs-tirzepatida)
 - [Ozempic, Wegovy y Mounjaro en Colombia](/articulos/ozempic-wegovy-mounjaro-aprobados-colombia)

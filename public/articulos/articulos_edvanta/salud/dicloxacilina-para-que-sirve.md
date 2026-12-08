@@ -11,8 +11,6 @@ La dicloxacilina es un antibiótico de la familia de las penicilinas, resistente
 
 La dicloxacilina es una penicilina resistente a la penicilinasa que se usa en infecciones de piel, tejidos blandos y hueso causadas por Staphylococcus aureus sensible a meticilina. Se absorbe por vía oral y debe tomarse con el estómago vacío. Su espectro es estrecho y no cubre gramnegativos ni anaerobios. La atención farmacéutica se centra en la adherencia, la toma correcta, la alergia a betalactámicos y la vigilancia de reacciones cutáneas.
 
-Pertenece al grupo farmacológico de Penicilina resistente a la penicilinasa.
-
 ## ¿Para qué sirve la dicloxacilina?
 
 La dicloxacilina está indicada en infecciones causadas por cepas sensibles de estafilococos productores de penicilinasa:
@@ -127,14 +125,6 @@ La toma con el estómago vacío es determinante: los alimentos reducen la absorc
 - Estados Unidos: la FDA mantiene etiquetas vigentes de dicloxacilina sódica.
 - Es un medicamento de prescripción médica.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
@@ -163,22 +153,9 @@ No. Ambas son penicilinas, pero la dicloxacilina resiste la penicilinasa y se us
 
 No hay una interacción directa grave descrita, pero el alcohol puede empeorar la deshidratación y las molestias digestivas. Pregunta a tu médico.
 
-### ¿Cuánto tarda en hacer efecto Dicloxacilina?
-
-Aproximadamente 0,5 a 1 hora  Su efecto se mantiene mientras el medicamento permanece en el cuerpo; la semivida es de aproximadamente 0,7 horas. La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Dicloxacilina en el embarazo?
-
-- Embarazo: se considera compatible cuando está indicada; consultar siempre. - Lactancia: pasa a la leche en pequeñas cantidades; vigilar diarrea o candidiasis en el bebé. - Fertilidad: no se han descrito efectos adversos.
-
-### ¿Qué efectos secundarios de Dicloxacilina son graves?
-
-Las más frecuentes son náuseas, vómito, diarrea, dolor abdominal, flatulencia y erupción cutánea. - Frecuentes: molestias digestivas, rash, urticaria y candidiasis. - Poco frecuentes: elevación de transaminasas, eosinofilia y anemia. - Raras: anafilaxia, síndrome de Stevens-Johnson, necrólisis epidérmica tóxica, nefritis intersticial y colitis pseudomembranosa.
-
 ## Artículos relacionados
 
 - [Monografía de Dicloxacilina en el vademécum](/vademecum/dicloxacilina)
-- [Dicloxacilina: para qué sirve](/articulos/dicloxacilina-para-que-sirve)
 - [Penicilinas: tipos y usos](/articulos/penicilinas-tipos-y-usos)
 - [Betalactámicos: clasificación](/articulos/betalactamicos-clasificacion)
 

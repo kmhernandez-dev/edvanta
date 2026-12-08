@@ -2,8 +2,6 @@
 
 La dapagliflozina reduce la glucosa al aumentar su excreción urinaria. Además del control glucémico, tiene evidencia de reducción de hospitalización por insuficiencia cardíaca y de progresión de la enfermedad renal, en personas con y sin diabetes. Sus riesgos principales son la depleción de volumen, las infecciones genitales, la cetoacidosis normoglucémica y la fascitis necrosante perineal.
 
-Pertenece al grupo farmacológico de Inhibidor selectivo y reversible del cotransportador de sodio-glucosa tipo 2 (SGLT2).
-
 ## ¿Para qué sirve la dapagliflozina?
 
 La dapagliflozina es un inhibidor del SGLT2 que se usa en diabetes tipo 2, insuficiencia cardíaca y enfermedad renal crónica. Reduce la glucosa al eliminarla por la orina y tiene beneficios cardiorrenales demostrados en personas con y sin diabetes.
@@ -116,14 +114,6 @@ Estos resultados no significan que la dapagliflozina sustituya a otros tratamien
 - Unión Europea: Forxiga está autorizado para diabetes tipo 2, insuficiencia cardíaca crónica sintomática y enfermedad renal crónica.
 - Estados Unidos: la FDA tiene etiquetas vigentes para diabetes tipo 2, insuficiencia cardíaca y enfermedad renal crónica; las indicaciones pueden variar.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 - Náuseas, vómito, dolor abdominal o dificultad para respirar.
@@ -157,22 +147,9 @@ Es rara, pero puede aparecer con glucosa no muy alta. Los síntomas digestivos, 
 
 Una cantidad modesta; no es un tratamiento para obesidad por sí sola.
 
-### ¿Cuánto tarda en hacer efecto Dapagliflozina?
-
-Alrededor de 2 horas después de la dosis en ayunas  Su efecto se mantiene mientras el medicamento permanece en el cuerpo; la semivida es de aproximadamente 12,9 horas. La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Dapagliflozina en el embarazo?
-
-- Embarazo: no hay datos en humanos. Los estudios en ratas muestran toxicidad renal en el feto durante el segundo y tercer trimestre; no se recomienda su uso en esos trimestres. Si se detecta un embarazo, suspender. - Lactancia: se desconoce si pasa a la leche humana; en animales se excreta y produce efectos farmacológicos en las crías. No debe usarse durante la lactancia. - Fertilidad: los estudios en animales no sugieren efectos perjudiciales directos; no hay estudios en humanos.
-
-### ¿Qué efectos secundarios de Dapagliflozina son graves?
-
-Las reacciones más frecuentes en los estudios de diabetes tipo 2 fueron las infecciones genitales. - Frecuentes: vulvovaginitis, balanitis y otras infecciones genitales; infección urinaria; hipoglucemia en combinación con insulina o sulfonilurea; aumento de la micción; disuria; sed; estreñimiento; prurito; exantema; aumento de lípidos, creatinina y hematocrito. - Poco frecuentes: hipovolemia, hipotensión, disuria y otras reacciones urinarias. - Raras: fascitis necrosante del perineo, cetoacidosis, nefritis tubulointersticial, angioedema. - Frecuencia no conocida: lesión hepática y otras…
-
 ## Artículos relacionados
 
 - [Monografía de Dapagliflozina en el vademécum](/vademecum/dapagliflozina)
-- [Dapagliflozina: para qué sirve y efectos secundarios](/articulos/dapagliflozina-para-que-sirve)
 - [Diabetes tipo 2: tratamiento y seguimiento](/articulos/diabetes-tipo-2-tratamiento)
 - [Medicamentos para la diabetes tipo 2: preguntas frecuentes](/articulos/medicamentos-diabetes-tipo-2-preguntas-frecuentes)
 - [Insuficiencia cardíaca: síntomas y tratamiento](/articulos/insuficiencia-cardiaca-sintomas-y-tratamiento)

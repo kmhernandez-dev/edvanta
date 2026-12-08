@@ -11,8 +11,6 @@ La claritromicina es un antibiótico macrólido que se usa para infecciones resp
 
 La claritromicina es un macrólido usado en infecciones respiratorias, de piel, por Helicobacter pylori y por micobacterias. Su eficacia frente a atípicos y su buena absorción oral se compensan con un perfil de interacciones amplio, porque inhibe CYP3A4 y la glicoproteína P, y con el riesgo de prolongación del QT. La atención farmacéutica se centra en revisar el esquema, las estatinas, los anticoagulantes, la función renal y los factores de riesgo cardiaco.
 
-Pertenece al grupo farmacológico de Macrólido.
-
 ## ¿Para qué sirve la claritromicina?
 
 Según la ficha técnica, está indicada en adultos y adolescentes desde los 12 años para:
@@ -142,14 +140,6 @@ La evidencia también respalda su papel en la profilaxis de Mycobacterium avium 
 - Unión Europea: la claritromicina está autorizada para las indicaciones descritas.
 - Estados Unidos: la FDA mantiene etiquetas vigentes de claritromicina.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
@@ -178,22 +168,9 @@ Puede usarse en faringitis o amigdalitis, pero la penicilina sigue siendo la pri
 
 No hay una interacción directa grave descrita, pero el alcohol puede empeorar las náuseas y la deshidratación. Pregunta a tu médico.
 
-### ¿Cuánto tarda en hacer efecto Claritromicina?
-
-2 a 3 horas  Su efecto se mantiene mientras el medicamento permanece en el cuerpo; la semivida es de 3 a 4 horas; más larga en insuficiencia renal. La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Claritromicina en el embarazo?
-
-- Embarazo: no se recomienda sin una evaluación cuidadosa; se han descrito resultados contradictorios y posible aumento del riesgo de aborto. - Lactancia: se excreta en la leche; la ficha técnica recomienda interrumpir la lactancia durante el tratamiento. - Fertilidad: los estudios en animales no muestran efectos adversos.
-
-### ¿Qué efectos secundarios de Claritromicina son graves?
-
-Las más frecuentes son diarrea, náuseas, vómito, dolor abdominal y alteración del gusto. - Frecuentes: cefalea, insomnio, rash, hiperhidrosis y pruebas hepáticas alteradas. - Poco frecuentes: candidiasis, leucopenia, ansiedad, mareo, tinnitus y palpitaciones. - Raras: pancreatitis, hepatitis, insuficiencia hepática, convulsiones, torsades de pointes, Stevens-Johnson, necrólisis epidérmica tóxica y colitis pseudomembranosa.
-
 ## Artículos relacionados
 
 - [Monografía de Claritromicina en el vademécum](/vademecum/claritromicina)
-- [Claritromicina: para qué sirve](/articulos/claritromicina-para-que-sirve)
 - [Macrólidos: mecanismo, espectro e interacciones](/articulos/macrolidos-antibioticos)
 - [Antibióticos de uso ambulatorio](/vademecum/antibioticos-de-uso-ambulatorio)
 

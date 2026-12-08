@@ -169,14 +169,6 @@ La ficha técnica también resume el estudio CAMELOT, en el que el amlodipino re
 - Unión Europea: el amlodipino está autorizado para hipertensión y angina.
 - Estados Unidos: la FDA tiene etiquetas vigentes de amlodipino y de sus combinaciones; las indicaciones pueden variar.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
@@ -209,22 +201,9 @@ Sí, es una combinación frecuente y hay tabletas que traen los dos juntos. Solo
 
 Según su ficha técnica, en las personas con enfermedad renal se usan las dosis normales. Si tienes una enfermedad de los riñones, tu médico decidirá el tratamiento más adecuado y los controles que necesitas.
 
-### ¿Cuánto tarda en hacer efecto Amlodipino?
-
-De 6 a 12 horas después de la dosis  Su efecto se mantiene mientras el medicamento permanece en el cuerpo; la semivida es de de 35 a 50 horas. La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Amlodipino en el embarazo?
-
-- Embarazo: no se ha establecido la seguridad en humanos. Se usa solo si no hay una alternativa más segura y si la enfermedad materna justifica el riesgo. - Lactancia: el amlodipino pasa a la leche materna en una proporción estimada del 3 al 7 % de la dosis materna, con un máximo del 15 %. Se desconoce el efecto en el lactante; decidir caso por caso. - Fertilidad: se han descrito cambios bioquímicos reversibles en la cabeza del espermatozoide con algunos calcioantagonistas; los datos clínicos con amlodipino son insuficientes.
-
-### ¿Qué efectos secundarios de Amlodipino son graves?
-
-Las reacciones más frecuentes son edema, cefalea, rubefacción, palpitaciones, mareo, náuseas, dolor abdominal y fatiga. - Muy frecuentes: edema. - Frecuentes: somnolencia, mareo, cefalea (sobre todo al inicio), palpitaciones, rubefacción, disnea, dolor abdominal, náuseas, dispepsia, alteración del tránsito intestinal, hinchazón de tobillos, calambres musculares, fatiga y astenia. - Poco frecuentes: depresión, ansiedad, insomnio, temblor, disgeusia, síncope, parestesia, acúfenos, arritmias, hipotensión, tos, rinitis, vómitos, sequedad de boca, alopecia, púrpura, prurito, erupción,…
-
 ## Artículos relacionados
 
 - [Monografía de Amlodipino en el vademécum](/vademecum/amlodipino)
-- [Amlodipino: para qué sirve, cómo se toma y efectos secundarios](/articulos/amlodipino-para-que-sirve)
 - [Medicamentos para la presión alta](/articulos/medicamentos-para-la-presion-alta)
 - [Guías de hipertensión 2024 y 2025: qué cambia para el QF](/articulos/guias-de-hipertension-2024-2025-que-cambia)
 

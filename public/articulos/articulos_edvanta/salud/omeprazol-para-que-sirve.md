@@ -10,8 +10,6 @@ El omeprazol reduce la producción de ácido en el estómago. Sirve para tratar 
 
 El omeprazol es el inhibidor de la bomba de protones (IBP) de uso más extendido: cicatriza úlceras, controla el reflujo, forma parte de la erradicación de Helicobacter pylori y protege el estómago de quien toma AINE con riesgo. Su eficacia es alta y su seguridad a corto plazo es buena, pero el uso prolongado sin revisión se asocia con hipomagnesemia, déficit de vitamina B12 y fracturas. Se metaboliza por CYP2C19, lo que explica interacciones con clopidogrel, warfarina, diazepam y fenitoína. La atención farmacéutica se centra en la indicación, la duración y la deprescripción.
 
-Pertenece al grupo farmacológico de Inhibidor de la bomba de protones.
-
 ## ¿Para qué sirve el omeprazol?
 
 - Reflujo gastroesofágico y agruras.
@@ -97,14 +95,6 @@ La ficha técnica respalda cada indicación con una dosis y una duración concre
 - Colombia: el CUM del INVIMA registra 36 registros sanitarios vigentes con el código ATC A02BC01, consulta del 16-nov-2026.
 - España: autorizado en cápsulas gastrorresistentes de 20 mg para las indicaciones descritas.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
@@ -129,22 +119,9 @@ Su efecto no es instantáneo. Para alivio rápido y ocasional se usan antiácido
 
 No si existe una indicación y el médico lo revisa periódicamente. El problema es tomarlo indefinidamente sin necesidad.
 
-### ¿Cuánto tarda en hacer efecto Omeprazol?
-
-1 a 2 horas  Su efecto se mantiene mientras el medicamento permanece en el cuerpo; la semivida es de menos de una hora. La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Omeprazol en el embarazo?
-
-- Embarazo: los estudios no muestran efectos adversos sobre el embarazo ni sobre el feto o el recién nacido; puede usarse. - Lactancia: pasa a la leche, pero no es probable que afecte al niño a dosis terapéuticas.
-
-### ¿Qué efectos secundarios de Omeprazol son graves?
-
-Frecuentes: cefalea, dolor abdominal, estreñimiento, diarrea, flatulencia, náuseas o vómito y pólipos benignos de glándulas fúndicas. - Graves y raras: agranulocitosis, shock anafiláctico, insuficiencia hepática, nefritis tubulointersticial, síndrome de Stevens-Johnson y necrólisis epidérmica tóxica.
-
 ## Artículos relacionados
 
 - [Monografía de Omeprazol en el vademécum](/vademecum/omeprazol)
-- [Omeprazol: para qué sirve](/articulos/omeprazol-para-que-sirve)
 - [Dieta para la gastritis](/articulos/dieta-para-la-gastritis)
 - [Esomeprazol: farmacología](/vademecum/esomeprazol)
 - [Medicamentos para el aparato digestivo](/vademecum/medicamentos-para-el-aparato-digestivo)

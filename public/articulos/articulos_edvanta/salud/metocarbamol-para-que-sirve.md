@@ -11,8 +11,6 @@ El metocarbamol es un relajante muscular que sirve, por pocos días, para alivia
 
 El metocarbamol es un relajante muscular de acción central indicado a corto plazo en los espasmos musculares dolorosos de trastornos musculoesqueléticos agudos. Se toma varias veces al día por su semivida corta. Sus efectos más comunes son la cefalea, el mareo y el sabor metálico, y potencia el alcohol y otros depresores del sistema nervioso central. La evidencia en dolor lumbar agudo muestra una reducción pequeña del dolor a corto plazo con más eventos adversos. La atención farmacéutica se centra en la duración corta, la sedación y la combinación con otros depresores.
 
-Pertenece al grupo farmacológico de Relajante muscular de acción central.
-
 ## ¿Para qué sirve el metocarbamol?
 
 Según su ficha técnica, se usa para el tratamiento a corto plazo de los espasmos musculares dolorosos en trastornos musculoesqueléticos agudos: por ejemplo, una contractura de espalda o de cuello después de un esfuerzo.
@@ -130,14 +128,6 @@ La lectura práctica: si se usa, que sea por pocos días, con objetivos claros y
 - Colombia: el CUM del INVIMA registra 33 registros sanitarios vigentes que contienen metocarbamol, en tabletas y tabletas recubiertas; varios lo combinan a dosis fija con ibuprofeno o con acetaminofén. Consulta del 16-nov-2026.
 - España: autorizado como Robaxin 500 mg para espasmos musculares dolorosos agudos.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
@@ -170,22 +160,9 @@ No. Relaja el músculo, pero no desinflama. Si la caja dice que tiene ibuprofeno
 
 Las personas con epilepsia o convulsiones, miastenia gravis, enfermedad cerebral conocida, alergia al metocarbamol, y los menores de 18 años.
 
-### ¿Cuánto tarda en hacer efecto Metocarbamol?
-
-1 a 3 horas  Su efecto se mantiene mientras el medicamento permanece en el cuerpo; la semivida es de 1 a 2 horas. La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Metocarbamol en el embarazo?
-
-- Embarazo: no se recomienda, sobre todo al inicio, salvo que el médico considere que el beneficio supera el riesgo. - Lactancia: usar con precaución.
-
-### ¿Qué efectos secundarios de Metocarbamol son graves?
-
-Frecuentes: cefalea, mareo y sabor metálico. - Raras o de frecuencia no conocida: reacción anafiláctica, angioedema, convulsiones e ictericia colestásica.
-
 ## Artículos relacionados
 
 - [Monografía de Metocarbamol en el vademécum](/vademecum/metocarbamol)
-- [Metocarbamol: para qué sirve](/articulos/metocarbamol-para-que-sirve)
 - [Diclofenaco: para qué sirve](/articulos/diclofenaco-para-que-sirve)
 - [Medicamentos para el dolor y la inflamación](/vademecum/medicamentos-para-el-dolor-y-la-inflamacion)
 - [Curso gratis: Farmacología del Sistema Nervioso Central](/curso-de-farmacologia-del-sistema-nervioso-central)

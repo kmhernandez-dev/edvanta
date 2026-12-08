@@ -10,8 +10,6 @@ El acetaminofén (también llamado paracetamol) sirve para aliviar el dolor leve
 
 El acetaminofén, también llamado paracetamol, es un analgésico y antipirético indicado para el dolor leve a moderado y la fiebre. Su ficha técnica no lo describe como antiinflamatorio ni incluye las advertencias digestivas y cardiovasculares de los AINE. Su riesgo principal es la hepatotoxicidad cuando se supera la dosis máxima, se combina sin saberlo con antigripales que también lo contienen o se usa con consumo habitual de alcohol. En Colombia hay más de 300 registros vigentes que lo contienen. La atención farmacéutica se centra en la dosis diaria total, la duplicidad y el reconocimiento temprano de la sobredosis.
 
-Pertenece al grupo farmacológico de Analgésico y antipirético no opioide.
-
 ## ¿Para qué sirve el acetaminofén (paracetamol)?
 
 - Fiebre.
@@ -117,14 +115,6 @@ La sobredosis pasa por fases: síntomas digestivos en las primeras 24 horas, una
 - Colombia: el CUM del INVIMA registra 313 registros sanitarios vigentes que contienen acetaminofén o paracetamol, solo o en combinación. Con el código ATC N02BE01 hay tabletas, jarabe, solución oral, suspensión e inyectables. Consulta del 16-nov-2026.
 - España: la ficha técnica de referencia fija el máximo en adultos en 3 g cada 24 horas.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
@@ -149,22 +139,9 @@ Sí. Es el mismo medicamento con dos nombres.
 
 No es recomendable: el alcohol aumenta el riesgo de daño hepático.
 
-### ¿Cuánto tarda en hacer efecto Acetaminofén (paracetamol)?
-
-En promedio a los 30 minutos  Su efecto se mantiene mientras el medicamento permanece en el cuerpo; la semivida es de 1,5 a 3 horas. La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Acetaminofén (paracetamol) en el embarazo?
-
-- Embarazo: los datos en gran cantidad de embarazadas no muestran toxicidad fetal ni malformaciones; si es necesario, usar la dosis mínima eficaz, el menor tiempo y con la menor frecuencia. - Lactancia: pasa a la leche, pero no se ha detectado en la orina de los lactantes; no se han descrito problemas.
-
-### ¿Qué efectos secundarios de Acetaminofén (paracetamol) son graves?
-
-A dosis terapéuticas las reacciones son raras: malestar, aumento de transaminasas e hipotensión. - Muy raras: hepatotoxicidad con ictericia, hipersensibilidad hasta shock anafiláctico, alteraciones hematológicas, hipoglucemia y reacciones graves de la piel.
-
 ## Artículos relacionados
 
 - [Monografía de Acetaminofén (paracetamol) en el vademécum](/vademecum/acetaminofen)
-- [Acetaminofén: para qué sirve](/articulos/acetaminofen-para-que-sirve)
 - [Dipirona (metamizol): farmacología](/vademecum/dipirona)
 - [Medicamentos para el dolor y la inflamación](/vademecum/medicamentos-para-el-dolor-y-la-inflamacion)
 - [Curso gratis: Farmacología del Sistema Nervioso Central](/curso-de-farmacologia-del-sistema-nervioso-central)

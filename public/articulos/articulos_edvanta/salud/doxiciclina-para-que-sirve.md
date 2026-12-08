@@ -11,8 +11,6 @@ La doxiciclina es un antibiótico de la familia de las tetraciclinas. Se usa par
 
 La doxiciclina es una tetraciclina de amplio espectro con excelente penetración tisular. Se usa en infecciones por rickettsias, enfermedad de Lyme, bacterias atípicas, acné, clamidia y malaria. Sus principales riesgos son la fotosensibilidad, la esofagitis, la interacción con cationes y la contraindicación en el embarazo y en menores de 8 años. La atención farmacéutica se centra en la administración correcta, la adherencia y la prevención de efectos adversos.
 
-Pertenece al grupo farmacológico de Tetraciclina.
-
 ## ¿Para qué sirve la doxiciclina?
 
 La doxiciclina está indicada en:
@@ -144,14 +142,6 @@ En malaria, se usa como profilaxis y en combinación para el tratamiento, según
 - Unión Europea: la doxiciclina está autorizada para las indicaciones descritas.
 - Estados Unidos: la FDA mantiene etiquetas vigentes de doxiciclina.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
@@ -180,22 +170,9 @@ Sí, en tratamientos prolongados y con control médico. No se usa en monoterapia
 
 No. Permanece erguido al menos 30 minutos para evitar irritación del esófago.
 
-### ¿Cuánto tarda en hacer efecto Doxiciclina?
-
-2 a 3 horas  Su efecto se mantiene mientras el medicamento permanece en el cuerpo; la semivida es de 16 a 22 horas. La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Doxiciclina en el embarazo?
-
-- Embarazo: se evita por el riesgo de afectación ósea y dental fetal; se usa solo en infecciones graves sin alternativa. - Lactancia: pasa en pequeñas cantidades; la decisión debe ser médica. - Niños menores de 8 años: evitar salvo indicaciones graves.
-
-### ¿Qué efectos secundarios de Doxiciclina son graves?
-
-Las más frecuentes son náuseas, diarrea, dolor abdominal y pérdida del apetito. - Frecuentes: fotosensibilidad, candidiasis y esofagitis. - Poco frecuentes: coloración dental, elevación de transaminasas y rash. - Raras: hipertensión intracraneal, pancreatitis, hepatotoxicidad, Stevens-Johnson y colitis pseudomembranosa.
-
 ## Artículos relacionados
 
 - [Monografía de Doxiciclina en el vademécum](/vademecum/doxiciclina)
-- [Doxiciclina: para qué sirve](/articulos/doxiciclina-para-que-sirve)
 - [Tetraciclinas: mecanismo, espectro y precauciones](/articulos/tetraciclinas-antibioticos)
 - [Antibióticos de uso ambulatorio](/vademecum/antibioticos-de-uso-ambulatorio)
 

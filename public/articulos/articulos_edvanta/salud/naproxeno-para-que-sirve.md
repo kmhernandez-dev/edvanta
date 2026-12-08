@@ -10,8 +10,6 @@ El naproxeno es un antiinflamatorio no esteroideo (AINE) que sirve para aliviar 
 
 El naproxeno es un AINE con semivida de unas 13 horas que permite dos tomas al día. Se usa en artritis reumatoide, artrosis, gota aguda, espondilitis, dismenorrea y trastornos musculoesqueléticos dolorosos. En el metaanálisis CNT no aumentó significativamente los eventos vasculares mayores, a diferencia de los coxibs y el diclofenaco, pero fue de los AINE con más complicaciones digestivas altas. La atención farmacéutica se centra en la protección gástrica, la función renal y la interacción con el ácido acetilsalicílico a dosis bajas.
 
-Pertenece al grupo farmacológico de AINE.
-
 ## ¿Para qué sirve el naproxeno?
 
 - Dolor menstrual.
@@ -112,14 +110,6 @@ Estos datos sirven para elegir el AINE según el riesgo de cada paciente: el nap
 - Colombia: el CUM del INVIMA registra 85 registros sanitarios vigentes que contienen naproxeno (código ATC M01AE02 para el naproxeno solo), en tabletas, cápsulas y suspensión oral. Consulta del 16-nov-2026.
 - España: autorizado en comprimidos de 500 mg para las indicaciones descritas.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
@@ -144,22 +134,9 @@ En algunos casos el médico los combina o alterna para el dolor. Respeta la dosi
 
 Puede producir somnolencia o mareo en algunas personas.
 
-### ¿Cuánto tarda en hacer efecto Naproxeno?
-
-2 a 4 horas, según la comida  Su efecto se mantiene mientras el medicamento permanece en el cuerpo; la semivida es de unas 13 horas. La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Naproxeno en el embarazo?
-
-- Primer y segundo trimestre: solo si es claramente necesario; desde la semana 20 puede causar oligohidramnios y constricción del ductus arterioso. - Tercer trimestre: contraindicado. - Lactancia: pasa a la leche (cerca del 1 % de la concentración plasmática); no se recomienda.
-
-### ¿Qué efectos secundarios de Naproxeno son graves?
-
-Las más frecuentes son digestivas: náuseas, vómito, diarrea, estreñimiento, dispepsia, dolor abdominal, úlcera y hemorragia. - Graves: agranulocitosis y anemia aplásica, anafilaxia, meningitis aséptica, convulsiones, insuficiencia cardiaca, hipertensión, hepatitis, síndrome de Stevens-Johnson, DRESS, nefritis intersticial e insuficiencia renal.
-
 ## Artículos relacionados
 
 - [Monografía de Naproxeno en el vademécum](/vademecum/naproxeno)
-- [Naproxeno: para qué sirve](/articulos/naproxeno-para-que-sirve)
 - [Ibuprofeno: farmacología](/vademecum/ibuprofeno)
 - [Medicamentos para el dolor y la inflamación](/vademecum/medicamentos-para-el-dolor-y-la-inflamacion)
 - [Curso gratis: Farmacología del Sistema Nervioso Central](/curso-de-farmacologia-del-sistema-nervioso-central)
