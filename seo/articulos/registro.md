@@ -41,3 +41,5 @@ Publicación del 3-dic (d2ba18c): buscapina, dipirona y la monografía verificad
 Publicación del 6-dic (c796a6a, push a las 02:32 UTC del 7-dic): en vivo con el texto nuevo a los 140 s, `index,follow`; IndexNow HTTP 200; en la cola de indexación diaria de Search Console. Medir el 20-dic y el 3-ene.
 
 Publicación del 7-dic (50a02f9): diclofenaco y cefalexina en vivo a los 120 s, `index,follow`, títulos nuevos; IndexNow HTTP 200 (2 URL); al inicio de la cola de indexación diaria. Medir el 21-dic y el 4-ene. Cefalexina es la de más potencial del lote (40.500 búsquedas/mes en la principal).
+
+Limpieza del 8-dic (acc46e7, aprobada por Karla tras ver la muestra de omeprazol): 46 fichas «para qué sirve» sin restos de plantilla (sección genérica «Errores frecuentes», 3 FAQ de plantilla, enlace a sí misma, línea «Pertenece al grupo farmacológico de…»); 13.098 palabras menos, todas siguen sobre 1.000. Quedan 23 con secciones duplicadas («Colombia» y mecanismo dos veces) para fundir a mano. En vivo a los 140 s; IndexNow HTTP 200 (46 URL). Medir junto con el lote 1 (22-dic y 5-ene) contra la posición del 8-dic.
