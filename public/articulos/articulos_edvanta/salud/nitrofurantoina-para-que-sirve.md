@@ -19,6 +19,8 @@ Si tienes fiebre, dolor en la espalda o escalofríos, la infección puede haber 
 
 ## Cómo funciona
 
+Su mecanismo no está del todo establecido: inhibe varios sistemas enzimáticos de las bacterias, tanto gramnegativas como grampositivas. Cerca del 40 % de la dosis absorbida se elimina activa en la orina, que es donde ejerce su efecto.
+
 Es bactericida. Su mecanismo no está bien establecido: inhibe varios sistemas enzimáticos bacterianos de gramnegativos y grampositivos. Tampoco están bien definidos los mecanismos de resistencia.
 
 Mantiene su actividad con frecuencia frente a bacterias con mecanismos de multirresistencia: enterobacterias productoras de BLEE, serinocarbapenemasas como KPC, metalobetalactamasas de clase B o cefalosporinasas AmpC, y Enterococcus.
@@ -77,19 +79,15 @@ No se han demostrado efectos teratógenos, pero se evita en las dos últimas sem
 
 No se han demostrado efectos teratógenos, pero se evita en las dos últimas semanas del embarazo por el riesgo de anemia hemolítica fetal. En la lactancia se evita si el niño tiene menos de 3 meses o hay sospecha de deficiencia de glucosa-6-fosfato deshidrogenasa.
 
-## Cómo actúa
-
-Su mecanismo no está del todo establecido: inhibe varios sistemas enzimáticos de las bacterias, tanto gramnegativas como grampositivas. Cerca del 40 % de la dosis absorbida se elimina activa en la orina, que es donde ejerce su efecto.
-
 ## En Colombia
 
 El Código Único de Medicamentos del INVIMA registra 5 registros sanitarios vigentes de nitrofurantoína, todos de 100 mg en cápsulas o tabletas.
 
-## Evidencia y situación en Colombia
+## Qué dice la evidencia
 
 Su principal valor clínico es conservar actividad frente a uropatógenos multirresistentes, incluidos productores de BLEE y carbapenemasas, en la cistitis. Ese valor depende de respetar su indicación (cistitis), la duración corta y el límite de función renal.
 
-Colombia: 5 registros sanitarios vigentes, en cápsulas y tabletas de 100 mg. En Estados Unidos existe como macrocristales y monohidrato (Macrobid).
+En Estados Unidos existe como macrocristales y monohidrato (Macrobid).
 
 ## Cuándo consultar
 

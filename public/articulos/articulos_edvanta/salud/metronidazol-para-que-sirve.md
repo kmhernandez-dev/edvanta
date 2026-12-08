@@ -25,6 +25,8 @@ Según su ficha técnica, el metronidazol se usa en adultos y niños para:
 
 ## Cómo funciona
 
+El metronidazol entra al microorganismo y, en ausencia de oxígeno, se transforma en radicales que dañan su ADN y lo destruyen. Por eso funciona contra bacterias anaerobias y protozoos, pero no contra bacterias que necesitan oxígeno.
+
 El metronidazol no es activo en sí mismo. En condiciones anaerobias, la piruvato-ferredoxina oxidorreductasa lo reduce a radicales nitrosos que forman aductos con las bases del ADN, rompen la cadena y causan la muerte celular.
 
 Su acción depende de la concentración: la eficacia se relaciona sobre todo con el cociente entre la concentración máxima y la concentración mínima inhibitoria. No tiene actividad bactericida directa contra bacterias aerobias ni anaerobias facultativas.
@@ -114,10 +116,6 @@ Está contraindicado en el primer trimestre. En el segundo y el tercero solo se 
 
 Contraindicado en el primer trimestre; en el segundo y el tercero, solo si el beneficio supera el riesgo. Pasa a la leche en concentraciones similares a las plasmáticas: no se usa durante la lactancia o se interrumpe la lactancia.
 
-## Cómo actúa
-
-El metronidazol entra al microorganismo y, en ausencia de oxígeno, se transforma en radicales que dañan su ADN y lo destruyen. Por eso funciona contra bacterias anaerobias y protozoos, pero no contra bacterias que necesitan oxígeno.
-
 ## El alcohol: la advertencia que más importa
 
 La ficha técnica pide no tomar alcohol durante el tratamiento y **durante al menos 48 horas después de terminarlo**, por el riesgo de una reacción tipo disulfiram: mareo, vómito y malestar. Revisa también los jarabes, enjuagues y otros productos que contengan alcohol.
@@ -126,13 +124,13 @@ La ficha técnica pide no tomar alcohol durante el tratamiento y **durante al me
 
 El Código Único de Medicamentos del INVIMA registra 71 registros sanitarios vigentes con metronidazol, en suspensión oral, óvulos, cápsulas, tabletas, crema vaginal y solución inyectable. Compra solo productos con registro sanitario y con fórmula médica.
 
-## Evidencia y situación en Colombia
+## Qué dice la evidencia
 
 El efecto del metronidazol depende de la concentración (Cmáx/CMI), y la ficha técnica incluye pautas de dosis única de 2 g en la tricomoniasis y la vaginosis bacteriana. Su espectro se limita a anaerobios y protozoos; en una infección mixta debe combinarse con un antibiótico activo contra aerobios.
 
 La gonorrea puede persistir aunque se haya eliminado la tricomona, por lo que no sustituye el estudio de otras infecciones de transmisión sexual.
 
-Colombia: 71 registros sanitarios vigentes en suspensión oral, óvulos, cápsulas, tabletas, crema vaginal y solución inyectable. En Estados Unidos se comercializa como Flagyl.
+En Estados Unidos se comercializa como Flagyl.
 
 ## Cuándo consultar
 

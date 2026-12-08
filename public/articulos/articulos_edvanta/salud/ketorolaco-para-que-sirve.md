@@ -101,13 +101,12 @@ Está contraindicado en el embarazo, el parto y la lactancia. Puede afectar la f
 
 El Código Único de Medicamentos del INVIMA registra 8 registros sanitarios vigentes que contienen ketorolaco; predominan las soluciones inyectables.
 
-## Evidencia y situación en Colombia
+## Qué dice la evidencia
 
 El ketorolaco es útil cuando se necesita un analgésico no opioide potente por pocos días tras una cirugía. Las restricciones de dosis y duración de su ficha técnica responden a su perfil de sangrado digestivo y daño renal.
 
 Fuera del posoperatorio a corto plazo, su relación beneficio-riesgo es desfavorable frente a otros analgésicos.
 
-- Colombia: el CUM del INVIMA registra 8 registros sanitarios vigentes que contienen ketorolaco; con el código ATC M01AB15 predominan las soluciones inyectables. Consulta del 16-nov-2026.
 - España: autorizado en comprimidos de 10 mg para el dolor posoperatorio a corto plazo.
 
 ## Cuándo consultar

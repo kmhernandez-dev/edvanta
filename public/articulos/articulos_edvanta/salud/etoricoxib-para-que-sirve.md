@@ -117,16 +117,13 @@ Está contraindicado en el embarazo: si quedas embarazada durante el tratamiento
 
 El Código Único de Medicamentos del INVIMA registra 56 registros sanitarios vigentes con etoricoxib, en tabletas.
 
-## Evidencia y situación en Colombia
+## Qué dice la evidencia
 
 El programa MEDAL comparó etoricoxib 60 o 90 mg con diclofenaco 150 mg en 34.701 pacientes con artrosis o artritis reumatoide durante un promedio de 18 meses. Los eventos trombóticos cardiovasculares fueron similares (1,24 frente a 1,30 por 100 pacientes-año; HR 0,95).
 
 En MEDAL, los eventos digestivos altos fueron menos con etoricoxib (0,67 frente a 0,97 por 100 pacientes-año; HR 0,69), pero las complicaciones digestivas graves fueron similares.
 
 El metaanálisis CNT mostró que los coxibs como clase aumentan los eventos vasculares mayores en cerca de un tercio frente a placebo. Por eso el etoricoxib no es una opción «más segura» para el corazón, sino una opción con menos dispepsia en pacientes sin riesgo cardiovascular.
-
-- Colombia: el CUM del INVIMA registra 56 registros sanitarios vigentes con etoricoxib (código ATC M01AH05), consulta del 16-nov-2026.
-- Unión Europea: autorizado en adultos y mayores de 16 años para las indicaciones descritas, con dosis máximas por indicación.
 
 ## Cuándo consultar
 

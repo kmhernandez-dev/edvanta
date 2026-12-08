@@ -125,13 +125,12 @@ Además de la combinación con hioscina, en Colombia hay productos que combinan 
 
 El Código Único de Medicamentos del INVIMA registra 29 registros sanitarios vigentes con dipirona o metamizol, la mayoría en solución inyectable y el resto en tabletas.
 
-## Evidencia y situación en Colombia
+## Qué dice la evidencia
 
 La ficha técnica respalda su uso a corto plazo en el dolor agudo moderado o intenso y en la fiebre refractaria, con un efecto espasmolítico que lo distingue de los AINE.
 
 La seguridad es el eje de la decisión: la agranulocitosis no depende de la dosis, por lo que no existe una dosis «segura» que la evite. La vigilancia de los síntomas de alarma es la medida que protege al paciente.
 
-- Colombia: el CUM del INVIMA registra 29 registros sanitarios vigentes con dipirona o metamizol (código ATC N02BB02), en sales sódicas y magnésicas; la mayoría son soluciones inyectables y el resto tabletas. Consulta del 16-nov-2026.
 - España: autorizado como Nolotil y genéricos, con advertencias reforzadas sobre agranulocitosis en la ficha técnica y el prospecto.
 
 ## Cuándo consultar

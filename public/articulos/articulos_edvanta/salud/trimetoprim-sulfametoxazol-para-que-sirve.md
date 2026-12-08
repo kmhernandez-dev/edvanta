@@ -27,6 +27,8 @@ Y, **cuando no es apropiado usar el antibiótico de primera línea**, para:
 
 ## Cómo funciona
 
+El sulfametoxazol impide que la bacteria use el ácido para-aminobenzoico para fabricar dihidrofolato, y el trimetoprim bloquea la enzima dihidrofolato reductasa bacteriana, que convierte el dihidrofolato en tetrahidrofolato. Al actuar en dos pasos de la misma vía, se potencian.
+
 El sulfametoxazol inhibe de forma competitiva la utilización del PABA en la síntesis del dihidrofolato, con efecto bacteriostático. El trimetoprim inhibe de forma reversible la dihidrofolato reductasa bacteriana, que convierte el dihidrofolato en tetrahidrofolato.
 
 ## Cuánto tarda en hacer efecto
@@ -96,19 +98,15 @@ El trimetoprim es un antagonista del ácido fólico y algunos estudios asocian e
 
 Evitarlo en el embarazo salvo que el beneficio supere el riesgo, por su efecto antifolato; si se usa, considerar suplemento de folato en dosis altas. Al final del embarazo puede precipitar hiperbilirrubinemia neonatal. Evitarlo en la lactancia si el niño es prematuro, tiene hiperbilirrubinemia o deficiencia de glucosa-6-fosfato deshidrogenasa.
 
-## Cómo actúa
-
-El sulfametoxazol impide que la bacteria use el ácido para-aminobenzoico para fabricar dihidrofolato, y el trimetoprim bloquea la enzima dihidrofolato reductasa bacteriana, que convierte el dihidrofolato en tetrahidrofolato. Al actuar en dos pasos de la misma vía, se potencian.
-
 ## En Colombia
 
 El Código Único de Medicamentos del INVIMA registra 31 registros sanitarios vigentes con trimetoprim, en tabletas, suspensión oral y solución inyectable. Lee bien la concentración: hay presentaciones de 80/400 mg y de 160/800 mg («forte»).
 
-## Evidencia y situación en Colombia
+## Qué dice la evidencia
 
 La ficha técnica separa con claridad las indicaciones sin restricción (Pneumocystis, profilaxis de la toxoplasmosis, nocardiosis, melioidosis) de aquellas en las que solo es alternativa porque el antibiótico de primera línea no es apropiado (infecciones urinarias, respiratorias y diarreas).
 
-Colombia: 31 registros sanitarios vigentes con trimetoprim, en tabletas de 80/400 y 160/800 mg, suspensión oral y solución inyectable. En Estados Unidos se comercializa como Bactrim.
+En Estados Unidos se comercializa como Bactrim.
 
 ## Cuándo consultar
 

@@ -12,6 +12,8 @@ Es uno de los medicamentos más usados en el mundo para la diabetes tipo 2 y lle
 
 ## Cómo funciona
 
+La metformina disminuye la cantidad de glucosa que produce el hígado y ayuda a que el cuerpo responda mejor a la insulina. A diferencia de otros medicamentos, por sí sola no hace que el azúcar baje demasiado (hipoglucemia).
+
 La metformina reduce la glucosa plasmática en ayunas y después de las comidas mediante tres mecanismos principales:
 
 - Disminuye la producción hepática de glucosa al inhibir la gluconeogénesis y la glucogenólisis.
@@ -107,10 +109,6 @@ Si está embarazada o planea estarlo, consulte a su médico: la ficha técnica r
 
 - Embarazo: la información limitada no sugiere un aumento de malformaciones, pero se recomienda tratar la diabetes con insulina durante el embarazo para mantener la glucosa lo más cerca posible de la normalidad.
 - Lactancia: la metformina pasa a la leche materna; no se han observado efectos adversos en los lactantes, pero la información es limitada y no se recomienda la lactancia durante el tratamiento.
-
-## ¿Cómo actúa la metformina?
-
-La metformina disminuye la cantidad de glucosa que produce el hígado y ayuda a que el cuerpo responda mejor a la insulina. A diferencia de otros medicamentos, por sí sola no hace que el azúcar baje demasiado (hipoglucemia).
 
 ## ¿Qué significa "metformina 850" o "metformina 500 mg"?
 

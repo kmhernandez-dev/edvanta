@@ -28,6 +28,8 @@ La ficha técnica la indica en adultos y niños para:
 
 ## Cómo funciona
 
+La ceftriaxona se une a las proteínas fijadoras de penicilina e inhibe la síntesis del peptidoglicano de la pared bacteriana. La bacteria pierde su integridad y se lisa. Es bactericida y su efecto depende del tiempo que la concentración libre se mantiene por encima de la concentración mínima inhibitoria.
+
 Se une a las proteínas fijadoras de penicilina e inhibe la transpeptidación del peptidoglucano. La bacteria se lisa y muere; el efecto es bactericida y depende del tiempo por encima de la CMI (T > CMI).
 
 Su espectro incluye Streptococcus pneumoniae, Haemophilus influenzae, Neisseria, enterobacterias y Treponema pallidum. No cubre Pseudomonas, enterococos, Listeria ni anaerobios de forma confiable.
@@ -104,10 +106,6 @@ Atraviesa la placenta. Los datos en embarazo son limitados; se usa si el benefic
 - Lactancia: pasa a la leche en concentraciones bajas; se puede considerar, vigilando diarrea o candidiasis en el bebé.
 - Fertilidad: los estudios en animales no muestran efectos adversos.
 
-## Cómo actúa
-
-La ceftriaxona se une a las proteínas fijadoras de penicilina e inhibe la síntesis del peptidoglicano de la pared bacteriana. La bacteria pierde su integridad y se lisa. Es bactericida y su efecto depende del tiempo que la concentración libre se mantiene por encima de la concentración mínima inhibitoria.
-
 ## Cómo se administra
 
 La dosis la define el médico según la infección, la edad, el peso y la función hepática y renal. Como referencia en adultos:
@@ -129,17 +127,13 @@ La dosis la define el médico según la infección, la edad, el peso y la funci�
 
 El CUM del INVIMA registra ceftriaxona en polvo para solución inyectable, sola y con lidocaína. Es de uso hospitalario o ambulatorio supervisado; verifica el registro y la forma de reconstitución.
 
-## Evidencia y situación en Colombia
+## Qué dice la evidencia
 
 La ceftriaxona es un pilar del tratamiento empírico de la meningitis bacteriana y de muchas infecciones graves por gramnegativos, con una cobertura predecible y una posología cómoda.
 
 En gonorrea, la dosis única intramuscular de 500 mg ha sido eficaz, aunque las guías actuales ajustan la dosis según el peso y la resistencia local.
 
 En sífilis, la ceftriaxona es una alternativa en pacientes alérgicos a penicilina, con esquemas prolongados para neurosífilis.
-
-- Colombia: el CUM registra ceftriaxona en polvo para solución inyectable, sola y con lidocaína.
-- Unión Europea: la ceftriaxona está autorizada para las indicaciones descritas.
-- Estados Unidos: la FDA mantiene etiquetas vigentes de ceftriaxona.
 
 ## Cuándo consultar
 

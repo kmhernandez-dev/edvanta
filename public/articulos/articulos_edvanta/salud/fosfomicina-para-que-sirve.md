@@ -24,6 +24,8 @@ No se usa para pielonefritis, prostatitis, infecciones complicadas ni infeccione
 
 ## Cómo funciona
 
+La fosfomicina inhibe la enzima MurA, que participa en la primera etapa de la síntesis del peptidoglicano de la pared bacteriana. Es bactericida frente a muchas bacterias gramnegativas y grampositivas, incluida *Escherichia coli*, y tiene un mecanismo distinto al de otros antibióticos, lo que limita la resistencia cruzada.
+
 Inhibe la enzima MurA (UDP-N-acetilglucosamina enolpiruvil transferasa), que cataliza la primera etapa de la síntesis del peptidoglucano. El bloqueo detiene la formación de la pared y causa la lisis bacteriana.
 
 Es bactericida frente a Escherichia coli, Enterococcus faecalis y otras bacterias urinarias sensibles. Su mecanismo es único, lo que limita la resistencia cruzada.
@@ -104,25 +106,17 @@ La fosfomicina trometamol se ha usado en el embarazo para infecciones urinarias,
 - Lactancia: pasa en pequeñas cantidades; se considera compatible en tratamientos cortos, pero consultar.
 - Fertilidad: no se han descrito efectos adversos.
 
-## Cómo actúa
-
-La fosfomicina inhibe la enzima MurA, que participa en la primera etapa de la síntesis del peptidoglicano de la pared bacteriana. Es bactericida frente a muchas bacterias gramnegativas y grampositivas, incluida *Escherichia coli*, y tiene un mecanismo distinto al de otros antibióticos, lo que limita la resistencia cruzada.
-
 ## Fosfomicina en Colombia
 
 El CUM del INVIMA registra fosfomicina trometamol en granulado para solución oral. Verifica el registro y la concentración antes de dispensar. Es un medicamento de prescripción médica.
 
-## Evidencia y situación en Colombia
+## Qué dice la evidencia
 
 La fosfomicina trometamol en dosis única de 3 g tiene eficacia demostrada en cistitis no complicada, con una respuesta clínica y microbiológica comparable a otros antibióticos de varios días.
 
 Su ventaja es la simplicidad del esquema y la baja propensión a resistencia cruzada, aunque la resistencia está aumentando en algunas regiones.
 
 No debe usarse en pielonefritis porque las concentraciones séricas son bajas y no cubren la infección del parénquima renal.
-
-- Colombia: el CUM registra fosfomicina trometamol en granulado para solución oral.
-- Unión Europea: la fosfomicina está autorizada para cistitis no complicada.
-- Estados Unidos: la FDA mantiene etiquetas de fosfomicina trometamol.
 
 ## Cuándo consultar
 

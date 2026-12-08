@@ -24,6 +24,8 @@ No cubre bacterias gramnegativas, anaerobias ni *Pseudomonas*. Por eso no se usa
 
 ## Cómo funciona
 
+La dicloxacilina se une a las proteínas fijadoras de penicilina e impide la síntesis de la pared bacteriana. La bacteria se lisa y muere. Su cadena lateral la protege de la penicilinasa que producen muchos estafilococos, lo que la hace útil frente a *S. aureus* sensible a meticilina.
+
 Como todas las penicilinas, se une a las proteínas fijadoras de penicilina (PBP) e inhibe la transpeptidación del peptidoglucano. La bacteria se lisa por activación de autolisinas.
 
 Es bactericida y su efecto depende del tiempo que la concentración libre se mantiene por encima de la CMI. Su espectro se limita sobre todo a estafilococos y estreptococos sensibles.
@@ -105,15 +107,11 @@ Atraviesa la placenta y pasa a la leche materna en pequeñas cantidades. Se cons
 - Lactancia: pasa a la leche en pequeñas cantidades; vigilar diarrea o candidiasis en el bebé.
 - Fertilidad: no se han descrito efectos adversos.
 
-## Cómo actúa
-
-La dicloxacilina se une a las proteínas fijadoras de penicilina e impide la síntesis de la pared bacteriana. La bacteria se lisa y muere. Su cadena lateral la protege de la penicilinasa que producen muchos estafilococos, lo que la hace útil frente a *S. aureus* sensible a meticilina.
-
 ## Dicloxacilina en Colombia
 
 El CUM del INVIMA registra dicloxacilina en cápsulas y suspensiones. Verifica siempre el registro sanitario y la concentración antes de dispensar. Es un medicamento de prescripción médica.
 
-## Evidencia y situación en Colombia
+## Qué dice la evidencia
 
 La dicloxacilina ha sido un pilar del tratamiento de infecciones estafilocócicas de piel y tejidos blandos desde antes de la era de la resistencia a meticilina.
 
@@ -121,8 +119,6 @@ Su eficacia depende de la sensibilidad del S. aureus: en cepas resistentes a met
 
 La toma con el estómago vacío es determinante: los alimentos reducen la absorción y pueden explicar fallos terapéuticos en infecciones cutáneas.
 
-- Colombia: el CUM registra dicloxacilina en cápsulas y suspensiones; verificar registro y concentración.
-- Estados Unidos: la FDA mantiene etiquetas vigentes de dicloxacilina sódica.
 - Es un medicamento de prescripción médica.
 
 ## Cuándo consultar

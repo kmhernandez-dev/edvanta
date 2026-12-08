@@ -112,16 +112,13 @@ En un ensayo con más de 24.000 personas con artritis y riesgo cardiovascular au
 
 El Código Único de Medicamentos del INVIMA registra 13 registros sanitarios vigentes con celecoxib, en cápsulas.
 
-## Evidencia y situación en Colombia
+## Qué dice la evidencia
 
 PRECISION aleatorizó a 24.081 pacientes con artrosis o artritis reumatoide y riesgo cardiovascular aumentado a celecoxib (dosis media 209 mg al día), naproxeno (852 mg) o ibuprofeno (2.045 mg), con un seguimiento medio de 34 meses.
 
 El desenlace cardiovascular primario ocurrió en 2,3 % con celecoxib, 2,5 % con naproxeno y 2,7 % con ibuprofeno; el celecoxib fue no inferior a ambos. Los eventos digestivos fueron menos con celecoxib que con naproxeno o ibuprofeno, y los renales, menos que con ibuprofeno.
 
 El metaanálisis CNT mostró que los coxibs aumentan los eventos vasculares mayores frente a placebo. La lectura conjunta: a dosis moderadas, el celecoxib no es más riesgoso para el corazón que el ibuprofeno o el naproxeno a dosis plenas, pero ninguno es inocuo.
-
-- Colombia: el CUM del INVIMA registra 13 registros sanitarios vigentes con celecoxib (código ATC M01AH01), consulta del 16-nov-2026.
-- Unión Europea: autorizado en adultos para artrosis, artritis reumatoide y espondilitis anquilosante.
 
 ## Cuándo consultar
 

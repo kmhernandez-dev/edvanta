@@ -25,6 +25,8 @@ No sirve para infecciones virales. En neumonía e infecciones de piel es importa
 
 ## Cómo funciona
 
+La claritromicina se une a la subunidad ribosomal 50S y bloquea la síntesis de proteínas bacterianas. Es bacteriostática en la mayoría de los casos, aunque puede ser bactericida frente a algunos microorganismos a concentraciones altas.
+
 Se une de forma reversible a la subunidad ribosomal 50S y bloquea la translocación del péptido en crecimiento. El resultado es la inhibición de la síntesis de proteínas y, en la mayoría de los casos, un efecto bacteriostático.
 
 Su actividad depende de la concentración y del tiempo; alcanza concentraciones altas en tejido pulmonar, tonsilas y piel, lo que explica su uso en infecciones respiratorias y cutáneas.
@@ -120,25 +122,17 @@ No se ha establecido la seguridad en el embarazo. Se usa solo si el beneficio su
 - Lactancia: se excreta en la leche; la ficha técnica recomienda interrumpir la lactancia durante el tratamiento.
 - Fertilidad: los estudios en animales no muestran efectos adversos.
 
-## Cómo actúa
-
-La claritromicina se une a la subunidad ribosomal 50S y bloquea la síntesis de proteínas bacterianas. Es bacteriostática en la mayoría de los casos, aunque puede ser bactericida frente a algunos microorganismos a concentraciones altas.
-
 ## Claritromicina en Colombia
 
 El CUM del INVIMA registra claritromicina en tabletas, suspensión y presentaciones de liberación modificada. Verifica el registro y la concentración antes de dispensar. Es un medicamento de prescripción médica.
 
-## Evidencia y situación en Colombia
+## Qué dice la evidencia
 
 La claritromicina tiene eficacia demostrada en infecciones respiratorias, de piel y en la erradicación de H. pylori cuando se combina con amoxicilina o metronidazol y un inhibidor de bomba de protones.
 
 En neumonía adquirida en la comunidad, su cobertura de atípicos la hace útil en esquemas combinados, pero la resistencia de S. pneumoniae obliga a confirmar sensibilidad en infecciones graves.
 
 La evidencia también respalda su papel en la profilaxis de Mycobacterium avium complex en pacientes con VIH y CD4 bajo, siempre con vigilancia de interacciones.
-
-- Colombia: el CUM registra claritromicina en tabletas, suspensión y liberación modificada; verificar registro y concentración.
-- Unión Europea: la claritromicina está autorizada para las indicaciones descritas.
-- Estados Unidos: la FDA mantiene etiquetas vigentes de claritromicina.
 
 ## Cuándo consultar
 

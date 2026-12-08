@@ -17,6 +17,8 @@ Según su ficha técnica, se usa para el tratamiento del dolor moderado a intens
 
 ## Cómo funciona
 
+Es un opioide: se une a los receptores del cerebro que controlan el dolor. Una parte de su efecto depende de que el hígado lo transforme en otra sustancia; por eso hay personas a las que les hace poco efecto y otras que son muy sensibles a la misma dosis.
+
 Es un analgésico de acción central y un agonista opioide puro, no selectivo, sobre los receptores μ, δ y κ, con mayor afinidad por los μ.
 
 El metabolito O-desmetiltramadol, formado por el CYP2D6, participa en el efecto. En los metabolizadores ultrarrápidos del CYP2D6 hay riesgo de toxicidad opioide incluso a dosis habituales.
@@ -96,10 +98,6 @@ No debe usarse en el embarazo: no hay datos suficientes y el uso prolongado pued
 - Embarazo: atraviesa la placenta; no hay datos suficientes y no debe usarse. El uso crónico puede causar abstinencia neonatal.
 - Lactancia: pasa cerca del 0,1 % de la dosis materna; no usar o suspender la lactancia durante el tratamiento (no suele ser necesario tras una dosis única).
 
-## Cómo actúa
-
-Es un opioide: se une a los receptores del cerebro que controlan el dolor. Una parte de su efecto depende de que el hígado lo transforme en otra sustancia; por eso hay personas a las que les hace poco efecto y otras que son muy sensibles a la misma dosis.
-
 ## Dependencia
 
 Con el uso repetido, el cuerpo se acostumbra al tramadol: puede necesitarse más dosis para el mismo efecto y aparecer síntomas al suspenderlo. Úsalo solo el tiempo indicado y comenta con tu médico si sientes que lo necesitas cada vez más.
@@ -121,14 +119,11 @@ El tramadol también existe en solución oral, conocida como gotas. La cantidad 
 
 El Código Único de Medicamentos del INVIMA registra 61 registros sanitarios vigentes que contienen tramadol, en solución oral, solución inyectable, cápsulas y tabletas, incluidas las de liberación prolongada.
 
-## Evidencia y situación en Colombia
+## Qué dice la evidencia
 
 El tramadol ocupa un lugar intermedio entre los analgésicos no opioides y los opioides potentes. Su eficacia depende en parte del CYP2D6, lo que explica por qué unos pacientes no responden y otros presentan toxicidad con la misma dosis.
 
 Las advertencias actuales de la ficha técnica sobre dependencia, uso con benzodiacepinas y gabapentinoides, y síndrome serotoninérgico obligan a revisar toda la medicación del sistema nervioso central antes de iniciarlo.
-
-- Colombia: el CUM del INVIMA registra 61 registros sanitarios vigentes que contienen tramadol, en solución oral, solución inyectable, cápsulas y tabletas, incluidas las de liberación prolongada. Consulta del 16-nov-2026.
-- Unión Europea: autorizado para el dolor moderado a intenso en adultos y mayores de 12 años.
 
 ## Cuándo consultar
 

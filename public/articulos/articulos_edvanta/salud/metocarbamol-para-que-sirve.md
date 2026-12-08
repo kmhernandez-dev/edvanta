@@ -17,6 +17,8 @@ Según su ficha técnica, se usa para el tratamiento a corto plazo de los espasm
 
 ## Cómo funciona
 
+Disminuye los reflejos que mantienen el músculo contraído, actuando en la médula espinal y el cerebro. Por eso relaja, pero también da sueño y mareo.
+
 Produce relajación muscular al inhibir la conducción refleja polisináptica en la médula espinal y los centros subcorticales; su acción podría deberse a un efecto depresor general del sistema nervioso central.
 
 Como su efecto se apoya en una depresión general del sistema nervioso central, la somnolencia y el mareo son esperables.
@@ -94,10 +96,6 @@ No se recomienda en el embarazo, sobre todo al inicio, salvo que el médico cons
 - Embarazo: no se recomienda, sobre todo al inicio, salvo que el médico considere que el beneficio supera el riesgo.
 - Lactancia: usar con precaución.
 
-## Cómo actúa
-
-Disminuye los reflejos que mantienen el músculo contraído, actuando en la médula espinal y el cerebro. Por eso relaja, pero también da sueño y mareo.
-
 ## Metocarbamol con ibuprofeno o con acetaminofén
 
 En Colombia hay productos que combinan el metocarbamol con ibuprofeno y otros que lo combinan con acetaminofén. Se usan para dolores musculares con contractura, porque suman un relajante y un analgésico. También suman sus riesgos:
@@ -117,7 +115,7 @@ Una revisión de 49 ensayos sobre relajantes musculares en el dolor lumbar encon
 
 El Código Único de Medicamentos del INVIMA registra 33 registros sanitarios vigentes que contienen metocarbamol, en tabletas, solo o combinado con ibuprofeno o acetaminofén.
 
-## Evidencia y situación en Colombia
+## Qué dice la evidencia
 
 Una revisión sistemática con metaanálisis publicada en el BMJ incluyó 49 ensayos (31 analizados cuantitativamente, 6.505 participantes) de relajantes musculares en dolor lumbar inespecífico.
 
@@ -125,7 +123,6 @@ En el dolor lumbar agudo, los antiespasmódicos no benzodiacepínicos, grupo al 
 
 La lectura práctica: si se usa, que sea por pocos días, con objetivos claros y vigilando la sedación.
 
-- Colombia: el CUM del INVIMA registra 33 registros sanitarios vigentes que contienen metocarbamol, en tabletas y tabletas recubiertas; varios lo combinan a dosis fija con ibuprofeno o con acetaminofén. Consulta del 16-nov-2026.
 - España: autorizado como Robaxin 500 mg para espasmos musculares dolorosos agudos.
 
 ## Cuándo consultar

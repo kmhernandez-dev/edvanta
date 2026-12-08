@@ -23,6 +23,8 @@ En la práctica también se formula para otros dolores con inflamación, pero si
 
 ## Cómo funciona
 
+Como todos los AINE, bloquea la producción de prostaglandinas, unas sustancias que causan dolor e inflamación. Esas mismas sustancias protegen el estómago y el riñón; por eso los beneficios y los riesgos vienen del mismo mecanismo.
+
 Como todos los AINE, inhibe la biosíntesis de prostaglandinas, mediadores de la inflamación. Su mecanismo exacto no se conoce del todo.
 
 Las mismas prostaglandinas protegen la mucosa gástrica, mantienen el flujo renal y regulan la agregación plaquetaria; por eso la eficacia y los efectos adversos vienen del mismo mecanismo.
@@ -111,24 +113,17 @@ No se debe usar en el tercer trimestre del embarazo, porque puede dañar el cora
 - Tercer trimestre: contraindicado por riesgo de cierre del ductus arterioso, hipertensión pulmonar y disfunción renal fetal, y de prolongación del parto.
 - Lactancia: no se recomienda.
 
-## Cómo actúa
-
-Como todos los AINE, bloquea la producción de prostaglandinas, unas sustancias que causan dolor e inflamación. Esas mismas sustancias protegen el estómago y el riñón; por eso los beneficios y los riesgos vienen del mismo mecanismo.
-
 ## Meloxicam en Colombia
 
 El Código Único de Medicamentos del INVIMA registra 60 registros sanitarios vigentes con meloxicam, sobre todo en tabletas, y también en solución inyectable y gel.
 
-## Evidencia y situación en Colombia
+## Qué dice la evidencia
 
 El metaanálisis de datos individuales de ensayos aleatorizados del grupo CNT mostró que los coxibs y el diclofenaco aumentan los eventos vasculares mayores en cerca de un tercio (razón de tasas 1,37 y 1,41) y que todos los AINE estudiados aumentan las complicaciones digestivas altas.
 
 El meloxicam no se evaluó por separado en ese metaanálisis; la ficha técnica reconoce un ligero aumento del riesgo trombótico arterial con dosis altas y tratamientos prolongados, igual que con otros AINE.
 
 Su ventaja práctica es la toma única diaria; su límite es la dosis máxima de 15 mg, que no debe superarse aunque el dolor persista.
-
-- Colombia: el CUM del INVIMA registra 60 registros sanitarios vigentes con meloxicam (código ATC M01AC06), sobre todo tabletas, y también solución inyectable y gel tópico. Consulta del 16-nov-2026.
-- Unión Europea: autorizado en adultos y mayores de 16 años para artrosis, artritis reumatoide y espondilitis anquilosante.
 
 ## Cuándo consultar
 

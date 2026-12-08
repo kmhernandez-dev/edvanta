@@ -28,6 +28,8 @@ No sirve para infecciones virales ni para la mayoría de las faringitis.
 
 ## Cómo funciona
 
+La doxiciclina se une a la subunidad ribosomal 30S e impide la síntesis de proteínas bacterianas. Es bacteriostática, aunque en algunos microorganismos puede tener efecto bactericida. Su alta liposolubilidad le permite penetrar bien en tejidos y células.
+
 Se une a la subunidad ribosomal 30S e impide la unión del aminoacil-ARNt al sitio A, lo que bloquea la elongación de la proteína. Es bacteriostática.
 
 Cubre rickettsias, Mycoplasma, Chlamydia, espiroquetas, Helicobacter pylori y algunos grampositivos y gramnegativos. La resistencia es frecuente en muchas bacterias.
@@ -122,25 +124,17 @@ La doxiciclina se acumula en huesos y dientes en formación. En el embarazo se e
 - Lactancia: pasa en pequeñas cantidades; la decisión debe ser médica.
 - Niños menores de 8 años: evitar salvo indicaciones graves.
 
-## Cómo actúa
-
-La doxiciclina se une a la subunidad ribosomal 30S e impide la síntesis de proteínas bacterianas. Es bacteriostática, aunque en algunos microorganismos puede tener efecto bactericida. Su alta liposolubilidad le permite penetrar bien en tejidos y células.
-
 ## Doxiciclina en Colombia
 
 El CUM del INVIMA registra doxiciclina en cápsulas y tabletas. Verifica el registro y la concentración antes de dispensar. Es un medicamento de prescripción médica.
 
-## Evidencia y situación en Colombia
+## Qué dice la evidencia
 
 La doxiciclina es el tratamiento de elección para la mayoría de las rickettsiosis y una opción clave en la enfermedad de Lyme y en infecciones por atípicos.
 
 En acné, las dosis bajas y el uso limitado en el tiempo reducen la resistencia y los efectos adversos.
 
 En malaria, se usa como profilaxis y en combinación para el tratamiento, según las guías y la resistencia local.
-
-- Colombia: el CUM registra doxiciclina en cápsulas y tabletas.
-- Unión Europea: la doxiciclina está autorizada para las indicaciones descritas.
-- Estados Unidos: la FDA mantiene etiquetas vigentes de doxiciclina.
 
 ## Cuándo consultar
 

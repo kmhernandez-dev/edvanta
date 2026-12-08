@@ -27,6 +27,8 @@ En niños mayores de 1 mes también se usa, por ejemplo, en la sinusitis aguda.
 
 ## Cómo funciona
 
+Se une a la subunidad 50S del ribosoma bacteriano y bloquea las primeras etapas de la síntesis de proteínas.
+
 Se une a la subunidad 50S del ribosoma bacteriano e inhibe las primeras etapas de la síntesis proteica, bloqueando la unión del ribosoma y la traducción.
 
 También tiene propiedades bloqueantes neuromusculares, que pueden potenciar otros bloqueantes.
@@ -83,10 +85,6 @@ Atraviesa la placenta. En el segundo y el tercer trimestre no se ha asociado con
 
 Atraviesa la placenta. En el segundo y el tercer trimestre no se ha asociado con más anomalías congénitas, pero faltan estudios en el primero: solo se usa si es estrictamente necesaria. Pasa a la leche y puede afectar la flora del lactante; no obliga a suspender la lactancia, pero es preferible otra opción.
 
-## Cómo actúa
-
-Se une a la subunidad 50S del ribosoma bacteriano y bloquea las primeras etapas de la síntesis de proteínas.
-
 ## La diarrea: cuándo preocuparse
 
 Todos los antibióticos alteran la flora del intestino, y la clindamicina puede favorecer el crecimiento de *Clostridioides difficile*, que produce toxinas y una colitis que puede ser grave, también después de terminar el tratamiento. Si aparece diarrea intensa, con sangre o moco, fiebre o dolor abdominal, suspende y consulta de inmediato. No tomes antidiarreicos por tu cuenta.
@@ -95,11 +93,11 @@ Todos los antibióticos alteran la flora del intestino, y la clindamicina puede 
 
 El Código Único de Medicamentos del INVIMA registra 61 registros sanitarios vigentes que contienen clindamicina, sola o combinada, en crema vaginal, óvulos, cápsulas, solución inyectable y gel tópico.
 
-## Evidencia y situación en Colombia
+## Qué dice la evidencia
 
 El principal mecanismo de resistencia es la mutación o la metilación del ARN 23S de la subunidad 50S, el sitio de unión del antibiótico; con menos frecuencia, la modificación del fármaco y las bombas de expulsión. Alcanza en hueso cerca del 40 % de la concentración sérica, y la ficha técnica la indica en osteomielitis e infecciones odontógenas.
 
-Colombia: 61 registros sanitarios vigentes que contienen clindamicina, sola o combinada (por ejemplo, con clotrimazol), en crema vaginal, óvulos, cápsulas, solución inyectable y gel tópico. En Estados Unidos se comercializa como Cleocin.
+En Estados Unidos se comercializa como Cleocin.
 
 ## Cuándo consultar
 

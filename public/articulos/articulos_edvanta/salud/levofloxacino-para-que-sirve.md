@@ -28,6 +28,8 @@ No es un antibiótico para gripas, faringitis virales ni infecciones por hongos.
 
 ## Cómo funciona
 
+El levofloxacino inhibe la ADN girasa y la topoisomerasa IV, enzimas que controlan el superenrollamiento y la separación del ADN bacteriano. Al bloquearlas, impide la replicación y causa la muerte de la bacteria. Es bactericida y su efecto depende de la concentración.
+
 Inhibe la ADN girasa (topoisomerasa II) y la topoisomerasa IV, enzimas que controlan el superenrollamiento y la separación del ADN. El complejo fármaco-enzima-ADN bloquea la replicación y activa la muerte celular.
 
 Es bactericida y su efecto depende de la concentración. Cubre gramnegativos, Streptococcus pneumoniae, atípicos y algunas enterobacterias; no cubre Pseudomonas de forma confiable.
@@ -130,25 +132,17 @@ No se recomienda en el embarazo ni en la lactancia, salvo que no exista una alte
 - Lactancia: se excreta en la leche; evitar o suspender la lactancia durante el tratamiento.
 - Niños y adolescentes: reservado para indicaciones específicas y valoración especializada.
 
-## Cómo actúa
-
-El levofloxacino inhibe la ADN girasa y la topoisomerasa IV, enzimas que controlan el superenrollamiento y la separación del ADN bacteriano. Al bloquearlas, impide la replicación y causa la muerte de la bacteria. Es bactericida y su efecto depende de la concentración.
-
 ## Levofloxacino en Colombia
 
 El CUM del INVIMA registra levofloxacino en tabletas, solución inyectable y solución oral. Es un medicamento de prescripción médica; verifica el registro y la concentración. Las autoridades sanitarias han emitido alertas sobre sus reacciones adversas incapacitantes; úsalo solo con indicación médica.
 
-## Evidencia y situación en Colombia
+## Qué dice la evidencia
 
 El levofloxacino tiene eficacia demostrada en neumonía adquirida en la comunidad, sinusitis, pielonefritis y prostatitis crónica, con la ventaja de una dosis diaria y buena penetración tisular.
 
 Su uso se ha restringido en infecciones leves porque las fluoroquinolonas pueden causar reacciones adversas graves e incapacitantes. Las agencias reguladoras recomiendan reservarlas para situaciones sin alternativas.
 
 En infecciones urinarias complicadas, la elección debe guiarse por el antibiograma y la resistencia local a fluoroquinolonas.
-
-- Colombia: el CUM registra levofloxacino en tabletas, solución oral y solución inyectable.
-- Unión Europea: el levofloxacino está autorizado con advertencias sobre reacciones incapacitantes.
-- Estados Unidos: la FDA mantiene alertas sobre tendinopatía, neuropatía y otros efectos graves.
 
 ## Cuándo consultar
 

@@ -22,6 +22,8 @@ Según su ficha técnica, en adultos está indicado, entre otras, para:
 
 ## Cómo funciona
 
+Es bactericida: inhibe dos enzimas que la bacteria necesita para copiar y reparar su ADN, la ADN girasa (topoisomerasa II) y la topoisomerasa IV.
+
 Es bactericida: inhibe la topoisomerasa de tipo II (ADN girasa) y la topoisomerasa de tipo IV, enzimas necesarias para la replicación, la transcripción, la reparación y la recombinación del ADN bacteriano.
 
 ## Cuánto tarda en hacer efecto
@@ -81,10 +83,6 @@ Por precaución, es preferible evitarlo en el embarazo, porque en animales jóve
 
 Los datos en embarazadas no muestran toxicidad malformativa, pero por el daño en el cartílago inmaduro observado en animales es preferible evitarlo en el embarazo. Pasa a la leche y no debe usarse durante la lactancia.
 
-## Cómo actúa
-
-Es bactericida: inhibe dos enzimas que la bacteria necesita para copiar y reparar su ADN, la ADN girasa (topoisomerasa II) y la topoisomerasa IV.
-
 ## Advertencias importantes
 
 La ficha técnica describe efectos graves que conviene conocer antes de tomarlo:
@@ -101,11 +99,9 @@ Suspende y consulta de inmediato ante dolor o inflamación de un tendón, hormig
 
 El Código Único de Medicamentos del INVIMA registra 27 registros sanitarios vigentes con ciprofloxacino, en tabletas, solución oftálmica, gotas óticas y solución inyectable.
 
-## Evidencia y situación en Colombia
+## Qué dice la evidencia
 
 La ficha técnica actual restringe su uso en la cistitis no complicada y en la exacerbación de la EPOC a los casos en que no es apropiado otro antibacteriano recomendado, por el balance entre beneficio y efectos adversos graves de las quinolonas. Antes de iniciar pide considerar la información de resistencia disponible.
-
-Colombia: 27 registros sanitarios vigentes, en tabletas, solución oftálmica, solución ótica y solución inyectable.
 
 ## Cuándo consultar
 

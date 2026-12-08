@@ -24,6 +24,8 @@ No se usa para infecciones virales ni para infecciones que requieren penicilina 
 
 ## Cómo funciona
 
+La penicilina benzatínica es una sal de penicilina G que se absorbe lentamente desde el músculo. Libera penicilina durante un período prolongado, lo que mantiene concentraciones útiles y permite esquemas de una inyección o de inyecciones espaciadas. Inhibe la síntesis de la pared bacteriana y es bactericida frente a *Treponema pallidum* y estreptococos sensibles.
+
 La penicilina G se une a las proteínas fijadoras de penicilina e inhibe la transpeptidación del peptidoglucano. La bacteria se lisa y muere; el efecto es bactericida y depende del tiempo por encima de la CMI.
 
 Es activa frente a Treponema pallidum, Streptococcus pyogenes y otros estreptococos sensibles. No cubre estafilococos productores de penicilinasa ni gramnegativos.
@@ -94,10 +96,6 @@ La penicilina benzatínica es el tratamiento de elección para la sífilis en el
 - Lactancia: pasa en pequeñas cantidades y se considera compatible; vigilar diarrea o candidiasis en el bebé.
 - Fertilidad: no se han descrito efectos adversos.
 
-## Cómo actúa
-
-La penicilina benzatínica es una sal de penicilina G que se absorbe lentamente desde el músculo. Libera penicilina durante un período prolongado, lo que mantiene concentraciones útiles y permite esquemas de una inyección o de inyecciones espaciadas. Inhibe la síntesis de la pared bacteriana y es bactericida frente a *Treponema pallidum* y estreptococos sensibles.
-
 ## Cómo se administra
 
 La dosis y el intervalo los define el médico. Como referencia:
@@ -118,7 +116,7 @@ La dosis y el intervalo los define el médico. Como referencia:
 
 El CUM del INVIMA registra penicilina benzatínica en polvo para suspensión inyectable. Es un medicamento de uso institucional y requiere fórmula médica y personal entrenado para la administración.
 
-## Evidencia y situación en Colombia
+## Qué dice la evidencia
 
 La penicilina benzatínica sigue siendo el estándar para la sífilis porque mantiene concentraciones treponemicidas durante el tiempo necesario y previene la transmisión maternoinfantil.
 
@@ -126,8 +124,6 @@ En la profilaxis de la fiebre reumática, las inyecciones cada 3 a 4 semanas red
 
 La adherencia a la profilaxis es un determinante mayor de la eficacia; la atención farmacéutica puede mejorar el cumplimiento y la continuidad.
 
-- Colombia: el CUM registra penicilina benzatínica en polvo para suspensión inyectable.
-- Estados Unidos: la FDA mantiene la etiqueta de Bicillin L-A.
 - Es un medicamento de uso institucional y requiere personal entrenado.
 
 ## Cuándo consultar

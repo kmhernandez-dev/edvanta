@@ -25,6 +25,8 @@ No es un antibiótico para infecciones urinarias comunes, faringitis, gripa ni i
 
 ## Cómo funciona
 
+Dentro del microorganismo, el secnidazol se reduce y forma compuestos reactivos que dañan el ADN. Ese mecanismo funciona en ambientes con poco oxígeno, propios de las bacterias anaerobias y de algunos parásitos.
+
 El secnidazol es un profármaco que se activa por reducción del grupo nitro dentro de microorganismos con metabolismo anaerobio. Los metabolitos reactivos dañan el ADN y otras macromoléculas, e inhiben la síntesis de ácidos nucleicos.
 
 Su actividad se dirige a bacterias anaerobias y a protozoos como Trichomonas vaginalis, Entamoeba histolytica y Giardia lamblia. No tiene actividad relevante frente a bacterias aerobias.
@@ -108,10 +110,6 @@ En el embarazo se evita el primer trimestre. En el segundo y el tercero se usa s
 - Lactancia: se excreta en la leche; se debe individualizar y, en algunos casos, suspender la lactancia durante el tratamiento.
 - Fertilidad: no se han descrito efectos relevantes en humanos.
 
-## Cómo actúa
-
-Dentro del microorganismo, el secnidazol se reduce y forma compuestos reactivos que dañan el ADN. Ese mecanismo funciona en ambientes con poco oxígeno, propios de las bacterias anaerobias y de algunos parásitos.
-
 ## Alcohol: la advertencia principal
 
 Al igual que el metronidazol, el secnidazol puede producir una reacción desagradable con el alcohol: mareo, náuseas, vómito, rubor y dolor de cabeza. Evita bebidas alcohólicas, jarabes y enjuagues con alcohol durante el tratamiento y al menos 48 horas después.
@@ -120,7 +118,7 @@ Al igual que el metronidazol, el secnidazol puede producir una reacción desagra
 
 El CUM del INVIMA registra presentaciones de secnidazol, solo y en combinaciones. Compra solo productos con registro sanitario vigente y fórmula médica. La disponibilidad y las presentaciones cambian; verifica el registro antes de dispensar.
 
-## Evidencia y situación en Colombia
+## Qué dice la evidencia
 
 La eficacia del secnidazol en vaginosis bacteriana y tricomoniasis está respaldada por ensayos clínicos y por su uso extendido dentro de la familia de los nitroimidazoles.
 
@@ -128,8 +126,6 @@ La etiqueta de Solosec describe su uso en vaginosis bacteriana en mujeres adulta
 
 La vida media prolongada permite esquemas más cortos, lo que puede mejorar la adherencia, pero no sustituye la evaluación clínica ni el diagnóstico microbiológico.
 
-- Colombia: el CUM registra secnidazol en tabletas y suspensiones; consultar la vigencia y la concentración.
-- Estados Unidos: la FDA aprobó Solosec (secnidazol) para vaginosis bacteriana.
 - La disponibilidad de presentaciones varía entre países; verificar el registro antes de dispensar.
 
 ## Cuándo consultar

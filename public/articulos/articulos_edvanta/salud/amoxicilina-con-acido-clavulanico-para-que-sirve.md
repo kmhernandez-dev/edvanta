@@ -102,11 +102,11 @@ La amoxicilina actúa sobre unas enzimas de la bacteria (las proteínas de unió
 
 El Código Único de Medicamentos del INVIMA registra 30 registros sanitarios vigentes con ácido clavulánico, en tabletas recubiertas y polvo para suspensión oral. Hay presentaciones con distintas proporciones de amoxicilina y ácido clavulánico, que no son intercambiables entre sí sin indicación médica.
 
-## Evidencia y situación en Colombia
+## Qué dice la evidencia
 
 El valor del clavulánico es inhibir betalactamasas: frente a bacterias cuya resistencia se debe a otros mecanismos, la combinación no aporta. Por eso la ficha técnica pide tener en cuenta las recomendaciones oficiales de uso de antibacterianos y la sensibilidad esperada.
 
-Colombia: 30 registros sanitarios vigentes con ácido clavulánico, en tabletas recubiertas y polvo para suspensión, con varias proporciones de amoxicilina y clavulánico. En Estados Unidos se comercializa como Augmentin.
+En Estados Unidos se comercializa como Augmentin.
 
 ## Cuándo consultar
 
