@@ -424,7 +424,7 @@ export const articulosSalud = [
   a('doxiciclina-para-que-sirve', 'contigo', 'Medicamentos',
     'Doxiciclina: para qué sirve, dosis y efectos',
     'Para qué sirve la doxiciclina (rickettsias, Lyme, atípicos, acné y clamidia), cómo tomarla sin acostarse, fotosensibilidad e interacciones con calcio y hierro.',
-    '10 min', { date: '2026-11-13', updated: '2026-11-13' }),
+    '10 min', { date: '2026-11-13', updated: '2026-12-08' }),
   a('fosfomicina-para-que-sirve', 'contigo', 'Medicamentos',
     'Fosfomicina: para qué sirve y cómo se toma',
     'Para qué sirve la fosfomicina en la cistitis no complicada, cómo tomar la dosis única de 3 g, efectos secundarios y por qué no sirve para pielonefritis.',

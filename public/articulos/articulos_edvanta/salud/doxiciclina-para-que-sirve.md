@@ -126,7 +126,15 @@ La doxiciclina se acumula en huesos y dientes en formación. En el embarazo se e
 
 ## Doxiciclina en Colombia
 
-El CUM del INVIMA registra doxiciclina en cápsulas y tabletas. Verifica el registro y la concentración antes de dispensar. Es un medicamento de prescripción médica.
+El Código Único de Medicamentos (CUM) del INVIMA tiene 15 registros sanitarios vigentes y activos de doxiciclina, consultados el 8 de diciembre de 2026. Casi todos son de 100 mg, en cápsulas duras, tabletas y tabletas recubiertas. La excepción es una cápsula de liberación prolongada de 40 mg (Oracea, registro INVIMA 2015M-0016283).
+
+| Lo que buscas | Lo que registra el INVIMA |
+| --- | --- |
+| Doxiciclina MK | Tabletas cubiertas de 100 mg de Tecnoquímicas, caja por 15 (registro INVIMA 2022M-0011191-R2). MK es la marca con la que se venden en droguerías. |
+| Doxiciclina en jarabe o suspensión | No hay ninguna presentación líquida vigente y activa. Todas son orales sólidas. |
+| Marcas comerciales | Entre otras: Vibradox, Hiclina, Dixilina, Doxiclor, Doxitrin F, Etidoxina, Fucidox, Kencycaps y Larosin. |
+
+Verifica el registro y la concentración en la caja antes de dispensar. Es un medicamento de venta con fórmula médica.
 
 ## Qué dice la evidencia
 
@@ -160,6 +168,14 @@ Evita la exposición prolongada y usa protector solar, porque la doxiciclina aum
 
 Sí, en tratamientos prolongados y con control médico. No se usa en monoterapia indefinida por el riesgo de resistencia.
 
+### ¿Hay doxiciclina en jarabe para niños?
+
+En Colombia no: el CUM no tiene ninguna presentación líquida vigente. Además, en menores de 8 años se evita porque puede manchar los dientes de forma permanente, salvo infecciones graves en las que el médico decida que el beneficio es mayor. Si tu hijo no puede tragar cápsulas, pregunta al médico por otra opción; no abras ni disuelvas la cápsula por tu cuenta.
+
+### ¿Qué es Doxiclat y para qué sirve?
+
+Doxiclat es una marca española de doxiciclina en comprimidos recubiertos de 100 mg, del laboratorio Pierre Fabre Ibérica, autorizada por la AEMPS. Tiene el mismo principio activo y los mismos usos que la doxiciclina de esta ficha. No aparece en el CUM del INVIMA, así que en Colombia no se vende con ese nombre; su equivalente son las tabletas o cápsulas de 100 mg de la tabla anterior.
+
 ### ¿Puedo acostarme después de tomarla?
 
 No. Permanece erguido al menos 30 minutos para evitar irritación del esófago.
@@ -174,7 +190,8 @@ No. Permanece erguido al menos 30 minutos para evitar irritación del esófago.
 
 1. AEMPS-CIMA. Ficha técnica de Doxiciclina Normon 100 mg comprimidos recubiertos. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/47077/FT_47077.html)
 2. DailyMed. Doxycycline hyclate capsules and tablets. [Ver fuente](https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=doxycycline)
-3. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 13-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+3. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 8-dic-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
+4. AEMPS-CIMA. Ficha técnica de Doxiclat 100 mg comprimidos recubiertos con película (Pierre Fabre Ibérica). [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/50404/FT_50404.html)
 
 - Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Doxiciclina Normon 100 mg comprimidos recubiertos [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/47077/FT_47077.html
 - Organización Mundial de la Salud. AWaRe classification of antibiotics for evaluation and monitoring of use, 2023 [Internet]. Ginebra: OMS; 2023 [citado 12 nov 2026]. Disponible en: https://www.who.int/publications/i/item/9789240080379
