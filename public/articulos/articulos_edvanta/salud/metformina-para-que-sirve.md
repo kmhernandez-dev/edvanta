@@ -1,197 +1,192 @@
-> **Importante:** La metformina es un medicamento de venta con fórmula médica. La información proviene de la ficha técnica oficial y de los Standards of Care in Diabetes 2026 de la ADA.
+La metformina (clorhidrato de metformina) es una pastilla para la diabetes tipo 2 que baja el azúcar en la sangre sin causar hipoglucemia cuando se usa sola. Se toma con las comidas: la tableta normal, de 2 a 3 veces al día, y la de liberación prolongada, una vez al día con la cena. En Colombia se consigue en tabletas de 500, 750, 850 y 1.000 mg.
+
+> **En resumen**
+> - Es de venta con fórmula médica y sirve para la diabetes tipo 2, desde los 10 años.
+> - Se toma durante o después de las comidas, empezando con dosis bajas para que el estómago se acostumbre.
+> - Las molestias digestivas son frecuentes al inicio y suelen pasar solas.
+> - Se suspende temporalmente si hay deshidratación, un examen con contraste o una cirugía.
 
 ## ¿Qué es la metformina?
 
-La metformina es la biguanida de referencia para la diabetes tipo 2, especialmente en personas con sobrepeso. Reduce la producción hepática de glucosa y mejora la sensibilidad a la insulina sin estimular su secreción, por lo que no produce hipoglucemia por sí sola. Sus principales retos son la tolerancia gastrointestinal, la función renal, el déficit de vitamina B12 y la rara pero grave acidosis láctica.
+La metformina es la biguanida de referencia para la diabetes tipo 2, especialmente en personas con sobrepeso. En la caja y en la fórmula aparece como «clorhidrato de metformina» (en España, «hidrocloruro de metformina»): es la misma sustancia, en la forma de sal que permite fabricar las tabletas.
+
+Disminuye la cantidad de glucosa que produce el hígado y ayuda a que el cuerpo responda mejor a la insulina. Como no obliga al páncreas a producir más insulina, por sí sola no hace que el azúcar baje demasiado (hipoglucemia).
 
 ## ¿Para qué sirve la metformina?
 
-La metformina sirve para tratar la diabetes tipo 2, sobre todo en personas con sobrepeso, cuando la alimentación y el ejercicio no son suficientes para controlar el azúcar en la sangre. Puede usarse sola o junto con otros medicamentos para la diabetes o con insulina. En niños desde los 10 años también puede usarse, siempre con indicación médica.
+La ficha técnica la autoriza para tratar la diabetes tipo 2, sobre todo en personas con sobrepeso, cuando la alimentación y el ejercicio no bastan para controlar el azúcar. Puede usarse sola, junto con otros medicamentos para la diabetes o con insulina. En niños desde los 10 años y adolescentes también puede usarse, siempre con indicación médica.
 
-Es uno de los medicamentos más usados en el mundo para la diabetes tipo 2 y lleva muchos años en uso. Las guías actuales la consideran una opción inicial habitual, aunque su médico puede preferir o agregar otros medicamentos si usted tiene enfermedad del corazón o de los riñones.
+Las guías de la Asociación Americana de Diabetes (ADA) de 2026 la consideran una opción inicial habitual, aunque el médico puede preferir o agregar otros medicamentos si la persona tiene enfermedad del corazón o de los riñones.
 
-## Cómo funciona
+### ¿Para qué sirve la metformina de 500 mg?
 
-La metformina disminuye la cantidad de glucosa que produce el hígado y ayuda a que el cuerpo responda mejor a la insulina. A diferencia de otros medicamentos, por sí sola no hace que el azúcar baje demasiado (hipoglucemia).
+Sirve para lo mismo que las demás: controlar la diabetes tipo 2. El número indica cuánto medicamento trae cada tableta. La de 500 mg es una de las dosis con las que la ficha técnica describe empezar el tratamiento, y también se usa cuando hace falta una dosis menor, por ejemplo cuando los riñones funcionan menos. Las de 850 y 1.000 mg permiten llegar a dosis más altas con menos tabletas.
 
-La metformina reduce la glucosa plasmática en ayunas y después de las comidas mediante tres mecanismos principales:
+### ¿La metformina sirve para bajar de peso?
 
-- Disminuye la producción hepática de glucosa al inhibir la gluconeogénesis y la glucogenólisis.
-- Aumenta la sensibilidad a la insulina en el músculo y mejora la captación y utilización periférica de glucosa.
-- Retrasa la absorción intestinal de glucosa.
+No es un medicamento para bajar de peso: su indicación es la diabetes tipo 2. Algunas personas con diabetes mantienen o pierden un poco de peso al tomarla, pero no debe usarse con ese fin ni sin fórmula médica. Si tu objetivo es bajar de peso, habla con tu médico sobre las opciones adecuadas.
 
-No estimula la secreción de insulina, por lo que no produce hipoglucemia cuando se usa sola. Puede reducir el colesterol total, el LDL y los triglicéridos, y se asocia con mantenimiento o ligera disminución del peso corporal.
+## Cómo se toma la metformina
 
-## Cuánto tarda en hacer efecto
-
-| Parámetro | Valor |
+| Presentación | Cómo se toma |
 | --- | --- |
-| Absorción | Oral, biodisponibilidad del 50 al 60 %; la absorción es saturable e incompleta  |
-| Concentración máxima | Aproximadamente 2,5 horas después de la dosis  |
-| Distribución | Se difunde a los eritrocitos; unión a proteínas despreciable  |
-| Metabolismo | No se metaboliza; se excreta sin cambios por la orina  |
-| Semivida | Aproximadamente 6,5 horas  |
-| Eliminación | Renal, por filtración glomerular y secreción tubular  |
+| Tableta normal (500, 850 o 1.000 mg) | De 2 a 3 veces al día, durante o después de las comidas |
+| Tableta de liberación prolongada (500, 750 o 1.000 mg) | Una vez al día, con la cena; se traga entera, sin partirla, masticarla ni triturarla |
 
-## Cómo se toma
+- **Empieza con dosis bajas.** La ficha técnica describe empezar con 500 u 850 mg dos o tres veces al día y ajustar a los 10 a 15 días, según la glucosa. Subir poco a poco ayuda a que el estómago se acostumbre.
+- **Tómala más o menos a la misma hora todos los días**, como recomienda MedlinePlus.
+- **Si olvidas una dosis:** tómala apenas lo recuerdes. Si ya casi es hora de la siguiente, sáltala y sigue con tu horario. No tomes doble dosis.
+- **Si ves algo parecido a una tableta en las heces:** con la de liberación prolongada puede pasar. MedlinePlus explica que es solo la cubierta vacía y que sí recibiste la dosis.
 
-- Se toma por vía oral, durante o después de las comidas.
-- El médico suele iniciar con una dosis baja y aumentarla poco a poco; esto ayuda a que el estómago se acostumbre.
-- Si olvidó una dosis, no tome doble en la siguiente; consulte al químico farmacéutico si tiene dudas.
+### ¿Puedo tomar la metformina con el estómago vacío?
+
+Es mejor no. La ficha técnica indica tomarla durante o después de las comidas, porque así se reducen las náuseas, la diarrea y el dolor de estómago. Si tu fórmula dice otra cosa, sigue la indicación de tu médico.
+
+## Dosis de metformina
+
+Estas son las dosis que describe la ficha técnica española. Sirven para entender una fórmula, no para elegir una dosis: la define el médico según la glucosa y la función de los riñones. No cambies la dosis por tu cuenta.
+
+| Situación | Lo que describe la ficha técnica |
+| --- | --- |
+| Inicio en adultos | 500 u 850 mg, 2 o 3 veces al día |
+| Ajuste | A los 10 a 15 días, según la glucosa |
+| Dosis máxima en adultos | 3 g al día, repartidos en 3 tomas |
+| Niños desde los 10 años | Empezar con 500 u 850 mg una vez al día; máximo 2 g al día en 2 o 3 tomas |
+
+**Según la función de los riñones** (tasa de filtración glomerular, TFG), la ficha técnica limita la dosis máxima diaria:
+
+| TFG (ml/min) | Dosis máxima al día |
+| --- | --- |
+| 60 a 89 | 3.000 mg |
+| 45 a 59 | 2.000 mg |
+| 30 a 44 | 1.000 mg |
+| Menos de 30 | No se usa |
+
+Por eso el médico mide la función de los riñones antes de empezar y al menos una vez al año; en personas mayores o con más riesgo, cada 3 a 6 meses.
 
 ## Efectos secundarios
 
-Según la ficha técnica, los efectos más frecuentes son digestivos: náuseas, vómito, diarrea, dolor de estómago y pérdida del apetito. Suelen aparecer al comienzo y desaparecen solos en la mayoría de las personas. Tomarla con las comidas y aumentar la dosis poco a poco ayuda. También puede cambiar el sabor de los alimentos.
+**Muy frecuentes:** náuseas, vómito, diarrea, dolor de estómago y pérdida del apetito. Aparecen sobre todo al comienzo y desaparecen solos en la mayoría de las personas. Tomarla con las comidas y subir la dosis poco a poco ayuda.
 
-Con el uso prolongado, la metformina puede disminuir la absorción de vitamina B12. Si siente hormigueo en los pies, cansancio o le encuentran anemia, comente a su médico que toma metformina, para que valore medir la vitamina B12.
+**Frecuentes:** cambios en el sabor de los alimentos.
 
-Un efecto muy raro pero grave es la acidosis láctica. Es más probable si los riñones dejan de funcionar bien de repente, por ejemplo por deshidratación. Sus señales son falta de aire, dolor abdominal, calambres, debilidad intensa y sensación de frío. Si las presenta, busque atención médica de inmediato.
+**Con el uso prolongado:** puede disminuir la absorción de vitamina B12. Si sientes hormigueo en los pies, cansancio o te encuentran anemia, recuerda a tu médico que tomas metformina, para que valore medir la vitamina B12.
 
-Las reacciones adversas más frecuentes son gastrointestinales y aparecen al inicio del tratamiento: náuseas, vómitos, diarrea, dolor abdominal y pérdida de apetito. Suelen mejorar con el tiempo, con tomas más frecuentes y con un aumento lento de la dosis.
+**Muy rara pero grave: acidosis láctica.** Es más probable si los riñones dejan de funcionar bien de repente, por ejemplo por deshidratación. Sus señales son falta de aire, dolor abdominal, calambres, debilidad intensa y sensación de frío. Si las tienes, deja de tomarla y busca atención médica de inmediato.
 
-- Muy frecuentes: trastornos gastrointestinales como náuseas, vómitos, diarrea, dolor abdominal y pérdida de apetito.
-- Frecuentes: alteraciones del gusto.
-- Muy raras: acidosis láctica, reducción de la absorción de vitamina B12, alteración de las pruebas hepáticas o hepatitis, eritema, prurito y urticaria.
+## Cuándo se suspende temporalmente
 
-La acidosis láctica es una urgencia médica. Se sospecha con síntomas inespecíficos en un paciente de riesgo y se confirma con pH bajo, lactato elevado y alteración del equilibrio ácido-base.
+La ficha técnica indica suspenderla:
+
+- **Antes de un examen con medio de contraste yodado** (algunas tomografías y cateterismos), o en el momento del examen.
+- **En el momento de una cirugía** con anestesia general, raquídea o epidural.
+- **Si tienes vómito, diarrea intensa o fiebre alta** y no puedes tomar líquidos, porque la deshidratación afecta los riñones. Consulta a tu médico.
+
+No se reinicia hasta al menos 48 horas después del examen o de la cirugía (o hasta que vuelvas a comer, en el caso de la cirugía), y solo cuando el médico confirme que los riñones funcionan bien.
 
 ## Interacciones
 
-Informe si toma o va a tomar:
-- Alcohol: aumenta el riesgo de acidosis láctica; evite el consumo excesivo.
-- Antiinflamatorios como ibuprofeno o naproxeno, diuréticos o medicamentos para la presión: pueden afectar los riñones.
-- Corticoides: pueden subir el azúcar.
-- Otros medicamentos que pueden aumentar los niveles de metformina, como cimetidina, dolutegravir o trimetoprim.
-
-| Medicamento o situación | Efecto | Qué hacer |
+| Medicamento o situación | Qué pasa | Qué hacer |
 | --- | --- | --- |
-| Alcohol | Aumenta el riesgo de acidosis láctica, sobre todo con ayuno o enfermedad hepática | Evitar el consumo excesivo  |
-| Medios de contraste yodados | Pueden precipitar nefropatía y acumulación de metformina | Suspender antes o en el momento y reanudar tras 48 horas con función renal estable  |
-| Antiinflamatorios, IECA, ARA-II, diuréticos | Pueden alterar la función renal y aumentar el riesgo de acidosis láctica | Vigilar la función renal al iniciarlos o cambiar la dosis  |
-| Glucocorticoides y simpaticomiméticos | Aumentan la glucosa | Controlar más frecuentemente y ajustar si hace falta  |
-| Inhibidores de OCT1 (verapamilo) | Pueden reducir la eficacia de la metformina | Vigilar la respuesta glucémica  |
-| Inductores de OCT1 (rifampicina) | Pueden aumentar la absorción y la eficacia | Vigilar la glucemia  |
-| Inhibidores de OCT2 (cimetidina, dolutegravir, ranolazina, trimetoprim, vandetanib, isavuconazol) | Pueden reducir la eliminación de metformina y aumentar sus concentraciones | Precaución, sobre todo en insuficiencia renal; considerar ajuste  |
+| Alcohol | Aumenta el riesgo de acidosis láctica, sobre todo con ayuno o enfermedad del hígado | Evitar el consumo excesivo |
+| Medios de contraste yodados | Pueden dañar el riñón y acumular metformina | Suspender antes o en el momento y reanudar tras 48 horas con función renal estable |
+| Antiinflamatorios, IECA, ARA-II, diuréticos | Pueden alterar la función renal | Vigilar la función renal al iniciarlos o cambiar la dosis |
+| Corticoides y simpaticomiméticos | Suben la glucosa | Controlar la glucosa con más frecuencia |
+| Verapamilo (inhibidor de OCT1) | Puede reducir el efecto de la metformina | Vigilar la glucosa |
+| Rifampicina (inductor de OCT1) | Puede aumentar su efecto | Vigilar la glucosa |
+| Cimetidina, dolutegravir, ranolazina, trimetoprim, vandetanib, isavuconazol (inhibidores de OCT2) | Pueden aumentar la metformina en sangre | Precaución, sobre todo si los riñones funcionan menos |
 
-## Quién no debe tomarlo
+## Quién no debe tomarla
 
 La ficha técnica indica que no se debe usar en estos casos:
+
 - Alergia a la metformina o a los componentes de la tableta.
-- Acidosis metabólica aguda (como la cetoacidosis diabética) o precoma diabético.
-- Enfermedad renal grave.
+- Acidosis metabólica aguda de cualquier tipo (incluida la cetoacidosis diabética) o precoma diabético.
+- Enfermedad renal grave (TFG menor de 30 ml/min).
 - Situaciones agudas que pueden afectar el riñón, como deshidratación, infección grave o shock.
 - Enfermedades que reducen el oxígeno en los tejidos, como insuficiencia cardiaca descompensada, insuficiencia respiratoria o infarto reciente.
 - Enfermedad del hígado, intoxicación por alcohol o alcoholismo.
-Por eso su médico revisará la función de sus riñones antes de iniciarla y al menos una vez al año.
-
-Contraindicaciones de la ficha técnica:
-
-- Hipersensibilidad a la metformina o a los excipientes.
-- Acidosis metabólica aguda de cualquier tipo, incluida la acidosis láctica y la cetoacidosis diabética.
-- Precoma diabético.
-- Insuficiencia renal grave (TFG <30 ml/min).
-- Situaciones agudas que puedan alterar la función renal: deshidratación, infección grave, shock.
-- Enfermedad que pueda provocar hipoxia tisular: insuficiencia cardíaca descompensada, insuficiencia respiratoria, infarto de miocardio reciente, shock.
-- Insuficiencia hepática, intoxicación alcohólica aguda y alcoholismo.
-
-Advertencias principales:
-
-- Acidosis láctica: muy rara pero grave; puede aparecer con empeoramiento agudo de la función renal, enfermedad cardiorrespiratoria o sepsis. Síntomas como disnea, dolor abdominal, calambres, astenia e hipotermia obligan a suspender y buscar atención inmediata.
-- Función renal: evaluar la TFG antes de iniciar y al menos una vez al año; con mayor frecuencia en personas mayores o con riesgo de progresión renal.
-- Insuficiencia cardíaca: se puede usar en la insuficiencia cardíaca crónica estable con monitorización; está contraindicada en la insuficiencia cardíaca aguda o inestable.
-- Déficit de vitamina B12: el uso prolongado reduce su absorción; considerar la causa en anemia megaloblástica.
-- Enfermedades mitocondriales: no se recomienda por el riesgo de acidosis láctica y complicaciones neurológicas.
-- Población pediátrica: confirmar el diagnóstico de diabetes tipo 2 antes de iniciar y vigilar el crecimiento y la pubertad.
 
 ## Embarazo, lactancia y niños
 
-Si está embarazada o planea estarlo, consulte a su médico: la ficha técnica recomienda usar insulina para controlar la glucosa durante el embarazo. La metformina pasa a la leche materna y la ficha técnica no recomienda la lactancia durante el tratamiento. Su médico le indicará qué hacer en su caso.
+- **Embarazo:** la información disponible no sugiere un aumento de malformaciones, pero la ficha técnica recomienda controlar la diabetes con insulina durante el embarazo. Si estás embarazada o planeas estarlo, consulta a tu médico.
+- **Lactancia:** la metformina pasa a la leche materna y la ficha técnica no recomienda la lactancia durante el tratamiento.
+- **Niños:** desde los 10 años, con diagnóstico confirmado de diabetes tipo 2 y vigilancia del crecimiento y la pubertad.
 
-- Embarazo: la información limitada no sugiere un aumento de malformaciones, pero se recomienda tratar la diabetes con insulina durante el embarazo para mantener la glucosa lo más cerca posible de la normalidad.
-- Lactancia: la metformina pasa a la leche materna; no se han observado efectos adversos en los lactantes, pero la información es limitada y no se recomienda la lactancia durante el tratamiento.
+## Metformina en Colombia: presentaciones
 
-## ¿Qué significa "metformina 850" o "metformina 500 mg"?
+El Código Único de Medicamentos (CUM) del INVIMA tiene 39 registros sanitarios vigentes y activos de metformina sola, consultados el 8 de diciembre de 2026.
 
-Los números indican la cantidad de medicamento en cada tableta (500, 850 o 1.000 mg). La dosis que usted debe tomar, cuántas veces al día y si debe aumentarse la define su médico, según su glucosa y la función de sus riñones. No cambie la dosis por su cuenta.
+| Concentración | Presentaciones registradas |
+| --- | --- |
+| 500 mg | Tabletas recubiertas y tabletas de liberación prolongada |
+| 750 mg | Tabletas de liberación prolongada |
+| 850 mg | Tabletas y tabletas recubiertas |
+| 1.000 mg | Tabletas recubiertas y tabletas de liberación prolongada |
 
-## ¿Cuándo se suspende temporalmente?
+También hay 54 registros de metformina combinada con otro antidiabético en la misma tableta: con sitagliptina (15), vildagliptina (11), glibenclamida u otras sulfonilureas (10), linagliptina (10), dapagliflozina (6) y empagliflozina (2). Revisa en la caja la concentración y si es de liberación prolongada, porque cambia la forma de tomarla.
 
-Consulte a su médico o al químico farmacéutico, porque puede ser necesario suspenderla por un tiempo, si:
-- Tiene vómito, diarrea intensa o fiebre alta y no puede tomar líquidos.
-- Le van a hacer un examen con medio de contraste yodado (por ejemplo, algunas tomografías).
-- Le van a hacer una cirugía con anestesia general, raquídea o epidural.
-La ficha técnica indica que, en estos casos, no se reinicia hasta al menos 48 horas después y cuando el médico confirme que los riñones funcionan bien.
-
-## ¿La metformina sirve para bajar de peso?
-
-La metformina no es un medicamento para bajar de peso. Su indicación es la diabetes tipo 2. Algunas personas con diabetes pierden un poco de peso al tomarla, pero no debe usarse con ese fin sin fórmula médica. Si su objetivo es bajar de peso, hable con su médico sobre las opciones adecuadas para usted.
-
-## Consejos prácticos
-
-- Tome la metformina con las comidas.
-- No la suspenda por su cuenta si tiene molestias leves: consulte primero.
-- Lleve sus exámenes de riñón y de HbA1c a los controles.
-- Guarde las tabletas en su empaque original, fuera del alcance de los niños.
-
-## Evidencia y situación en Colombia
+## Qué dice la evidencia
 
 El estudio UKPDS 34 evaluó a adultos con diabetes tipo 2 y sobrepeso que no lograban el control con dieta sola. La metformina redujo, frente a la dieta sola:
 
 | Resultado | Metformina | Dieta sola |
 | --- | --- | --- |
-| Complicaciones relacionadas con la diabetes | 29,8 casos por 1.000 pacientes-año | 43,3 casos por 1.000 pacientes-año  |
-| Mortalidad relacionada con la diabetes | 7,5 casos por 1.000 pacientes-año | 12,7 casos por 1.000 pacientes-año  |
-| Mortalidad por cualquier causa | 13,5 casos por 1.000 pacientes-año | 20,6 casos por 1.000 pacientes-año  |
-| Infarto de miocardio | 11 casos por 1.000 pacientes-año | 18 casos por 1.000 pacientes-año  |
+| Complicaciones relacionadas con la diabetes | 29,8 casos por 1.000 pacientes-año | 43,3 casos por 1.000 pacientes-año |
+| Mortalidad relacionada con la diabetes | 7,5 casos por 1.000 pacientes-año | 12,7 casos por 1.000 pacientes-año |
+| Mortalidad por cualquier causa | 13,5 casos por 1.000 pacientes-año | 20,6 casos por 1.000 pacientes-año |
+| Infarto de miocardio | 11 casos por 1.000 pacientes-año | 18 casos por 1.000 pacientes-año |
 
-El beneficio se observó en el grupo con sobrepeso tratado como primera línea; no se demostró el mismo efecto cuando la metformina se usó como segunda línea después de una sulfonilurea. Ese matiz es importante para interpretar la evidencia y para elegir el momento de inicio.
+El beneficio se observó en el grupo con sobrepeso tratado como primera línea; no se demostró el mismo efecto cuando la metformina se usó como segunda línea después de una sulfonilurea.
 
-- Colombia: el CUM registra múltiples presentaciones de metformina, sola y en combinaciones con otros antidiabéticos.
-- Unión Europea: la metformina está autorizada para las indicaciones descritas en la ficha técnica.
-- Estados Unidos: la FDA tiene etiquetas vigentes de metformina y de sus combinaciones; las indicaciones pueden variar.
+## Consejos prácticos
+
+- Lleva tus exámenes de riñón y de hemoglobina glicosilada (HbA1c) a los controles.
+- No la suspendas por tu cuenta si tienes molestias leves: consulta primero.
+- Guarda las tabletas en su empaque original, fuera del alcance de los niños.
 
 ## Cuándo consultar
 
-Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
+Busca atención de inmediato si tienes falta de aire, dolor abdominal fuerte, calambres, debilidad intensa o sensación de frío. Consulta pronto si tienes vómito o diarrea que no te dejan tomar líquidos, hormigueo en los pies o cansancio persistente.
 
-Si estás embarazada, en lactancia, tienes enfermedad renal o hepática, tomas anticoagulantes o tienes varias enfermedades crónicas, consulta antes de empezar cualquier medicamento.
+Si estás embarazada, en lactancia, tienes enfermedad del riñón o del hígado o tomas varios medicamentos, consulta antes de empezar cualquier medicamento.
 
 ## Para profesionales
 
-La monografía de [metformina](/vademecum/metformina) en el vademécum de Edvanta desarrolla la farmacocinética, la acidosis láctica, el déficit de vitamina B12, el ajuste según la TFG y la atención farmacéutica con el modelo de Minnesota. El grupo de [medicamentos para la diabetes tipo 2](/vademecum/medicamentos-para-la-diabetes-tipo-2) la compara con la empagliflozina y la sitagliptina.
+La monografía de [metformina](/vademecum/metformina) en el vademécum de Edvanta desarrolla la farmacocinética, el mecanismo de acción, la acidosis láctica, el déficit de vitamina B12, el ajuste según la TFG y la atención farmacéutica con el modelo de Minnesota. El grupo de [medicamentos para la diabetes tipo 2](/vademecum/medicamentos-para-la-diabetes-tipo-2) la compara con la [empagliflozina](/articulos/empagliflozina-para-que-sirve) y la sitagliptina. Para estudiar el tratamiento completo, está el [Curso de Farmacoterapia de la Diabetes](/curso-de-farmacoterapia-de-la-diabetes).
 
 ## Preguntas frecuentes
 
 ### ¿La metformina es insulina?
 
-No. La metformina es un medicamento oral que ayuda a controlar la glucosa; la insulina es una hormona que se administra por inyección. La metformina puede combinarse con insulina si el médico lo indica.
-
-### ¿Puedo tomarla con el estómago vacío?
-
-Es mejor tomarla durante o después de las comidas para reducir las molestias digestivas. Si tu fórmula indica otra cosa, sigue la indicación de tu médico o del prospecto.
+No. La metformina es un medicamento oral que ayuda a controlar la glucosa; la insulina es una hormona que se aplica en inyección. La metformina puede combinarse con insulina si el médico lo indica.
 
 ### ¿La metformina daña los riñones?
 
-No se considera que cause daño renal, pero no se usa en enfermedad renal grave y exige control de la función renal. Si tienes vómito, diarrea intensa o te van a hacer un examen con contraste, pregunta si debes suspenderla temporalmente.
+No se considera que cause daño renal, pero se elimina por el riñón: por eso no se usa en enfermedad renal grave, la dosis se ajusta según la función renal y se suspende temporalmente en situaciones de riesgo, como la deshidratación o un examen con contraste.
 
-### ¿Sirve para bajar de peso?
+### ¿Qué diferencia hay entre la metformina normal y la de liberación prolongada?
 
-No es un medicamento indicado para bajar de peso. Su uso es para la diabetes tipo 2. Algunas personas pierden algo de peso, pero no debe usarse con fines estéticos ni sin fórmula médica.
+Tienen el mismo principio activo. La normal se toma de 2 a 3 veces al día con las comidas; la de liberación prolongada libera el medicamento poco a poco y se toma una vez al día con la cena, entera. No se cambia una por otra sin indicación médica.
+
+### ¿Qué es el clorhidrato de metformina?
+
+Es el nombre completo de la metformina en las cajas y fórmulas: la metformina unida a ácido clorhídrico, en forma de sal. Las dosis que ves (500, 850 o 1.000 mg) se refieren al clorhidrato de metformina.
 
 ## Artículos relacionados
 
 - [Monografía de Metformina en el vademécum](/vademecum/metformina)
 - [Diabetes tipo 2: tratamiento y seguimiento](/articulos/diabetes-tipo-2-tratamiento)
 - [Medicamentos para la diabetes tipo 2: preguntas frecuentes](/articulos/medicamentos-diabetes-tipo-2-preguntas-frecuentes)
+- [Empagliflozina: para qué sirve](/articulos/empagliflozina-para-que-sirve)
 
 ## Fuentes
 
-- [Ficha técnica Metformina Cinfa 850 mg comprimidos recubiertos con película EFG (AEMPS-CIMA)](https://cima.aemps.es/cima/dochtml/ft/68167/FT_68167.html)
-- [ADA. 9. Pharmacologic Approaches to Glycemic Treatment: Standards of Care in Diabetes—2026 (texto completo en PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12690185)
-
-- Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Metformina Cinfa 850 mg comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/68167/FT_68167.html
+- Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Metformina Cinfa 850 mg comprimidos recubiertos con película EFG (revisión de marzo de 2025) [Internet]. Madrid: AEMPS; [citado 8 dic 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/68167/FT_68167.html](https://cima.aemps.es/cima/dochtml/ft/68167/FT_68167.html)
+- MedlinePlus en español. Metformina (actualizado el 15 nov 2026) [Internet]. Bethesda: Biblioteca Nacional de Medicina de EE. UU.; [citado 8 dic 2026]. Disponible en: [https://medlineplus.gov/spanish/druginfo/meds/a696005-es.html](https://medlineplus.gov/spanish/druginfo/meds/a696005-es.html)
+- American Diabetes Association Professional Practice Committee. 9. Pharmacologic Approaches to Glycemic Treatment: Standards of Care in Diabetes—2026 [Internet]. [citado 12 nov 2026]. Disponible en: [https://pmc.ncbi.nlm.nih.gov/articles/PMC12690185](https://pmc.ncbi.nlm.nih.gov/articles/PMC12690185)
 - UK Prospective Diabetes Study (UKPDS) Group. Effect of intensive blood-glucose control with metformin on complications in overweight patients with type 2 diabetes (UKPDS 34). Lancet. 1998;352(9131):854-65. doi:10.1016/S0140-6736(98)07037-8
-- Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 nov 2026]. Disponible en: https://www.datos.gov.co/d/i7cb-raxc
+- Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 8 dic 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
 - Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
 
 ## Sobre este artículo
