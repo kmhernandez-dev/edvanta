@@ -68,6 +68,9 @@ import { createDiskStorage } from './lib/aula/storage.js';
 import { parseAdminEmails, parseAdminHashes } from './lib/aula/accounts.js';
 import { sendEmail, fromWithName } from './lib/resend.js';
 import { correrEmbudoProgramado } from './lib/aula/embudo-programado.js';
+import { configDeCampana, correrCampana } from './lib/aula/campana-gestion-calidad.js';
+import { secretoDeBajas } from './lib/aula/bajas.js';
+import { crearRutasDeBajas } from './routes/correos-baja.js';
 import { crearWebhookHotmart } from './routes/hotmart-webhook.js';
 
 const PORT = parseInt(process.env.PORT || '3000', 10);
@@ -404,7 +407,7 @@ const aulaDb = fromPgPool(pool);
 const aulaStorage = createDiskStorage(process.env.AULA_STORAGE_DIR || './.data/aula');
 const aulaAdminHashes = parseAdminHashes(process.env.AULA_ADMIN_EMAIL_HASHES);
 const aulaMailer = {
-  send: ({ to, subject, html }) => sendEmail({ to, subject, html, from: fromWithName('Edvanta') || undefined }),
+  send: ({ to, subject, html, headers }) => sendEmail({ to, subject, html, headers, from: fromWithName('Edvanta') || undefined }),
 };
 app.use('/api/aula', createAulaRouter({
   db: aulaDb,
@@ -420,6 +423,10 @@ app.use('/api/aula', createAulaRouter({
 // Ventas de guías: Hotmart avisa compras, reembolsos y carritos
 // abandonados (HOTMART_HOTTOK en Coolify; ver routes/hotmart-webhook.js).
 app.use('/api/hotmart/webhook', crearWebhookHotmart({ db: aulaDb }));
+
+// Baja de los correos comerciales con un clic (Ley 1581): el enlace de
+// cada correo de campaña y el List-Unsubscribe de Gmail y Apple Mail.
+app.use('/api/correos', crearRutasDeBajas({ db: aulaDb, secreto: secretoDeBajas(), siteUrl: SITIO_PUBLICO }));
 
 // La portada de un curso publicado es pública. Va aquí abajo porque
 // necesita el almacenamiento del aula, que se crea unas líneas antes.
@@ -553,6 +560,27 @@ async function start() {
     };
     setTimeout(vuelta, 3 * 60 * 1000);
     setInterval(vuelta, 60 * 60 * 1000);
+  }
+
+  // Campaña del Curso de Gestión de Calidad (lib/aula/campana-gestion-calidad.js).
+  // CAMPANA_GESTION_CALIDAD=simular solo cuenta; =enviar envía por tandas;
+  // sin valor no hace nada. El log lleva solo números, nunca correos.
+  const campana = configDeCampana();
+  if (process.env.DATABASE_URL && campana.modo) {
+    const vueltaCampana = async () => {
+      try {
+        const { corrio, resultado } = await conCandado(pool, CANDADOS.CAMPANA, () => correrCampana(aulaDb, aulaMailer, {
+          ...campana,
+          siteUrl: SITIO_PUBLICO,
+          secreto: secretoDeBajas(),
+        }));
+        if (corrio) console.log(JSON.stringify({ level: 'info', msg: 'Campaña Gestión de Calidad', ...resultado }));
+      } catch (e) {
+        console.error(JSON.stringify({ level: 'error', msg: 'Falló la campaña Gestión de Calidad', error: e.message }));
+      }
+    };
+    setTimeout(vueltaCampana, 5 * 60 * 1000);
+    setInterval(vueltaCampana, 60 * 60 * 1000);
   }
 }
 

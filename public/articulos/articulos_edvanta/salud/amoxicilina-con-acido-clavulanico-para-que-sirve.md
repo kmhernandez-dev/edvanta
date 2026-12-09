@@ -11,8 +11,6 @@ La amoxicilina con ácido clavulánico es un antibiótico que combina una penici
 
 La combinación de amoxicilina con ácido clavulánico amplía el espectro de la amoxicilina a bacterias productoras de betalactamasas sensibles al clavulánico. Se usa en infecciones respiratorias altas y bajas, urinarias, de piel, dentales y óseas. Sus puntos críticos son la alergia a betalactámicos, la hepatotoxicidad y la elección de la presentación para no dar dosis innecesarias de clavulánico.
 
-Pertenece al grupo farmacológico de Penicilina con inhibidor de betalactamasas.
-
 ## ¿Para qué sirve la amoxicilina con ácido clavulánico?
 
 Según su ficha técnica, está indicada en adultos y niños para:
@@ -104,19 +102,11 @@ La amoxicilina actúa sobre unas enzimas de la bacteria (las proteínas de unió
 
 El Código Único de Medicamentos del INVIMA registra 30 registros sanitarios vigentes con ácido clavulánico, en tabletas recubiertas y polvo para suspensión oral. Hay presentaciones con distintas proporciones de amoxicilina y ácido clavulánico, que no son intercambiables entre sí sin indicación médica.
 
-## Evidencia y situación en Colombia
+## Qué dice la evidencia
 
 El valor del clavulánico es inhibir betalactamasas: frente a bacterias cuya resistencia se debe a otros mecanismos, la combinación no aporta. Por eso la ficha técnica pide tener en cuenta las recomendaciones oficiales de uso de antibacterianos y la sensibilidad esperada.
 
-Colombia: 30 registros sanitarios vigentes con ácido clavulánico, en tabletas recubiertas y polvo para suspensión, con varias proporciones de amoxicilina y clavulánico. En Estados Unidos se comercializa como Augmentin.
-
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
+En Estados Unidos se comercializa como Augmentin.
 
 ## Cuándo consultar
 
@@ -146,18 +136,9 @@ La ficha técnica indica que estos comprimidos no se pueden partir; en niños pe
 
 La ficha técnica no describe una interacción específica con el alcohol, pero el alcohol empeora las molestias digestivas y no ayuda a recuperarse. Lo prudente es evitarlo durante el tratamiento.
 
-### ¿Se puede usar Amoxicilina con ácido clavulánico en el embarazo?
-
-Debe evitarse en el embarazo salvo que el médico lo considere esencial, por un estudio que asoció su uso en rotura prematura de membranas con más enterocolitis necrosante neonatal. Ambos componentes pasan a la leche y pueden causar diarrea o candidiasis en el lactante.
-
-### ¿Qué efectos secundarios de Amoxicilina con ácido clavulánico son graves?
-
-Las más notificadas son diarrea, náuseas y vómito; también es frecuente la candidiasis mucocutánea. Son posibles las reacciones alérgicas, la hepatitis colestásica y la colitis asociada a antibióticos.
-
 ## Artículos relacionados
 
 - [Monografía de Amoxicilina con ácido clavulánico en el vademécum](/vademecum/amoxicilina-acido-clavulanico)
-- [Amoxicilina con ácido clavulánico para qué sirve (para pacientes)](/articulos/amoxicilina-con-acido-clavulanico-para-que-sirve)
 - [Amoxicilina para qué sirve](/articulos/amoxicilina-para-que-sirve)
 
 ## Fuentes

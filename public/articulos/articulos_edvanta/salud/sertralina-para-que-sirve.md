@@ -10,8 +10,6 @@ La sertralina es un antidepresivo del grupo de los inhibidores selectivos de la 
 
 La sertralina es uno de los antidepresivos más usados. Es un inhibidor selectivo de la recaptación de serotonina indicado en episodios depresivos mayores y su prevención, trastorno de angustia, trastorno obsesivo-compulsivo (también de 6 a 17 años), ansiedad social y estrés postraumático. Se inicia con 50 mg al día en depresión y TOC, o con 25 mg en angustia, ansiedad social y estrés postraumático para reducir la ansiedad inicial, y se ajusta en pasos de 50 mg cada semana como mínimo, hasta 200 mg. Su semivida de 24 horas permite una toma diaria. El farmacéutico vigila tres riesgos: el síndrome serotoninérgico con otros serotoninérgicos, el sangrado con AINE o anticoagulantes, y los síntomas de retirada si se suspende de golpe.
 
-Pertenece al grupo farmacológico de Antidepresivo inhibidor selectivo de la recaptación de serotonina (ISRS).
-
 ## ¿Para qué sirve la sertralina?
 
 - Depresión.
@@ -88,14 +86,6 @@ Su ficha técnica respalda un abanico amplio de trastornos depresivos y de ansie
 - Colombia: 33 registros sanitarios vigentes con el código ATC N06AB06; consulta del 16-nov-2026.
 - España: autorizada como Besitran 50 mg y 100 mg comprimidos y 20 mg/ml concentrado oral.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
@@ -120,22 +110,9 @@ No produce adicción como las benzodiacepinas, pero sí síntomas de retirada si
 
 El médico a veces los combina al inicio, por poco tiempo. El clonazepam sí genera dependencia; úsalo solo como esté indicado.
 
-### ¿Cuánto tarda en hacer efecto Sertralina?
-
-4,5 a 8,4 horas  Su efecto se mantiene mientras el medicamento permanece en el cuerpo; la semivida es de 24 horas: los cambios de dosis se hacen cada semana o más. La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Sertralina en el embarazo?
-
-- Embarazo: no hay estudios bien controlados; una cantidad importante de datos no mostró malformaciones atribuibles a la sertralina. - Los ISRS pueden aumentar el riesgo de hemorragia posparto.
-
-### ¿Qué efectos secundarios de Sertralina son graves?
-
-Las náuseas son la reacción adversa más frecuente. En la ansiedad social, la insuficiencia eyaculatoria apareció en el 14 % de los hombres con sertralina frente al 0 % con placebo. Muchas reacciones dependen de la dosis y son transitorias.
-
 ## Artículos relacionados
 
 - [Monografía de Sertralina en el vademécum](/vademecum/sertralina)
-- [Sertralina: para qué sirve](/articulos/sertralina-para-que-sirve)
 - [Fluoxetina: farmacología](/vademecum/fluoxetina)
 - [Salud mental y sistema nervioso](/vademecum/salud-mental-y-sistema-nervioso)
 

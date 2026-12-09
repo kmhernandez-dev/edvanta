@@ -590,6 +590,91 @@ const REVISADOS_POR_KARLA_2026_12_03 = [
   'dipirona-para-que-sirve',
 ];
 
+/**
+ * 6 de diciembre de 2026: Karla aprobó por escrito publicar amoxicilina
+ * reescrita («Sí, publícala») después de ver las afirmaciones con su fuente:
+ * ficha técnica de Clamoxyl (AEMPS, revisión de diciembre de 2024), guía de
+ * faringitis estreptocócica de los CDC (18-nov-2025) y presentaciones del CUM
+ * (ATC J01CA04, 72 registros vigentes).
+ */
+const KARLA_2026_12_06 = { ...KARLA_2026_11_09, reviewedAt: '2026-12-06' };
+
+const REVISADOS_POR_KARLA_2026_12_06 = [
+  'amoxicilina-para-que-sirve',
+];
+
+/**
+ * 7 de diciembre de 2026: Karla aprobó por escrito publicar diclofenaco y
+ * cefalexina reescritos («Sí, publícalos») después de ver las afirmaciones con
+ * su fuente: fichas de la AEMPS (Diclofenaco Normon 50 mg, ago-2025; Voltadol
+ * gel, ago-2024), revisión Cochrane CD004768 (2015), etiqueta FDA de
+ * cefalexina (oct-2026), guía de los CDC (nov-2025) y el CUM.
+ */
+const KARLA_2026_12_07 = { ...KARLA_2026_11_09, reviewedAt: '2026-12-07' };
+
+const REVISADOS_POR_KARLA_2026_12_07 = [
+  'diclofenaco-para-que-sirve',
+  'cefalexina-para-que-sirve',
+];
+
+/**
+ * 8 de diciembre de 2026: Karla aprobó por escrito («mejora») la limpieza de
+ * restos de plantilla en 46 fichas «para qué sirve», después de ver la muestra
+ * de omeprazol: solo se quitó texto generado (sección «Errores frecuentes»
+ * genérica, 3 preguntas copiadas del cuerpo, enlace a sí mismo y la frase de
+ * grupo farmacológico). No se agregó ninguna afirmación clínica.
+ */
+const KARLA_2026_12_08 = { ...KARLA_2026_11_09, reviewedAt: '2026-12-08' };
+
+const LIMPIADOS_POR_KARLA_2026_12_08 = [
+'acetaminofen-para-que-sirve',
+  'alopurinol-para-que-sirve',
+  'amlodipino-para-que-sirve',
+  'amoxicilina-con-acido-clavulanico-para-que-sirve',
+  'apixaban-para-que-sirve',
+  'atorvastatina-para-que-sirve',
+  'azitromicina-para-que-sirve',
+  'ceftriaxona-para-que-sirve',
+  'celecoxib-para-que-sirve',
+  'ciprofloxacino-para-que-sirve',
+  'claritromicina-para-que-sirve',
+  'clindamicina-para-que-sirve',
+  'dapagliflozina-para-que-sirve',
+  'dicloxacilina-para-que-sirve',
+  'dipirona-para-que-sirve',
+  'doxiciclina-para-que-sirve',
+  'empagliflozina-para-que-sirve',
+  'enalapril-para-que-sirve',
+  'etoricoxib-para-que-sirve',
+  'fluconazol-para-que-sirve',
+  'fosfomicina-para-que-sirve',
+  'furosemida-para-que-sirve',
+  'hidroclorotiazida-para-que-sirve',
+  'ibuprofeno-para-que-sirve',
+  'ketorolaco-para-que-sirve',
+  'levofloxacino-para-que-sirve',
+  'levotiroxina-para-que-sirve',
+  'loratadina-para-que-sirve',
+  'losartan-para-que-sirve',
+  'meloxicam-para-que-sirve',
+  'metformina-para-que-sirve',
+  'metocarbamol-para-que-sirve',
+  'metronidazol-para-que-sirve',
+  'naproxeno-para-que-sirve',
+  'nitrofurantoina-para-que-sirve',
+  'omeprazol-para-que-sirve',
+  'penicilina-benzatinica-para-que-sirve',
+  'prednisona-para-que-sirve',
+  'rosuvastatina-para-que-sirve',
+  'salbutamol-para-que-sirve',
+  'secnidazol-para-que-sirve',
+  'semaglutida-para-que-sirve',
+  'sertralina-para-que-sirve',
+  'tirzepatida-para-que-sirve',
+  'tramadol-para-que-sirve',
+  'trimetoprim-sulfametoxazol-para-que-sirve',
+];
+
 export const REVISION_CLINICA = Object.fromEntries([
   ...REVISADOS_POR_KARLA_2026_11_09.map((slug) => [slug, KARLA_2026_11_09]),
   ...REVISADOS_POR_KARLA_2026_11_12.map((slug) => [slug, KARLA_2026_11_12]),
@@ -602,6 +687,9 @@ export const REVISION_CLINICA = Object.fromEntries([
   ...GUIAS_REVISADAS_POR_KARLA_2026_11_22.map((slug) => [slug, KARLA_REVISORA_2026_11_22]),
   ...REVISADOS_POR_KARLA_2026_12_01.map((slug) => [slug, KARLA_2026_12_01]),
   ...REVISADOS_POR_KARLA_2026_12_03.map((slug) => [slug, KARLA_2026_12_03]),
+  ...REVISADOS_POR_KARLA_2026_12_06.map((slug) => [slug, KARLA_2026_12_06]),
+  ...REVISADOS_POR_KARLA_2026_12_07.map((slug) => [slug, KARLA_2026_12_07]),
+  ...LIMPIADOS_POR_KARLA_2026_12_08.map((slug) => [slug, KARLA_2026_12_08]),
 ]);
 
 /**

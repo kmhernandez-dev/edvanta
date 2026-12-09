@@ -10,8 +10,6 @@ La azitromicina es un antibiótico del grupo de los macrólidos que sirve para t
 
 La azitromicina es un macrólido que se une a la subunidad 50S del ribosoma bacteriano. Su semivida terminal es de unas 68 horas, lo que permite esquemas de 3 días y dosis únicas, pero también explica su advertencia de resistencias: deja concentraciones decrecientes en el organismo durante mucho tiempo. Su ficha técnica la indica en adultos y adolescentes de al menos 45 kg con faringoamigdalitis, sinusitis, otitis, neumonía, infecciones de piel, exacerbaciones de bronquitis crónica y uretritis o cervicitis por clamidia o gonococo. Pide reservarla para cuando las pautas preferidas no estén indicadas, vigilar el QT y considerar que aumenta la exposición a la digoxina y la colchicina.
 
-Pertenece al grupo farmacológico de Antibiótico macrólido.
-
 ## ¿Para qué sirve la azitromicina?
 
 - Algunas neumonías adquiridas en la comunidad.
@@ -80,14 +78,6 @@ Su ficha técnica es explícita en el uso racional: se reserva para cuando las p
 - Colombia: 63 registros sanitarios vigentes con el código ATC J01FA10; consulta del 16-nov-2026.
 - España: autorizada como Zitromax comprimidos, cápsulas y suspensión.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
@@ -112,22 +102,9 @@ Solo si la tos se debe a una infección bacteriana diagnosticada. La mayoría de
 
 No hay una interacción directa grave, pero puede empeorar los efectos digestivos. Lo mejor es evitarlo durante la infección.
 
-### ¿Cuánto tarda en hacer efecto Azitromicina?
-
-2 a 3 horas  Su efecto se mantiene mientras el medicamento permanece en el cuerpo; la semivida es de unas 68 horas. La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Azitromicina en el embarazo?
-
-- Embarazo: no hay estudios bien controlados, pero en estudios observacionales con más de 7.000 embarazos expuestos la mayoría no sugiere más malformaciones importantes.
-
-### ¿Qué efectos secundarios de Azitromicina son graves?
-
-Las más frecuentes son diarrea, cefalea, vómitos, dolor abdominal y náuseas. Entre las graves figuran anafilaxia, torsade de pointes, colitis pseudomembranosa e insuficiencia hepática.
-
 ## Artículos relacionados
 
 - [Monografía de Azitromicina en el vademécum](/vademecum/azitromicina)
-- [Azitromicina: para qué sirve](/articulos/azitromicina-para-que-sirve)
 - [Claritromicina: farmacología](/vademecum/claritromicina)
 - [Antibióticos de uso ambulatorio](/vademecum/antibioticos-de-uso-ambulatorio)
 

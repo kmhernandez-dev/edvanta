@@ -11,8 +11,6 @@ La clindamicina es un antibiótico que frena la fabricación de proteínas en la
 
 La clindamicina es una lincosamida semisintética derivada de la lincomicina. Penetra bien en hueso y tejidos, y se usa en infecciones de piel, dentales, faríngeas por estreptococo, pulmonares, óseas y ginecológicas. Sus puntos críticos son la diarrea por Clostridioides difficile, la esofagitis por la cápsula y las reacciones cutáneas graves.
 
-Pertenece al grupo farmacológico de Lincosamida.
-
 ## ¿Para qué sirve la clindamicina?
 
 Según su ficha técnica, la clindamicina oral se usa en adultos para infecciones graves por microorganismos sensibles:
@@ -28,6 +26,8 @@ Según su ficha técnica, la clindamicina oral se usa en adultos para infeccione
 En niños mayores de 1 mes también se usa, por ejemplo, en la sinusitis aguda.
 
 ## Cómo funciona
+
+Se une a la subunidad 50S del ribosoma bacteriano y bloquea las primeras etapas de la síntesis de proteínas.
 
 Se une a la subunidad 50S del ribosoma bacteriano e inhibe las primeras etapas de la síntesis proteica, bloqueando la unión del ribosoma y la traducción.
 
@@ -85,10 +85,6 @@ Atraviesa la placenta. En el segundo y el tercer trimestre no se ha asociado con
 
 Atraviesa la placenta. En el segundo y el tercer trimestre no se ha asociado con más anomalías congénitas, pero faltan estudios en el primero: solo se usa si es estrictamente necesaria. Pasa a la leche y puede afectar la flora del lactante; no obliga a suspender la lactancia, pero es preferible otra opción.
 
-## Cómo actúa
-
-Se une a la subunidad 50S del ribosoma bacteriano y bloquea las primeras etapas de la síntesis de proteínas.
-
 ## La diarrea: cuándo preocuparse
 
 Todos los antibióticos alteran la flora del intestino, y la clindamicina puede favorecer el crecimiento de *Clostridioides difficile*, que produce toxinas y una colitis que puede ser grave, también después de terminar el tratamiento. Si aparece diarrea intensa, con sangre o moco, fiebre o dolor abdominal, suspende y consulta de inmediato. No tomes antidiarreicos por tu cuenta.
@@ -97,19 +93,11 @@ Todos los antibióticos alteran la flora del intestino, y la clindamicina puede 
 
 El Código Único de Medicamentos del INVIMA registra 61 registros sanitarios vigentes que contienen clindamicina, sola o combinada, en crema vaginal, óvulos, cápsulas, solución inyectable y gel tópico.
 
-## Evidencia y situación en Colombia
+## Qué dice la evidencia
 
 El principal mecanismo de resistencia es la mutación o la metilación del ARN 23S de la subunidad 50S, el sitio de unión del antibiótico; con menos frecuencia, la modificación del fármaco y las bombas de expulsión. Alcanza en hueso cerca del 40 % de la concentración sérica, y la ficha técnica la indica en osteomielitis e infecciones odontógenas.
 
-Colombia: 61 registros sanitarios vigentes que contienen clindamicina, sola o combinada (por ejemplo, con clotrimazol), en crema vaginal, óvulos, cápsulas, solución inyectable y gel tópico. En Estados Unidos se comercializa como Cleocin.
-
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
+En Estados Unidos se comercializa como Cleocin.
 
 ## Cuándo consultar
 
@@ -139,18 +127,9 @@ Si es leve, mantente hidratado y avisa al médico. Si es intensa, con sangre, mo
 
 Puede ser una alternativa en algunas infecciones, pero el médico debe decidir según el tipo de infección y de alergia.
 
-### ¿Se puede usar Clindamicina en el embarazo?
-
-Atraviesa la placenta. En el segundo y el tercer trimestre no se ha asociado con más anomalías congénitas, pero faltan estudios en el primero: solo se usa si es estrictamente necesaria. Pasa a la leche y puede afectar la flora del lactante; no obliga a suspender la lactancia, pero es preferible otra opción.
-
-### ¿Qué efectos secundarios de Clindamicina son graves?
-
-Las más comunes son diarrea, dolor abdominal, colitis seudomembranosa y erupción maculopapular; también náuseas, vómito y urticaria. Son graves y menos frecuentes las reacciones cutáneas severas, la esofagitis y las alteraciones hematológicas.
-
 ## Artículos relacionados
 
 - [Monografía de Clindamicina en el vademécum](/vademecum/clindamicina)
-- [Clindamicina para qué sirve (para pacientes)](/articulos/clindamicina-para-que-sirve)
 
 ## Fuentes
 

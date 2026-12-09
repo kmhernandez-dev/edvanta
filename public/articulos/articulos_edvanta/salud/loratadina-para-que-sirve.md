@@ -10,8 +10,6 @@ La loratadina es un antihistamínico que sirve para aliviar los síntomas de las
 
 La loratadina es un antihistamínico de segunda generación con actividad selectiva sobre los receptores H1 periféricos. Se toma una vez al día, empieza a actuar en 1 a 3 horas y su metabolito activo, la desloratadina, tiene una semivida de 28 horas. Su ficha técnica la indica en el tratamiento sintomático de la rinitis alérgica en adultos y niños desde 6 años con más de 30 kg. Su gran ventaja es la baja sedación: en los ensayos, la somnolencia apareció en el 1,2 % de los adultos. Solo necesita ajuste en la insuficiencia hepática grave y debe suspenderse 48 horas antes de las pruebas cutáneas de alergia.
 
-Pertenece al grupo farmacológico de Antihistamínico H1 de segunda generación.
-
 ## ¿Para qué sirve la loratadina?
 
 - **Rinitis alérgica:** estornudos, picor y goteo nasal por polvo, ácaros, pólenes o mascotas.
@@ -86,14 +84,6 @@ Su ficha técnica la sitúa como un antihistamínico con influencia nula o insig
 - Colombia: 33 registros sanitarios vigentes con el código ATC R06AX13; consulta del 16-nov-2026.
 - España: autorizada como Clarityne 10 mg comprimidos.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
@@ -117,19 +107,6 @@ En alergias persistentes, el médico puede indicarla por periodos prolongados. S
 ### ¿Se puede tomar en el embarazo?
 
 Consulta antes. En algunos casos el médico considera aceptable su uso, pero la decisión es individual.
-
-### ¿Se puede usar Loratadina en el embarazo?
-
-- Embarazo: evitar como precaución. - Lactancia: pasa a la leche; no se recomienda.
-
-### ¿Qué efectos secundarios de Loratadina son graves?
-
-## Artículos relacionados
-
-- [Monografía de Loratadina en el vademécum](/vademecum/loratadina)
-- [Loratadina: para qué sirve](/articulos/loratadina-para-que-sirve)
-- [Desloratadina: farmacología](/vademecum/desloratadina)
-- [Alergia y vías respiratorias](/vademecum/alergia-y-vias-respiratorias)
 
 ## Fuentes
 

@@ -6,9 +6,9 @@ La seguridad de Atorvastatina no se estudia con una lista de prohibiciones: se e
 
 ## Resumen de la monografía
 
-La atorvastatina es una estatina de alta intensidad que reduce el colesterol LDL al inhibir la HMG-CoA reductasa y aumentar los receptores LDL hepÃ¡ticos. Tiene evidencia de reducciÃ³n de eventos cardiovasculares en prevenciÃ³n primaria y secundaria. Su manejo exige vigilar sÃ­ntomas musculares, funciÃ³n hepÃ¡tica, interacciones por CYP3A4 y adherencia a largo plazo.
+La atorvastatina es una estatina de alta intensidad que reduce el colesterol LDL al inhibir la HMG-CoA reductasa y aumentar los receptores LDL hepáticos. Tiene evidencia de reducción de eventos cardiovasculares en prevención primaria y secundaria. Su manejo exige vigilar síntomas musculares, función hepática, interacciones por CYP3A4 y adherencia a largo plazo.
 
-**Mecanismo descrito en la monografía:** Inhibe de forma competitiva la HMG-CoA reductasa, reduce la sÃ­ntesis hepÃ¡tica de colesterol y aumenta los receptores LDL, con mayor captaciÃ³n y catabolismo de LDL.
+**Mecanismo descrito en la monografía:** Inhibe de forma competitiva la HMG-CoA reductasa, reduce la síntesis hepática de colesterol y aumenta los receptores LDL, con mayor captación y catabolismo de LDL.
 
 | Marcas | Vías |
 | --- | --- |
@@ -34,11 +34,11 @@ La seguridad de Atorvastatina se lee junto a su clase (Inhibidor de la HMG-CoA r
 
 ## Advertencias y contraindicaciones
 
-Contraindicaciones de la ficha tÃ©cnica [1]:
+Contraindicaciones de la ficha técnica [1]:
 
 - Hipersensibilidad a la atorvastatina o a los excipientes.
-- Enfermedad hepÃ¡tica activa o elevaciÃ³n persistente e injustificada de transaminasas superior a 3 veces el lÃ­mite superior normal.
-- Embarazo, lactancia y mujeres en edad fÃ©rtil sin anticoncepciÃ³n adecuada.
+- Enfermedad hepática activa o elevación persistente e injustificada de transaminasas superior a 3 veces el límite superior normal.
+- Embarazo, lactancia y mujeres en edad fértil sin anticoncepción adecuada.
 - Tratamiento concomitante con glecaprevir/pibrentasvir.
 
 Advertencias principales [1]:
@@ -47,35 +47,35 @@ Advertencias principales [1]:
 
 ## Interacciones
 
-| Medicamento | Efecto | QuÃ© hacer |
+| Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Inhibidores potentes de CYP3A4 (claritromicina, itraconazol, ritonavir, ciclosporina) | Aumentan la exposiciÃ³n a atorvastatina y el riesgo de miopatÃ­a | Evitar o reducir la dosis y vigilar [1] |
-| Gemfibrozilo y otros fibratos | Aumentan el riesgo de miopatÃ­a | Usar la dosis mÃ¡s baja posible y vigilar [1] |
-| Ezetimiba | Puede aumentar el riesgo de eventos musculares | Vigilancia clÃ­nica [1] |
-| Ãcido fusÃ­dico sistÃ©mico | Riesgo de rabdomiÃ³lisis, incluso mortal | Suspender la estatina durante el tratamiento y 7 dÃ­as despuÃ©s [1] |
-| Colchicina y daptomicina | Mayor riesgo de miopatÃ­a | PrecauciÃ³n y vigilancia [1] |
+| Inhibidores potentes de CYP3A4 (claritromicina, itraconazol, ritonavir, ciclosporina) | Aumentan la exposición a atorvastatina y el riesgo de miopatía | Evitar o reducir la dosis y vigilar [1] |
+| Gemfibrozilo y otros fibratos | Aumentan el riesgo de miopatía | Usar la dosis más baja posible y vigilar [1] |
+| Ezetimiba | Puede aumentar el riesgo de eventos musculares | Vigilancia clínica [1] |
+| Ácido fusídico sistémico | Riesgo de rabdomiólisis, incluso mortal | Suspender la estatina durante el tratamiento y 7 días después [1] |
+| Colchicina y daptomicina | Mayor riesgo de miopatía | Precaución y vigilancia [1] |
 | Warfarina | Puede alterar el tiempo de protrombina | Controlar el INR al iniciar o cambiar la dosis [1] |
-| Digoxina | Aumento leve de su concentraciÃ³n | Vigilar [1] |
-| Anticonceptivos orales | Aumento de noretindrona y etinilestradiol | Considerar la relevancia clÃ­nica [1] |
-| Zumo de pomelo en grandes cantidades | Aumenta la exposiciÃ³n a atorvastatina | Evitar grandes cantidades [1] |
+| Digoxina | Aumento leve de su concentración | Vigilar [1] |
+| Anticonceptivos orales | Aumento de noretindrona y etinilestradiol | Considerar la relevancia clínica [1] |
+| Zumo de pomelo en grandes cantidades | Aumenta la exposición a atorvastatina | Evitar grandes cantidades [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
 ## Reacciones adversas
 
-Las reacciones mÃ¡s frecuentes son mialgia, artralgia, diarrea, dispepsia, nÃ¡useas, estreÃ±imiento, cefalea y elevaciÃ³n de transaminasas [1].
+Las reacciones más frecuentes son mialgia, artralgia, diarrea, dispepsia, náuseas, estreñimiento, cefalea y elevación de transaminasas [1].
 
-- Frecuentes: nasofaringitis, reacciones alÃ©rgicas, hiperglucemia, cefalea, dolor faringolarÃ­ngeo, epistaxis, estreÃ±imiento, flatulencia, dispepsia, nÃ¡useas, diarrea, mialgia, artralgia, espasmos musculares, dolor de espalda, fatiga y pruebas hepÃ¡ticas anormales.
-- Poco frecuentes: hipoglucemia, aumento de peso, pesadillas, insomnio, mareo, parestesia, disgeusia, visiÃ³n borrosa, acÃºfenos, vÃ³mitos, pancreatitis, hepatitis, urticaria, alopecia, dolor de cuello y edema perifÃ©rico.
-- Raras: trombocitopenia, neuropatÃ­a perifÃ©rica, colestasis, angioedema, eritema multiforme, sÃ­ndrome de Stevens-Johnson, necrÃ³lisis epidÃ©rmica tÃ³xica, miopatÃ­a, miositis, rabdomiÃ³lisis, rotura muscular y tendinopatÃ­a.
-- Muy raras o de frecuencia no conocida: anafilaxia, insuficiencia hepÃ¡tica, sÃ­ndrome tipo lupus, miopatÃ­a necrosante inmunomediada, miastenia grave y enfermedad pulmonar intersticial.
+- Frecuentes: nasofaringitis, reacciones alérgicas, hiperglucemia, cefalea, dolor faringolaríngeo, epistaxis, estreñimiento, flatulencia, dispepsia, náuseas, diarrea, mialgia, artralgia, espasmos musculares, dolor de espalda, fatiga y pruebas hepáticas anormales.
+- Poco frecuentes: hipoglucemia, aumento de peso, pesadillas, insomnio, mareo, parestesia, disgeusia, visión borrosa, acúfenos, vómitos, pancreatitis, hepatitis, urticaria, alopecia, dolor de cuello y edema periférico.
+- Raras: trombocitopenia, neuropatía periférica, colestasis, angioedema, eritema multiforme, síndrome de Stevens-Johnson, necrólisis epidérmica tóxica, miopatía, miositis, rabdomiólisis, rotura muscular y tendinopatía.
+- Muy raras o de frecuencia no conocida: anafilaxia, insuficiencia hepática, síndrome tipo lupus, miopatía necrosante inmunomediada, miastenia grave y enfermedad pulmonar intersticial.
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
 ## Embarazo, lactancia y fertilidad
 
-- Embarazo: contraindicada. El colesterol es esencial para el desarrollo fetal y la inhibiciÃ³n de la HMG-CoA reductasa puede afectarlo; suspender antes de la concepciÃ³n o al confirmar el embarazo [1].
-- Lactancia: contraindicada; se desconoce si pasa a la leche humana y podrÃ­a causar reacciones graves en el lactante [1].
+- Embarazo: contraindicada. El colesterol es esencial para el desarrollo fetal y la inhibición de la HMG-CoA reductasa puede afectarlo; suspender antes de la concepción o al confirmar el embarazo [1].
+- Lactancia: contraindicada; se desconoce si pasa a la leche humana y podría causar reacciones graves en el lactante [1].
 - Fertilidad: los estudios en animales no muestran efectos sobre la fertilidad [1].
 
 ## Cómo documentar una señal de seguridad

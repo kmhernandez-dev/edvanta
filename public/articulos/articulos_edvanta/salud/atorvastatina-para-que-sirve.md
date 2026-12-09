@@ -1,191 +1,180 @@
-La atorvastatina es una estatina: un medicamento que baja el colesterol LDL («malo») y los triglicéridos, y que reduce el riesgo de infarto y de accidente cerebrovascular. Se indica según tu riesgo cardiovascular total, no solo según el número del colesterol. El efecto secundario más conocido es el dolor muscular, que en la mayoría de los casos es leve y manejable.
+La atorvastatina es una pastilla del grupo de las estatinas que baja el colesterol LDL («malo»), el colesterol total y los triglicéridos, y previene infartos y accidentes cerebrovasculares en personas de alto riesgo. Se toma una vez al día, a cualquier hora y con o sin comida. Sus efectos secundarios más frecuentes son dolor muscular y de articulaciones, molestias digestivas y dolor de cabeza.
 
 > **En resumen**
-> - Baja el LDL entre un 30 y un 50 % o más, según la dosis.
-> - Se toma una vez al día, a cualquier hora, pero siempre a la misma.
-> - El dolor muscular intenso, con debilidad u orina oscura, es motivo de consulta urgente.
+> - Se toma una vez al día, a la hora que prefieras, pero siempre a la misma.
+> - Las dosis van de 10 a 80 mg; las tabletas de 20 y 40 mg son las más registradas en Colombia.
+> - El dolor muscular con debilidad, fiebre u orina oscura es motivo de consulta inmediata.
 > - No se usa en el embarazo ni en la lactancia.
 
 ## ¿Qué es la atorvastatina?
 
-La atorvastatina es una estatina de alta intensidad que reduce el colesterol LDL al inhibir la HMG-CoA reductasa y aumentar los receptores LDL hepÃ¡ticos. Tiene evidencia de reducciÃ³n de eventos cardiovasculares en prevenciÃ³n primaria y secundaria. Su manejo exige vigilar sÃ­ntomas musculares, funciÃ³n hepÃ¡tica, interacciones por CYP3A4 y adherencia a largo plazo.
+La atorvastatina es una estatina, el grupo de medicamentos más usado para bajar el colesterol. Actúa en el hígado: frena la enzima HMG-CoA reductasa, que el hígado usa para fabricar colesterol. Al fabricar menos, el hígado saca más colesterol LDL de la sangre, y el nivel baja.
 
-Pertenece al grupo farmacológico de Inhibidor de la HMG-CoA reductasa (estatina).
+Se receta según el riesgo cardiovascular total de cada persona, no solo según el número del colesterol. Por eso dos personas con el mismo examen pueden recibir indicaciones distintas: una con diabetes o con un infarto previo tiene más que ganar.
 
-## ¿Para qué sirve la atorvastatina?
+## ¿Para qué sirven las pastillas de atorvastatina?
 
-- Bajar el colesterol LDL y los triglicéridos.
-- Prevenir infartos y accidentes cerebrovasculares en personas con alto riesgo: diabetes, enfermedad cardiovascular previa, colesterol muy alto, varios factores de riesgo.
-- Prevenir nuevos eventos en quienes ya tuvieron un infarto o un accidente cerebrovascular.
+La ficha técnica española autoriza la atorvastatina, siempre junto con la dieta, para:
 
-La alimentación sigue siendo importante: mira [alimentos para bajar el colesterol](/articulos/alimentos-para-bajar-el-colesterol).
+- **Colesterol alto (hipercolesterolemia):** baja el colesterol total, el LDL, la apolipoproteína B y los triglicéridos. Incluye la forma hereditaria (hipercolesterolemia familiar heterocigótica) y la hiperlipidemia mixta, en adultos y en niños desde los 10 años.
+- **Hipercolesterolemia familiar homocigótica:** una forma hereditaria grave, en adultos, junto con otros tratamientos.
+- **Prevención de infartos y accidentes cerebrovasculares** en adultos de alto riesgo, como complemento del control de los demás factores de riesgo.
 
-## Cómo funciona
+La alimentación sigue siendo parte del tratamiento: mira los [alimentos para bajar el colesterol](/articulos/alimentos-para-bajar-el-colesterol).
 
-La HMG-CoA reductasa es la enzima limitante de la sÃ­ntesis de colesterol. La atorvastatina la inhibe de forma competitiva y reduce la producciÃ³n hepÃ¡tica de colesterol. Como respuesta, el hepatocito aumenta la expresiÃ³n de receptores LDL en su superficie y capta mÃ¡s LDL del plasma.
+### ¿Para qué sirve la atorvastatina de 20 mg?
 
-El resultado es una reducciÃ³n del colesterol LDL, del colesterol total, de la apolipoproteÃ­na B y de los triglicÃ©ridos, con un aumento variable del colesterol HDL. La reducciÃ³n del LDL se observa a las 2 semanas y alcanza su mÃ¡ximo a las 4 semanas.
+Es una de las dosis más usadas para empezar o mantener el tratamiento. La ficha técnica indica empezar habitualmente con 10 mg al día y subir según la respuesta, así que 20 mg suele ser el primer o el segundo escalón.
 
-La magnitud del descenso depende de la dosis: la atorvastatina 10 mg reduce el LDL alrededor de 39 % y la de 80 mg alrededor de 50 a 60 % en los estudios de dosis-respuesta.
+### ¿Para qué sirve la atorvastatina de 40 mg?
 
-## Cuánto tarda en hacer efecto
+La de 40 mg sirve para lo mismo que las demás: bajar el colesterol y prevenir eventos cardiovasculares. La diferencia es la intensidad. El médico sube a 40 mg cuando necesita un descenso mayor del LDL; en la hipercolesterolemia familiar, por ejemplo, la ficha técnica describe subir cada 4 semanas hasta 40 mg al día. Tomar 40 mg no significa que tu caso sea más grave que el de otra persona: significa que tu meta de colesterol es más exigente o que la dosis anterior no alcanzó.
 
-| ParÃ¡metro | Valor |
+## Dosis de atorvastatina
+
+Estas son las dosis que describe la ficha técnica. Sirven para entender una fórmula, no para elegir una dosis: la define el médico según el colesterol, el riesgo y los otros medicamentos.
+
+| Situación | Dosis que describe la ficha técnica |
 | --- | --- |
-| AbsorciÃ³n | Oral, rÃ¡pida; la biodisponibilidad sistÃ©mica es baja por el primer paso hepÃ¡tico  |
-| ConcentraciÃ³n mÃ¡xima | Alrededor de 1 a 2 horas  |
-| Metabolismo | HepÃ¡tico, principalmente por CYP3A4; metabolitos activos  |
-| Semivida | Aproximadamente 14 horas; la actividad inhibidora se prolonga por los metabolitos  |
-| EliminaciÃ³n | Biliar y fecal; menos del 2 % por la orina  |
-| Alimentos | No modifican de forma clÃ­nicamente relevante la exposiciÃ³n  |
+| Inicio habitual en adultos | 10 mg una vez al día |
+| Rango de dosis | 10 a 80 mg una vez al día |
+| Ajustes | Cada 4 semanas o más, según el colesterol |
+| Hipercolesterolemia familiar heterocigótica | Empezar con 10 mg y subir cada 4 semanas hasta 40 mg; luego hasta 80 mg o 40 mg con otro hipolipemiante |
+| Niños desde los 10 años | Empezar con 10 mg; no está indicada en menores de 10 años |
 
-## Efectos secundarios
+Con algunos medicamentos la ficha técnica pone un tope: por ejemplo, no pasar de 10 mg al día con tipranavir/ritonavir, ni de 20 mg con elbasvir/grazoprevir o con letermovir.
 
-### Dolor muscular
+## Cómo se toma la atorvastatina
 
-Algunas personas sienten dolor, cansancio o calambres musculares. Si es leve, el médico puede ajustar la dosis o cambiar la estatina. En los estudios controlados con placebo, muchas de estas molestias aparecen con la misma frecuencia en quienes toman la pastilla falsa, así que no siempre son causadas por el medicamento.
+- **Una vez al día.** La ficha técnica dice que se puede tomar a cualquier hora, con o sin comida. MedlinePlus recomienda tomarla más o menos a la misma hora todos los días, para no olvidarla.
+- **Si olvidas una dosis:** MedlinePlus indica saltarla y seguir con el horario de siempre. No tomes doble dosis.
+- **No la suspendas porque el colesterol bajó:** bajó gracias a ella. Si la dejas, vuelve a subir.
+- **Control:** el médico suele pedir un perfil de lípidos unas semanas después de empezar o de cambiar la dosis.
 
-**Consulta de urgencia** si tienes dolor muscular intenso con debilidad u orina oscura (color café o coca-cola): puede ser una lesión muscular grave, que es rara.
+### ¿Se toma en la mañana o en la noche?
 
-### Otros
+Da igual. La ficha técnica de la atorvastatina permite tomarla a cualquier hora del día. Escoge el momento en que menos la olvides.
 
-- Molestias digestivas, dolor de cabeza.
-- Aumento leve de las enzimas del hígado.
-- Un pequeño aumento del azúcar en sangre en personas con riesgo de diabetes; el beneficio cardiovascular suele ser mayor que este riesgo.
+## Qué efectos secundarios tiene la atorvastatina
 
-Las reacciones mÃ¡s frecuentes son mialgia, artralgia, diarrea, dispepsia, nÃ¡useas, estreÃ±imiento, cefalea y elevaciÃ³n de transaminasas.
+**Frecuentes:** dolor muscular y de articulaciones, espasmos musculares, dolor de espalda, molestias digestivas (estreñimiento, gases, indigestión, náuseas, diarrea), dolor de cabeza, dolor de garganta, sangrado nasal, reacciones alérgicas, aumento del azúcar en sangre y alteraciones en las pruebas del hígado.
 
-- Frecuentes: nasofaringitis, reacciones alÃ©rgicas, hiperglucemia, cefalea, dolor faringolarÃ­ngeo, epistaxis, estreÃ±imiento, flatulencia, dispepsia, nÃ¡useas, diarrea, mialgia, artralgia, espasmos musculares, dolor de espalda, fatiga y pruebas hepÃ¡ticas anormales.
-- Poco frecuentes: hipoglucemia, aumento de peso, pesadillas, insomnio, mareo, parestesia, disgeusia, visiÃ³n borrosa, acÃºfenos, vÃ³mitos, pancreatitis, hepatitis, urticaria, alopecia, dolor de cuello y edema perifÃ©rico.
-- Raras: trombocitopenia, neuropatÃ­a perifÃ©rica, colestasis, angioedema, eritema multiforme, sÃ­ndrome de Stevens-Johnson, necrÃ³lisis epidÃ©rmica tÃ³xica, miopatÃ­a, miositis, rabdomiÃ³lisis, rotura muscular y tendinopatÃ­a.
-- Muy raras o de frecuencia no conocida: anafilaxia, insuficiencia hepÃ¡tica, sÃ­ndrome tipo lupus, miopatÃ­a necrosante inmunomediada, miastenia grave y enfermedad pulmonar intersticial.
+**Raros pero graves:**
+
+- **Daño muscular (miopatía y rabdomiólisis):** dolor o debilidad muscular intensa, a veces con orina oscura. Es raro, pero el riesgo sube con dosis altas, enfermedad del riñón, hipotiroidismo, edad avanzada, alcohol abundante e interacciones.
+- **Daño del hígado:** cansancio extremo, dolor en la parte alta derecha del abdomen, orina oscura, piel u ojos amarillos.
+- **Reacciones alérgicas graves:** hinchazón de la cara, la lengua o la garganta, o dificultad para respirar o tragar.
+
+**Busca atención médica de inmediato** si tienes dolor, sensibilidad o debilidad muscular con cansancio extremo o fiebre, orina oscura, piel u ojos amarillos, o dificultad para respirar.
+
+### ¿El dolor muscular siempre es por la atorvastatina?
+
+No siempre. Es la molestia más conocida de las estatinas, y por eso cualquier dolor se le atribuye. Si aparece, no la suspendas por tu cuenta: el médico puede pedir la creatina quinasa (CK), una enzima que sube cuando el músculo se daña. Según la ficha técnica, se suspende si la CK supera 5 veces el valor normal con síntomas, o 10 veces en cualquier caso. Si el dolor es leve, el médico puede bajar la dosis o cambiar de estatina.
+
+### ¿La atorvastatina sube el azúcar?
+
+Puede subirlo un poco en personas con riesgo de diabetes. La ficha técnica dice que este riesgo no debe ser motivo para suspenderla y recomienda vigilar la glucosa en quienes tienen la glucosa en ayunas en el límite, obesidad, triglicéridos altos o hipertensión.
+
+## Contraindicaciones de la atorvastatina
+
+La ficha técnica dice que no deben tomarla:
+
+- Las personas alérgicas a la atorvastatina o a los componentes de la tableta.
+- Quienes tienen una enfermedad activa del hígado o las transaminasas elevadas de forma persistente por encima del triple de lo normal sin explicación.
+- Las mujeres embarazadas, en lactancia o en edad fértil que no usan un método anticonceptivo adecuado.
+- Quienes toman glecaprevir/pibrentasvir (un tratamiento de la hepatitis C).
 
 ## Interacciones
 
-- **Algunos antibióticos y antifúngicos** (claritromicina, itraconazol), **algunos antirretrovirales** y **ciclosporina:** aumentan el riesgo de efectos musculares.
-- **Gemfibrozilo:** combinación de riesgo.
-- **Jugo de toronja (pomelo) en grandes cantidades:** puede aumentar su concentración.
-- **Colchicina, algunos medicamentos para el corazón** (como ciertos calcioantagonistas): requieren valoración.
+Varios medicamentos aumentan la cantidad de atorvastatina en la sangre y, con ella, el riesgo de daño muscular.
 
-Informa siempre que tomas atorvastatina cuando te receten un medicamento nuevo.
-
-| Medicamento | Efecto | QuÃ© hacer |
+| Medicamento | Qué pasa | Qué hacer |
 | --- | --- | --- |
-| Inhibidores potentes de CYP3A4 (claritromicina, itraconazol, ritonavir, ciclosporina) | Aumentan la exposiciÃ³n a atorvastatina y el riesgo de miopatÃ­a | Evitar o reducir la dosis y vigilar  |
-| Gemfibrozilo y otros fibratos | Aumentan el riesgo de miopatÃ­a | Usar la dosis mÃ¡s baja posible y vigilar  |
-| Ezetimiba | Puede aumentar el riesgo de eventos musculares | Vigilancia clÃ­nica  |
-| Ãcido fusÃ­dico sistÃ©mico | Riesgo de rabdomiÃ³lisis, incluso mortal | Suspender la estatina durante el tratamiento y 7 dÃ­as despuÃ©s  |
-| Colchicina y daptomicina | Mayor riesgo de miopatÃ­a | PrecauciÃ³n y vigilancia  |
-| Warfarina | Puede alterar el tiempo de protrombina | Controlar el INR al iniciar o cambiar la dosis  |
-| Digoxina | Aumento leve de su concentraciÃ³n | Vigilar  |
-| Anticonceptivos orales | Aumento de noretindrona y etinilestradiol | Considerar la relevancia clÃ­nica  |
-| Zumo de pomelo en grandes cantidades | Aumenta la exposiciÃ³n a atorvastatina | Evitar grandes cantidades  |
+| Claritromicina, itraconazol y otros inhibidores potentes del CYP3A4 | Sube mucho la atorvastatina | Evitar la combinación o usar dosis más bajas |
+| Ciclosporina | Sube mucho la atorvastatina | Valoración médica |
+| Tipranavir/ritonavir | Sube la atorvastatina | No pasar de 10 mg al día |
+| Elbasvir/grazoprevir, letermovir | Sube la atorvastatina | No pasar de 20 mg al día |
+| Glecaprevir/pibrentasvir | Sube la atorvastatina | No se combinan |
+| Gemfibrozilo y otros fibratos | Más riesgo muscular | Dosis bajas y vigilancia |
+| Ácido fusídico sistémico | Riesgo de rabdomiólisis | Suspender la estatina durante el tratamiento y hasta 7 días después |
+| Colchicina | Más riesgo muscular | Precaución y vigilancia |
+| Warfarina | Puede cambiar el INR | Controlar el INR al empezar o cambiar la dosis |
 
-## Quién no debe tomarlo
+**Toronja (pomelo):** MedlinePlus recomienda hablar con el médico antes de comer toronja o tomar su jugo durante el tratamiento.
 
-- Embarazadas o mujeres que buscan embarazo, y durante la lactancia.
-- Personas con enfermedad hepática activa.
-
-Contraindicaciones de la ficha tÃ©cnica:
-
-- Hipersensibilidad a la atorvastatina o a los excipientes.
-- Enfermedad hepÃ¡tica activa o elevaciÃ³n persistente e injustificada de transaminasas superior a 3 veces el lÃ­mite superior normal.
-- Embarazo, lactancia y mujeres en edad fÃ©rtil sin anticoncepciÃ³n adecuada.
-- Tratamiento concomitante con glecaprevir/pibrentasvir.
-
-Advertencias principales:
-
-- MiopatÃ­a y rabdomiÃ³lisis: raras, pero potencialmente graves. El riesgo aumenta con dosis altas, insuficiencia renal, hipotiroidismo, edad avanzada, alcohol, ejercicio extremo y ciertas interacciones.
-- MiopatÃ­a necrosante inmunomediada: debilidad proximal persistente con CK elevada que no mejora al suspender la estatina.
-- Hepatotoxicidad: controlar transaminasas antes de iniciar y si aparecen sÃ­ntomas; suspender si la elevaciÃ³n persistente supera 3 veces el lÃ­mite superior normal.
-- Ictus hemorrÃ¡gico: en pacientes con ictus hemorrÃ¡gico previo o infarto lacunar, el balance beneficio-riesgo de la dosis de 80 mg es incierto.
-- Diabetes: las estatinas pueden elevar la glucemia; el beneficio cardiovascular supera el riesgo en la mayorÃ­a de los pacientes.
-- Enfermedad pulmonar intersticial y miastenia grave: raras; suspender si se sospechan.
+Muestra siempre tu lista de medicamentos al farmacéutico cuando te receten uno nuevo.
 
 ## Embarazo, lactancia y niños
 
-- Embarazo: contraindicada. El colesterol es esencial para el desarrollo fetal y la inhibiciÃ³n de la HMG-CoA reductasa puede afectarlo; suspender antes de la concepciÃ³n o al confirmar el embarazo.
-- Lactancia: contraindicada; se desconoce si pasa a la leche humana y podrÃ­a causar reacciones graves en el lactante.
-- Fertilidad: los estudios en animales no muestran efectos sobre la fertilidad.
+- **Embarazo:** contraindicada. Si quedas embarazada, deja de tomarla y llama a tu médico de inmediato.
+- **Lactancia:** contraindicada.
+- **Niños:** solo desde los 10 años, con indicación del especialista.
 
-## Cómo tomarla
+## Qué dice la evidencia
 
-- Una vez al día, con o sin comida, a la hora que te resulte más fácil recordar.
-- No la suspendas al ver que el colesterol bajó: bajó gracias a ella.
-- El médico suele pedir un perfil lipídico unas semanas después de empezar o cambiar la dosis.
-
-## Evidencia y situación en Colombia
-
-### PrevenciÃ³n primaria en hipertensiÃ³n: ASCOT-LLA
+### Prevención en personas con hipertensión: ASCOT-LLA
 
 En el estudio ASCOT-LLA, 10.305 pacientes hipertensos con colesterol promedio o inferior al promedio y otros factores de riesgo recibieron atorvastatina 10 mg o placebo. El estudio se detuvo antes de lo previsto porque la atorvastatina redujo de forma significativa los eventos coronarios y los accidentes cerebrovasculares.
 
-### PrevenciÃ³n secundaria: TNT
+### Prevención después de un evento: TNT
 
-El estudio TNT incluyÃ³ a 10.001 pacientes con enfermedad coronaria estable y los aleatorizÃ³ a atorvastatina 80 mg o 10 mg. La dosis intensiva redujo los eventos cardiovasculares mayores frente a la dosis baja durante un seguimiento medio de 4,9 aÃ±os.
+El estudio TNT incluyó a 10.001 pacientes con enfermedad coronaria estable y los asignó al azar a atorvastatina 80 mg o 10 mg. La dosis alta redujo los eventos cardiovasculares mayores frente a la dosis baja durante un seguimiento medio de 4,9 años.
 
-Estos ensayos, junto con el metaanÃ¡lisis de CTT, sostienen la idea de que â€œmÃ¡s descenso de LDL, mÃ¡s beneficioâ€ en pacientes de riesgo, siempre que se tolere y se mantenga la adherencia.
+## Atorvastatina en Colombia
 
-- Colombia: el CUM registra mÃºltiples presentaciones de atorvastatina, sola y en combinaciones.
-- UniÃ³n Europea: la atorvastatina estÃ¡ autorizada para las indicaciones descritas.
-- Estados Unidos: la FDA tiene etiquetas vigentes de atorvastatina y de sus combinaciones.
+El Código Único de Medicamentos (CUM) del INVIMA tiene 53 registros sanitarios vigentes y activos de atorvastatina sola y 6 de atorvastatina combinada con ezetimiba, consultados el 8 de diciembre de 2026.
 
-## Errores frecuentes
+| Concentración | Presentaciones registradas |
+| --- | --- |
+| 10 mg | Tabletas y tabletas recubiertas |
+| 20 mg | Tabletas recubiertas (la mayoría) y cápsulas blandas |
+| 40 mg | Tabletas recubiertas (la mayoría) |
+| 80 mg | Tabletas recubiertas |
 
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
+Revisa en la caja la concentración y el registro sanitario. Es un medicamento de venta con fórmula médica.
 
 ## Cuándo consultar
 
-Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
+Consulta si tienes dolor o debilidad muscular, cansancio fuera de lo común, orina oscura o piel amarilla, o si quedas embarazada. Busca atención urgente si tienes dolor en el pecho, dificultad para respirar o hinchazón de la cara o la garganta.
 
-Si estás embarazada, en lactancia, tienes enfermedad renal o hepática, tomas anticoagulantes o tienes varias enfermedades crónicas, consulta antes de empezar cualquier medicamento.
+Si estás embarazada, en lactancia, tienes enfermedad del riñón o del hígado, tomas anticoagulantes o tienes varias enfermedades crónicas, consulta antes de empezar cualquier medicamento.
 
 ## Para profesionales
 
-La monografía de [atorvastatina](/vademecum/atorvastatina) en el vademécum de Edvanta desarrolla la farmacología, la miopatía, las interacciones, los ensayos ASCOT-LLA y TNT y la atención farmacéutica con el modelo de Minnesota. El grupo de [medicamentos para la dislipidemia](/vademecum/medicamentos-para-la-dislipidemia) la compara con la rosuvastatina y la ezetimiba.
+La monografía de [atorvastatina](/vademecum/atorvastatina) en el vademécum de Edvanta desarrolla la farmacología, la miopatía, las interacciones, los ensayos ASCOT-LLA y TNT y la atención farmacéutica con el modelo de Minnesota. El grupo de [medicamentos para la dislipidemia](/vademecum/medicamentos-para-la-dislipidemia) la compara con la rosuvastatina y la ezetimiba, y el artículo de [dislipidemias](/articulos/dislipidemias-manejo-farmacologico) resume el manejo farmacológico. Para estudiar las estatinas a fondo, está el [Curso de Farmacología Cardiovascular](/curso-de-farmacologia-cardiovascular).
 
 ## Preguntas frecuentes
 
 ### ¿La atorvastatina es para toda la vida?
 
-En la mayoría de las personas con alto riesgo cardiovascular, sí, porque el beneficio se mantiene mientras se toma.
+En la mayoría de las personas con alto riesgo cardiovascular, sí: el beneficio se mantiene mientras se toma, y el colesterol vuelve a subir si se suspende. El médico revisa periódicamente la dosis y la necesidad.
 
-### ¿Puedo tomar atorvastatina en la mañana?
+### ¿Puedo partir la tableta de atorvastatina?
 
-Sí. A diferencia de otras estatinas, su efecto no depende de tomarla en la noche.
+MedlinePlus no lo menciona y depende de la presentación. Pregunta a tu farmacéutico antes de partirla y, si necesitas otra dosis, pide la concentración que corresponde.
 
 ### ¿Es mejor la atorvastatina o la rosuvastatina?
 
-Ambas son estatinas potentes. La elección depende de la meta de colesterol, la tolerancia y las interacciones.
+Ambas son estatinas potentes. La elección depende de la meta de colesterol, la tolerancia, las interacciones y la función del riñón. Lee también [para qué sirve la rosuvastatina](/articulos/rosuvastatina-para-que-sirve).
 
-### ¿Se puede usar Atorvastatina en el embarazo?
+### ¿Puedo tomar alcohol con atorvastatina?
 
-- Embarazo: contraindicada. El colesterol es esencial para el desarrollo fetal y la inhibiciÃ³n de la HMG-CoA reductasa puede afectarlo; suspender antes de la concepciÃ³n o al confirmar el embarazo. - Lactancia: contraindicada; se desconoce si pasa a la leche humana y podrÃ­a causar reacciones graves en el lactante. - Fertilidad: los estudios en animales no muestran efectos sobre la fertilidad.
-
-### ¿Qué efectos secundarios de Atorvastatina son graves?
-
-Las reacciones mÃ¡s frecuentes son mialgia, artralgia, diarrea, dispepsia, nÃ¡useas, estreÃ±imiento, cefalea y elevaciÃ³n de transaminasas. - Frecuentes: nasofaringitis, reacciones alÃ©rgicas, hiperglucemia, cefalea, dolor faringolarÃ­ngeo, epistaxis, estreÃ±imiento, flatulencia, dispepsia, nÃ¡useas, diarrea, mialgia, artralgia, espasmos musculares, dolor de espalda, fatiga y pruebas hepÃ¡ticas anormales. - Poco frecuentes: hipoglucemia, aumento de peso, pesadillas, insomnio, mareo, parestesia, disgeusia, visiÃ³n borrosa, acÃºfenos, vÃ³mitos, pancreatitis, hepatitis, urticaria, alopecia,…
+La ficha técnica cuenta el consumo abundante de alcohol entre los factores que aumentan el riesgo de daño muscular. Coméntalo con tu médico si bebes con frecuencia.
 
 ## Artículos relacionados
 
 - [Monografía de Atorvastatina en el vademécum](/vademecum/atorvastatina)
-- [Atorvastatina: para quÃ© sirve](/articulos/atorvastatina-para-que-sirve)
-- [Dislipidemias: manejo farmacolÃ³gico](/articulos/dislipidemias-manejo-farmacologico)
+- [Dislipidemias: manejo farmacológico](/articulos/dislipidemias-manejo-farmacologico)
 - [Alimentos para bajar el colesterol](/articulos/alimentos-para-bajar-el-colesterol)
+- [Rosuvastatina: para qué sirve](/articulos/rosuvastatina-para-que-sirve)
 
 ## Fuentes
 
-- MedlinePlus en español. [Atorvastatina](https://medlineplus.gov/spanish/druginfo/meds/a600045-es.html).
-- MedlinePlus en español. [Colesterol](https://medlineplus.gov/spanish/cholesterol.html).
-
-- Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Atorvastatina Cinfa 20 mg comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/69536/FT_69536.html
+- Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Atorvastatina Cinfa comprimidos recubiertos con película EFG (revisión de octubre de 2024) [Internet]. Madrid: AEMPS; [citado 8 dic 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/69536/FT_69536.html](https://cima.aemps.es/cima/dochtml/ft/69536/FT_69536.html)
+- MedlinePlus en español. Atorvastatina (actualizado el 15 mar 2026) [Internet]. Bethesda: Biblioteca Nacional de Medicina de EE. UU.; [citado 8 dic 2026]. Disponible en: [https://medlineplus.gov/spanish/druginfo/meds/a600045-es.html](https://medlineplus.gov/spanish/druginfo/meds/a600045-es.html)
 - Sever PS, Dahlöf B, Poulter NR, Wedel H, Beevers G, Caulfield M, et al. Prevention of coronary and stroke events with atorvastatin in hypertensive patients who have average or lower-than-average cholesterol concentrations, in the Anglo-Scandinavian Cardiac Outcomes Trial—Lipid Lowering Arm (ASCOT-LLA): a multicentre randomised controlled trial. Lancet. 2003;361(9364):1149-58. doi:10.1016/S0140-6736(03)12948-0
 - LaRosa JC, Grundy SM, Waters DD, Shear C, Barter P, Fruchart JC, et al. Intensive lipid lowering with atorvastatin in patients with stable coronary disease. N Engl J Med. 2005;352(14):1425-35. doi:10.1056/NEJMoa050461
-- Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 nov 2026]. Disponible en: https://www.datos.gov.co/d/i7cb-raxc
+- Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 8 dic 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
 
 ## Sobre este artículo
 

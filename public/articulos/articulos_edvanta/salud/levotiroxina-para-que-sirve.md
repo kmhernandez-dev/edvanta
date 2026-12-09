@@ -2,8 +2,6 @@
 
 La levotiroxina es la hormona tiroidea T4 en forma sintética: el organismo no la distingue de la natural y la convierte en T3 en los tejidos. Su ficha técnica la indica en la sustitución del hipotiroidismo, el bocio eutiroideo benigno, la prevención de recidivas tras cirugía del bocio, la supresión en el carcinoma tiroideo y otros usos. Se toma una vez al día por la mañana, en ayunas, media hora antes del desayuno, y se ajusta por la TSH. Su semivida de unos 7 días explica por qué los cambios de dosis tardan semanas en verse. El éxito depende de los detalles: la hora, el ayuno y la separación de calcio, hierro, antiácidos y resinas.
 
-Pertenece al grupo farmacológico de Hormona tiroidea (T4 sintética).
-
 ## ¿Para qué sirve la levotiroxina?
 
 La levotiroxina es una hormona tiroidea sintética que reemplaza la T4 que la tiroides no produce. Se usa en hipotiroidismo, después de una tiroidectomía o yodoterapia, en algunas formas de bocio y en el cáncer de tiroides cuando se busca suprimir la TSH.
@@ -71,14 +69,6 @@ Su ficha técnica señala la TSH como el parámetro más fiable para ajustar la 
 - Colombia: 50 registros sanitarios vigentes con el código ATC H03AA01; consulta del 16-nov-2026.
 - España: autorizada como Eutirox de 25 a 200 microgramos.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 - Palpitaciones, dolor torácico o temblor.
@@ -112,22 +102,9 @@ Solo si hay hipotiroidismo no tratado. En personas eutiroideas no es un tratamie
 
 Tómala si lo recuerdas pronto; si ya pasó mucho tiempo, espera a la siguiente. No dupliques sin indicación.
 
-### ¿Cuánto tarda en hacer efecto Levotiroxina?
-
-5 a 6 horas  Su efecto se mantiene mientras el medicamento permanece en el cuerpo; la semivida es de unos 7 días; 9 a 10 en hipotiroidismo y 3 a 4 en hipertiroidismo. La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Levotiroxina en el embarazo?
-
-- Embarazo y lactancia: el tratamiento debe continuar y puede requerir más dosis; controlar la TSH en cada trimestre.
-
-### ¿Qué efectos secundarios de Levotiroxina son graves?
-
-Bien tolerada a la dosis adecuada. Con exceso de dosis o aumentos rápidos: arritmias como fibrilación auricular, taquicardia, palpitaciones, angina, cefalea, debilidad muscular y calambres.
-
 ## Artículos relacionados
 
 - [Monografía de Levotiroxina en el vademécum](/vademecum/levotiroxina)
-- [Levotiroxina: para qué sirve y cómo tomarla](/articulos/levotiroxina-para-que-sirve)
 - [Guía gratuita: levotiroxina](/recurso/levotiroxina)
 - [Medicamentos para la tiroides](/vademecum/medicamentos-para-la-tiroides)
 

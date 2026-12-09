@@ -32,7 +32,7 @@ export function fromWithName(displayName) {
  * Nunca lanza: las funciones de routes deben poder continuar
  * aunque el correo no se envíe.
  */
-export async function sendEmail({ to, subject, html, from }) {
+export async function sendEmail({ to, subject, html, from, headers }) {
   const apiKey = process.env.RESEND_API_KEY;
   const defaultFrom = process.env.FROM_EMAIL;
   const finalFrom = from || defaultFrom;
@@ -54,6 +54,8 @@ export async function sendEmail({ to, subject, html, from }) {
         to: Array.isArray(to) ? to : [to],
         subject,
         html,
+        // Encabezados opcionales, p. ej. List-Unsubscribe en los correos comerciales.
+        ...(headers && Object.keys(headers).length ? { headers } : {}),
       }),
     });
 

@@ -2,8 +2,6 @@
 
 El apixabán es un anticoagulante oral directo que inhibe el factor Xa. En la fibrilación auricular redujo el ictus o la embolia sistémica, el sangrado mayor y la mortalidad frente a warfarina en ARISTOTLE; en pacientes no aptos para antagonistas de vitamina K fue superior a aspirina en AVERROES. Se administra dos veces al día, no requiere monitorización rutinaria y exige revisar función renal, peso, edad, interacciones y adherencia.
 
-Pertenece al grupo farmacológico de Inhibidor directo y reversible del factor Xa.
-
 ## ¿Para qué sirve el apixabán?
 
 El apixabán es un anticoagulante oral que reduce el riesgo de coágulos en la fibrilación auricular no valvular, en el tratamiento y prevención de la trombosis venosa profunda y en la embolia pulmonar. No disuelve un coágulo ya formado: evita que se formen o crezcan.
@@ -115,14 +113,6 @@ La guía ACC/AHA de 2023 prefiere los anticoagulantes directos sobre la warfarin
 - Unión Europea: el apixabán está autorizado para las indicaciones descritas.
 - Estados Unidos: la FDA mantiene etiquetas vigentes de apixabán.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 - Sangrado que no cede.
@@ -157,22 +147,9 @@ No. Pero requiere control de función renal, hemograma y revisión de interaccio
 
 Solo con un plan del equipo. Algunos procedimientos no requieren suspenderlo; otros sí, con un tiempo definido.
 
-### ¿Cuánto tarda en hacer efecto Apixabán?
-
-Aproximadamente 3 a 4 horas  Su efecto se mantiene mientras el medicamento permanece en el cuerpo; la semivida es de aproximadamente 12 horas. La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Apixabán en el embarazo?
-
-- Embarazo: contraindicado. Los datos en humanos son limitados y el fármaco atraviesa la placenta; se prefiere un anticoagulante con más experiencia, como la heparina de bajo peso molecular. - Lactancia: contraindicado; se desconoce si pasa a la leche humana y no se puede excluir un riesgo para el lactante. - Fertilidad: los estudios en animales no muestran efectos sobre la fertilidad.
-
-### ¿Qué efectos secundarios de Apixabán son graves?
-
-La hemorragia es la reacción más importante. Las más frecuentes son epistaxis, equimosis, hematuria, menorragia y sangrado gastrointestinal. - Frecuentes: anemia, hemorragia, hematoma, epistaxis, náuseas y aumento de transaminasas. - Poco frecuentes: trombocitopenia, urticaria, prurito, elevación de bilirrubina y hemorragia intracraneal. - Raras: reacciones anafilácticas, angioedema, hemorragia retroperitoneal y hemorragia fatal. Ante un sangrado que no cede, un traumatismo craneal o una caída con golpe en la cabeza, se requiere evaluación urgente.
-
 ## Artículos relacionados
 
 - [Monografía de Apixabán en el vademécum](/vademecum/apixaban)
-- [Apixabán: para qué sirve, riesgos y cuidados](/articulos/apixaban-para-que-sirve)
 - [Anticoagulación: manejo farmacéutico](/articulos/anticoagulacion-manejo-farmaceutico)
 - [INVIMA: nefropatía asociada a anticoagulantes orales](/articulos/invima-comunica-riesgo-de-nefropatia-asociada-a-anticoagulantes-orales)
 - [Cursos de farmacología gratis](/articulos/cursos-de-farmacologia-gratis)

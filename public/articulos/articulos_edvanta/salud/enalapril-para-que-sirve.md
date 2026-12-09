@@ -10,8 +10,6 @@ El enalapril es un medicamento para la presión alta y la insuficiencia cardiaca
 
 El enalapril es un profármaco que se transforma en enalaprilat, un inhibidor potente de la enzima convertidora de angiotensina. Reduce la formación de angiotensina II y la secreción de aldosterona, y aumenta la bradicinina, lo que explica su eficacia y también su efecto adverso más característico: la tos seca. Se usa en hipertensión, en insuficiencia cardíaca sintomática y en la prevención de la insuficiencia cardíaca en pacientes con disfunción ventricular asintomática.
 
-Pertenece al grupo farmacológico de Inhibidor de la enzima convertidora de angiotensina (IECA).
-
 ## ¿Para qué sirve el enalapril?
 
 - [Hipertensión arterial](/articulos/presion-alta-sintomas-y-como-bajarla).
@@ -134,14 +132,6 @@ Estos resultados son la base de la recomendación de los IECA en la insuficienci
 - Unión Europea: el enalapril está autorizado para las indicaciones descritas en la ficha técnica.
 - Estados Unidos: la FDA tiene etiquetas vigentes de enalapril y de sus combinaciones; las indicaciones pueden variar.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
@@ -166,22 +156,9 @@ Sí, si así te lo indican. Lo importante es la constancia.
 
 Comienza a actuar en horas, pero el efecto completo puede tardar algunas semanas.
 
-### ¿Cuánto tarda en hacer efecto Enalapril?
-
-Enalapril hacia 1 hora; enalaprilat hacia 4 horas  Su efecto se mantiene mientras el medicamento permanece en el cuerpo; la semivida es de unas 11 horas para la acumulación de enalaprilat. La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Enalapril en el embarazo?
-
-- Embarazo: no se recomienda en el primer trimestre y está contraindicado en el segundo y tercero. La exposición fetal puede causar disminución de la función renal, oligohidramnios, retraso de la osificación del cráneo e hipotensión, insuficiencia renal e hiperpotasemia en el recién nacido. - Lactancia: pasa en concentraciones muy bajas a la leche. No se recomienda en prematuros ni en las primeras semanas posparto; en lactantes mayores puede considerarse si el tratamiento es necesario para la madre, con observación del niño.
-
-### ¿Qué efectos secundarios de Enalapril son graves?
-
-Las reacciones adversas más frecuentes son mareo, cefalea, astenia, hipotensión, tos y elevación del potasio. - Frecuentes: mareo, cefalea, síncope, alteración del gusto, hipotensión, tos, disnea, náuseas, diarrea, dolor abdominal, erupción, calambres musculares, fatiga e hiperpotasemia. - Poco frecuentes: hipotensión ortostática, palpitaciones, angina, infarto o accidente cerebrovascular por hipotensión excesiva, íleo, pancreatitis, vómitos, dispepsia, estreñimiento, sequedad de boca, prurito, urticaria, alopecia, disfunción renal, proteinuria e impotencia. - Raras: neutropenia,…
-
 ## Artículos relacionados
 
 - [Monografía de Enalapril en el vademécum](/vademecum/enalapril)
-- [Enalapril: para qué sirve y por qué produce tos](/articulos/enalapril-para-que-sirve)
 - [Medicamentos para la presión alta](/articulos/medicamentos-para-la-presion-alta)
 - [Guías de hipertensión 2024 y 2025: qué cambia para el QF](/articulos/guias-de-hipertension-2024-2025-que-cambia)
 

@@ -11,8 +11,6 @@ La ceftriaxona es una cefalosporina de tercera generación que se administra por
 
 La ceftriaxona es una cefalosporina de tercera generación que se administra por vía intravenosa o intramuscular. Se usa en meningitis, neumonía, pielonefritis, infecciones intraabdominales, gonorrea y sífilis. Su vida media prolongada permite una dosis diaria en muchas indicaciones. Las precauciones principales son la alergia a betalactámicos, la precipitación con calcio en neonatos, la litiasis biliar y la anemia hemolítica. La atención farmacéutica incluye la reconstitución, la estabilidad, la compatibilidad y la vigilancia clínica.
 
-Pertenece al grupo farmacológico de Cefalosporina de tercera generación.
-
 ## ¿Para qué sirve la ceftriaxona?
 
 La ficha técnica la indica en adultos y niños para:
@@ -29,6 +27,8 @@ La ficha técnica la indica en adultos y niños para:
 - Exacerbaciones de EPOC, enfermedad de Lyme diseminada, profilaxis quirúrgica y fiebre en pacientes neutropénicos.
 
 ## Cómo funciona
+
+La ceftriaxona se une a las proteínas fijadoras de penicilina e inhibe la síntesis del peptidoglicano de la pared bacteriana. La bacteria pierde su integridad y se lisa. Es bactericida y su efecto depende del tiempo que la concentración libre se mantiene por encima de la concentración mínima inhibitoria.
 
 Se une a las proteínas fijadoras de penicilina e inhibe la transpeptidación del peptidoglucano. La bacteria se lisa y muere; el efecto es bactericida y depende del tiempo por encima de la CMI (T > CMI).
 
@@ -106,10 +106,6 @@ Atraviesa la placenta. Los datos en embarazo son limitados; se usa si el benefic
 - Lactancia: pasa a la leche en concentraciones bajas; se puede considerar, vigilando diarrea o candidiasis en el bebé.
 - Fertilidad: los estudios en animales no muestran efectos adversos.
 
-## Cómo actúa
-
-La ceftriaxona se une a las proteínas fijadoras de penicilina e inhibe la síntesis del peptidoglicano de la pared bacteriana. La bacteria pierde su integridad y se lisa. Es bactericida y su efecto depende del tiempo que la concentración libre se mantiene por encima de la concentración mínima inhibitoria.
-
 ## Cómo se administra
 
 La dosis la define el médico según la infección, la edad, el peso y la función hepática y renal. Como referencia en adultos:
@@ -131,25 +127,13 @@ La dosis la define el médico según la infección, la edad, el peso y la funci�
 
 El CUM del INVIMA registra ceftriaxona en polvo para solución inyectable, sola y con lidocaína. Es de uso hospitalario o ambulatorio supervisado; verifica el registro y la forma de reconstitución.
 
-## Evidencia y situación en Colombia
+## Qué dice la evidencia
 
 La ceftriaxona es un pilar del tratamiento empírico de la meningitis bacteriana y de muchas infecciones graves por gramnegativos, con una cobertura predecible y una posología cómoda.
 
 En gonorrea, la dosis única intramuscular de 500 mg ha sido eficaz, aunque las guías actuales ajustan la dosis según el peso y la resistencia local.
 
 En sífilis, la ceftriaxona es una alternativa en pacientes alérgicos a penicilina, con esquemas prolongados para neurosífilis.
-
-- Colombia: el CUM registra ceftriaxona en polvo para solución inyectable, sola y con lidocaína.
-- Unión Europea: la ceftriaxona está autorizada para las indicaciones descritas.
-- Estados Unidos: la FDA mantiene etiquetas vigentes de ceftriaxona.
-
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
 
 ## Cuándo consultar
 
@@ -179,22 +163,9 @@ No hay una interacción directa grave descrita, pero durante una infección grav
 
 Puede ocurrir por el medicamento o por la infección. Si hay dolor, fiebre o sangrado, consulta.
 
-### ¿Cuánto tarda en hacer efecto Ceftriaxona?
-
-Al final de la perfusión o 1 a 2 horas tras la inyección IM  Su efecto se mantiene mientras el medicamento permanece en el cuerpo; la semivida es de 6 a 9 horas. La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Ceftriaxona en el embarazo?
-
-- Embarazo: atraviesa la placenta; los datos son limitados y se usa si el beneficio supera el riesgo. - Lactancia: pasa a la leche en concentraciones bajas; se puede considerar, vigilando diarrea o candidiasis en el bebé. - Fertilidad: los estudios en animales no muestran efectos adversos.
-
-### ¿Qué efectos secundarios de Ceftriaxona son graves?
-
-Las más frecuentes son eosinofilia, leucopenia, trombocitopenia, diarrea, rash y elevación de enzimas hepáticas. - Frecuentes: diarrea, heces blandas, náuseas, vómito y reacciones en el sitio de inyección. - Poco frecuentes: candidiasis genital, cefalea, mareo, prurito y aumento de creatinina. - Raras: anafilaxia, anemia hemolítica, encefalopatía, pancreatitis, colelitiasis, precipitación renal y reacciones cutáneas graves.
-
 ## Artículos relacionados
 
 - [Monografía de Ceftriaxona en el vademécum](/vademecum/ceftriaxona)
-- [Ceftriaxona: para qué sirve](/articulos/ceftriaxona-para-que-sirve)
 - [Cefalosporinas: generaciones](/articulos/cefalosporinas-generaciones)
 - [Betalactámicos: clasificación](/articulos/betalactamicos-clasificacion)
 
