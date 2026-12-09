@@ -111,7 +111,9 @@ ${(DIFICULTADES[c.slug] || []).length ? `<section><h2>Temas que se conversan en 
 <section><h2>Reglas del grupo</h2><ol>${c.reglas.map((t) => `<li>${t}</li>`).join('')}</ol><p>${c.noEs}</p></section>
 ${articulos ? `<section><h2>Artículos para empezar</h2><ul>${articulos}</ul></section>` : ''}
 ${htmlDeArticulos(TITULO_GUIAS_COMUNIDAD, articulosDeComunidad(c.slug, ARTICULOS), TEXTO_GUIAS_COMUNIDAD)}
-<section><h2>Cómo entrar al grupo de apoyo</h2><p>Inscríbete gratis en esta página y responde la encuesta de un minuto; después escribe por WhatsApp a Karla Hernández, química farmacéutica, para recibir el acceso al grupo de apoyo de ${cortoDeComunidad(c)}. <a href="${c.whatsapp}">Abrir WhatsApp</a>.</p>${curso}${guia}${guiaPaciente}</section>
+<section><h2>Cómo entrar al grupo de apoyo</h2><p>${c.grupoWhatsapp
+    ? `Inscríbete gratis en esta página con la encuesta de un minuto, o toca «Entrar al grupo de WhatsApp»: el botón te lleva directo al grupo de apoyo de ${cortoDeComunidad(c)}, que coordina Karla Hernández, química farmacéutica. ¿Dudas antes de entrar? <a href="${c.whatsapp}">Escríbele por WhatsApp</a>.`
+    : `Inscríbete gratis en esta página y responde la encuesta de un minuto; después escribe por WhatsApp a Karla Hernández, química farmacéutica, para recibir el acceso al grupo de apoyo de ${cortoDeComunidad(c)}. <a href="${c.whatsapp}">Abrir WhatsApp</a>.`}</p>${curso}${guia}${guiaPaciente}</section>
 <section><h2>Preguntas sobre el grupo de apoyo</h2>${faq}</section>`;
 };
 

@@ -6,9 +6,12 @@
  *  condición concreta. La puerta es el WhatsApp de Karla
  *  (+57 300 633 2244): la persona escribe, recibe las reglas y entra.
  *  Solo Feliz Sin Tiroides tiene además un grupo público de WhatsApp.
- *  `grupoWhatsapp` es el enlace de invitación del grupo de esa
- *  comunidad, cuando ya existe. No se muestra en la página: se entrega
- *  después de inscribirse (espacio del grupo y correo de bienvenida).
+ *  `grupoWhatsapp` es el enlace de invitación del grupo de WhatsApp de
+ *  esa comunidad (8-dic-2026: 22 de las 23 lo tienen; falta colon
+ *  irritable, donde Edvanta todavía no es administradora). Los botones
+ *  de entrar llevan directo al grupo (`entrar`); la comunidad sin enlace
+ *  sigue entrando por el WhatsApp de Karla. El enlace también va en el
+ *  espacio del grupo tras inscribirse y en el correo de bienvenida.
  *  Copia en api/lib/aula/comunidades.js (GRUPOS_WHATSAPP).
  *
  *  Reglas editoriales:
@@ -588,6 +591,7 @@ export const COMUNIDADES = [
     curso: { ruta: '/curso-de-farmacoterapia-de-la-hipertension-arterial', nombre: 'Farmacoterapia de la Hipertensión Arterial' },
     guia: { ruta: '/guia/atencion-farmaceutica-hipertension-arterial', nombre: 'Atención farmacéutica en hipertensión', publico: 'profesionales' },
     guiaPro: { ruta: '/guia/atencion-farmaceutica-hipertension-arterial', nombre: 'Atención farmacéutica en hipertensión' },
+    grupoWhatsapp: 'https://chat.whatsapp.com/BfQovlkgfmIDwAO6h2U1pj',
     herramienta: HERRAMIENTAS.hipertension,
     mensaje: 'Hola Karla, vengo de la comunidad de hipertensión en edvanta.co y quiero entrar. ¿Me compartes las reglas?',
     keywords: ['grupo de apoyo hipertensión', 'grupo de apoyo presión alta', 'comunidad de pacientes hipertensos', 'grupo de WhatsApp de hipertensión'],
@@ -679,6 +683,7 @@ export const COMUNIDADES = [
     curso: { ruta: '/curso-de-farmacologia-cardiovascular', nombre: 'Farmacología Cardiovascular' },
     guia: { ruta: '/guia/seguridad-del-medicamento', nombre: 'Seguridad del medicamento', publico: 'profesionales' },
     guiaPro: { ruta: '/guia/seguridad-del-medicamento', nombre: 'Seguridad del medicamento' },
+    grupoWhatsapp: 'https://chat.whatsapp.com/CZS3OTPvWvh4sCuNrrWWYT',
     herramienta: HERRAMIENTAS.colesterol,
     mensaje: 'Hola Karla, vengo de la comunidad de colesterol alto en edvanta.co y quiero entrar. ¿Me compartes las reglas?',
     keywords: ['grupo de apoyo colesterol alto', 'grupo de apoyo triglicéridos altos', 'comunidad de colesterol', 'grupo de WhatsApp de colesterol'],
@@ -718,6 +723,7 @@ export const COMUNIDADES = [
     curso: { ruta: '/curso-de-farmacoterapia-de-la-insuficiencia-cardiaca', nombre: 'Farmacoterapia de la Insuficiencia Cardíaca' },
     guia: { ruta: '/guia/seguridad-del-medicamento', nombre: 'Seguridad del medicamento', publico: 'profesionales' },
     guiaPro: { ruta: '/guia/seguridad-del-medicamento', nombre: 'Seguridad del medicamento' },
+    grupoWhatsapp: 'https://chat.whatsapp.com/CGxJPUNiF3967e9SQFGCfp',
     herramienta: HERRAMIENTAS.insuficienciaCardiaca,
     mensaje: 'Hola Karla, vengo de la comunidad de insuficiencia cardíaca en edvanta.co y quiero entrar. ¿Me compartes las reglas?',
     keywords: ['grupo de apoyo insuficiencia cardíaca', 'grupo de apoyo para pacientes cardíacos', 'comunidad de insuficiencia cardíaca', 'grupo de apoyo para cuidadores de pacientes cardíacos'],
@@ -758,6 +764,7 @@ export const COMUNIDADES = [
     curso: { ruta: '/curso-de-farmacoterapia-del-asma-y-la-epoc', nombre: 'Farmacoterapia del Asma y la EPOC' },
     guia: { ruta: '/guia/problemas-farmacoterapeuticos', nombre: 'Problemas farmacoterapéuticos', publico: 'profesionales' },
     guiaPro: { ruta: '/guia/problemas-farmacoterapeuticos', nombre: 'Problemas farmacoterapéuticos' },
+    grupoWhatsapp: 'https://chat.whatsapp.com/EIyU5CIiu3n5OksuonUzPX',
     herramienta: HERRAMIENTAS.asma,
     mensaje: 'Hola Karla, vengo de la comunidad de asma en edvanta.co y quiero entrar. ¿Me compartes las reglas?',
     keywords: ['grupo de apoyo asma', 'comunidad de asma', 'grupo de WhatsApp de asma', 'comunidad de pacientes asmáticos'],
@@ -795,6 +802,7 @@ export const COMUNIDADES = [
     curso: { ruta: '/curso-de-farmacoterapia-del-asma-y-la-epoc', nombre: 'Farmacoterapia del Asma y la EPOC' },
     guia: { ruta: '/guia/problemas-farmacoterapeuticos', nombre: 'Problemas farmacoterapéuticos', publico: 'profesionales' },
     guiaPro: { ruta: '/guia/problemas-farmacoterapeuticos', nombre: 'Problemas farmacoterapéuticos' },
+    grupoWhatsapp: 'https://chat.whatsapp.com/EwGdlzw75R6Lrtu02uemqT',
     herramienta: HERRAMIENTAS.epoc,
     mensaje: 'Hola Karla, vengo de la comunidad de EPOC en edvanta.co y quiero entrar. ¿Me compartes las reglas?',
     keywords: ['grupo de apoyo EPOC', 'comunidad de EPOC', 'grupo de apoyo enfermedad pulmonar', 'comunidad de pacientes con EPOC'],
@@ -842,6 +850,7 @@ export const COMUNIDADES = [
     curso: { ruta: '/curso-de-farmacologia-endocrina', nombre: 'Farmacología Endocrina' },
     guia: { ruta: '/guia/sana-tu-metabolismo', nombre: 'Sana tu metabolismo', publico: 'pacientes' },
     guiaPro: { ruta: '/guia/seguridad-del-medicamento', nombre: 'Seguridad del medicamento' },
+    grupoWhatsapp: 'https://chat.whatsapp.com/HnvLDicDBkK4Fg1UL09hrY',
     herramienta: HERRAMIENTAS.obesidad,
     mensaje: 'Hola Karla, vengo de la comunidad de obesidad y metabolismo en edvanta.co y quiero entrar. ¿Me compartes las reglas?',
     keywords: ['grupo de apoyo obesidad', 'grupo de apoyo para bajar de peso', 'comunidad de obesidad', 'grupo de WhatsApp para bajar de peso', 'comunidad de salud metabólica'],
@@ -879,6 +888,7 @@ export const COMUNIDADES = [
     curso: { ruta: '/curso-de-farmacologia-gastrointestinal', nombre: 'Farmacología Gastrointestinal' },
     guia: { ruta: '/guia/seguridad-del-medicamento', nombre: 'Seguridad del medicamento', publico: 'profesionales' },
     guiaPro: { ruta: '/guia/seguridad-del-medicamento', nombre: 'Seguridad del medicamento' },
+    grupoWhatsapp: 'https://chat.whatsapp.com/IBpPHcY7yE280Ax20y4KAY',
     herramienta: HERRAMIENTAS.higadoGraso,
     mensaje: 'Hola Karla, vengo de la comunidad de hígado graso en edvanta.co y quiero entrar. ¿Me compartes las reglas?',
     keywords: ['grupo de apoyo hígado graso', 'comunidad de hígado graso', 'comunidad de pacientes con hígado graso', 'grupo de WhatsApp de hígado graso'],
@@ -918,6 +928,7 @@ export const COMUNIDADES = [
     curso: { ruta: '/curso-de-farmacologia-gastrointestinal', nombre: 'Farmacología Gastrointestinal' },
     guia: { ruta: '/guia/desinflama-tu-estomago-21-dias', nombre: 'Desinflama tu estómago en 21 días', publico: 'pacientes' },
     guiaPro: { ruta: '/guia/problemas-farmacoterapeuticos', nombre: 'Problemas farmacoterapéuticos' },
+    grupoWhatsapp: 'https://chat.whatsapp.com/CUzBkbRg0Gq7VErWhxm899',
     herramienta: HERRAMIENTAS.gastritis,
     mensaje: 'Hola Karla, vengo de la comunidad de gastritis y reflujo en edvanta.co y quiero entrar. ¿Me compartes las reglas?',
     keywords: ['grupo de apoyo gastritis', 'grupo de apoyo reflujo', 'comunidad de pacientes con gastritis', 'grupo de WhatsApp de gastritis'],
@@ -994,6 +1005,7 @@ export const COMUNIDADES = [
     curso: { ruta: '/curso-de-farmacologia-gastrointestinal', nombre: 'Farmacología Gastrointestinal' },
     guia: { ruta: '/guia/desinflama-tu-estomago-21-dias', nombre: 'Desinflama tu estómago en 21 días', publico: 'pacientes' },
     guiaPro: { ruta: '/guia/problemas-farmacoterapeuticos', nombre: 'Problemas farmacoterapéuticos' },
+    grupoWhatsapp: 'https://chat.whatsapp.com/HqE9LPesMzSJbec5RDXz5l',
     herramienta: HERRAMIENTAS.estrenimiento,
     mensaje: 'Hola Karla, vengo de la comunidad de estreñimiento en edvanta.co y quiero entrar. ¿Me compartes las reglas?',
     keywords: ['grupo de apoyo estreñimiento', 'grupo de apoyo estreñimiento crónico', 'comunidad de estreñimiento', 'comunidad de pacientes con estreñimiento'],
@@ -1034,6 +1046,7 @@ export const COMUNIDADES = [
     curso: { ruta: '/curso-de-farmacologia-renal', nombre: 'Farmacología Renal' },
     guia: { ruta: '/guia/stewardship-farmaceutico-proa', nombre: 'Stewardship farmacéutico y PROA', publico: 'profesionales' },
     guiaPro: { ruta: '/guia/stewardship-farmaceutico-proa', nombre: 'Stewardship farmacéutico y PROA' },
+    grupoWhatsapp: 'https://chat.whatsapp.com/EgG995912tv55D9nhlfQmy',
     herramienta: HERRAMIENTAS.infeccionUrinaria,
     mensaje: 'Hola Karla, vengo de la comunidad de infección urinaria en edvanta.co y quiero entrar. ¿Me compartes las reglas?',
     keywords: ['grupo de apoyo infección urinaria', 'grupo de apoyo infecciones urinarias recurrentes', 'grupo de apoyo cistitis', 'comunidad de infección urinaria'],
@@ -1081,6 +1094,7 @@ export const COMUNIDADES = [
     curso: { ruta: '/curso-de-farmacologia-del-sistema-nervioso-central', nombre: 'Farmacología del Sistema Nervioso Central' },
     guia: { ruta: '/guia/seguridad-del-medicamento', nombre: 'Seguridad del medicamento', publico: 'profesionales' },
     guiaPro: { ruta: '/guia/seguridad-del-medicamento', nombre: 'Seguridad del medicamento' },
+    grupoWhatsapp: 'https://chat.whatsapp.com/L599T3MCUTH9H375RaEQ4c',
     herramienta: HERRAMIENTAS.artrosis,
     mensaje: 'Hola Karla, vengo de la comunidad de artrosis y dolor crónico en edvanta.co y quiero entrar. ¿Me compartes las reglas?',
     keywords: ['grupo de apoyo dolor crónico', 'grupo de apoyo artrosis', 'comunidad de pacientes con dolor crónico', 'comunidad de artrosis'],
@@ -1119,6 +1133,7 @@ export const COMUNIDADES = [
     curso: { ruta: '/curso-de-farmacologia-del-sistema-nervioso-central', nombre: 'Farmacología del Sistema Nervioso Central' },
     guia: { ruta: '/guia/seguridad-del-medicamento', nombre: 'Seguridad del medicamento', publico: 'profesionales' },
     guiaPro: { ruta: '/guia/seguridad-del-medicamento', nombre: 'Seguridad del medicamento' },
+    grupoWhatsapp: 'https://chat.whatsapp.com/Eam3GjYuUWw9wJmY9zJk4W',
     herramienta: HERRAMIENTAS.migrana,
     mensaje: 'Hola Karla, vengo de la comunidad de migraña en edvanta.co y quiero entrar. ¿Me compartes las reglas?',
     keywords: ['grupo de apoyo migraña', 'comunidad de migraña', 'grupo de WhatsApp de migraña', 'comunidad de pacientes con migraña'],
@@ -1158,6 +1173,7 @@ export const COMUNIDADES = [
     curso: { ruta: '/curso-de-psicofarmacologia', nombre: 'Psicofarmacología' },
     guia: { ruta: '/guia/entrevista-farmaceutica-avanzada', nombre: 'Entrevista farmacéutica avanzada', publico: 'profesionales' },
     guiaPro: { ruta: '/guia/entrevista-farmaceutica-avanzada', nombre: 'Entrevista farmacéutica avanzada' },
+    grupoWhatsapp: 'https://chat.whatsapp.com/JyEPDRpbzCgFncuAKMLiNx',
     herramienta: HERRAMIENTAS.ansiedad,
     mensaje: 'Hola Karla, vengo de la comunidad de ansiedad e insomnio en edvanta.co y quiero entrar. ¿Me compartes las reglas?',
     keywords: ['grupo de apoyo para la ansiedad', 'grupo de apoyo para personas con ansiedad', 'grupo de apoyo ansiedad WhatsApp', 'grupo de apoyo insomnio', 'comunidad de ansiedad'],
@@ -1197,6 +1213,7 @@ export const COMUNIDADES = [
     curso: { ruta: '/curso-de-farmacologia-renal', nombre: 'Farmacología Renal' },
     guia: { ruta: '/guia/seguridad-del-medicamento', nombre: 'Seguridad del medicamento', publico: 'profesionales' },
     guiaPro: { ruta: '/guia/seguridad-del-medicamento', nombre: 'Seguridad del medicamento' },
+    grupoWhatsapp: 'https://chat.whatsapp.com/KNtHwGQrUstGcJe06W3urV',
     herramienta: HERRAMIENTAS.gota,
     mensaje: 'Hola Karla, vengo de la comunidad de gota y ácido úrico en edvanta.co y quiero entrar. ¿Me compartes las reglas?',
     keywords: ['grupo de apoyo gota', 'grupo de apoyo ácido úrico', 'comunidad de pacientes con gota', 'comunidad de ácido úrico'],
@@ -1235,6 +1252,7 @@ export const COMUNIDADES = [
     ],
     curso: { ruta: '/curso-de-farmacologia-renal', nombre: 'Farmacología Renal' },
     guiaPro: { ruta: '/guia/seguridad-del-medicamento', nombre: 'Seguridad del medicamento' },
+    grupoWhatsapp: 'https://chat.whatsapp.com/DH7bnwCIq7H8Tqhf4WLezQ',
     herramienta: HERRAMIENTAS.renal,
     mensaje: 'Hola Karla, vengo de la comunidad de enfermedad renal crónica en edvanta.co y quiero entrar. ¿Me compartes las reglas?',
     keywords: ['grupo de apoyo para personas con insuficiencia renal', 'grupo de apoyo enfermedad renal crónica', 'grupo de apoyo riñón', 'comunidad de pacientes renales'],
@@ -1274,6 +1292,7 @@ export const COMUNIDADES = [
     ],
     curso: { ruta: '/curso-de-farmacologia-cardiovascular', nombre: 'Farmacología Cardiovascular' },
     guiaPro: { ruta: '/guia/seguridad-del-medicamento', nombre: 'Seguridad del medicamento' },
+    grupoWhatsapp: 'https://chat.whatsapp.com/Lj8kb7P8y6t6cgbSx5ypNH',
     herramienta: HERRAMIENTAS.fibrilacion,
     mensaje: 'Hola Karla, vengo de la comunidad de fibrilación auricular en edvanta.co y quiero entrar. ¿Me compartes las reglas?',
     keywords: ['grupo de apoyo fibrilación auricular', 'grupo de apoyo anticoagulados', 'comunidad de pacientes con arritmia', 'comunidad de fibrilación auricular'],
@@ -1314,6 +1333,7 @@ export const COMUNIDADES = [
     ],
     curso: { ruta: '/curso-de-psicofarmacologia', nombre: 'Psicofarmacología' },
     guiaPro: { ruta: '/guia/entrevista-farmaceutica-avanzada', nombre: 'Entrevista farmacéutica avanzada' },
+    grupoWhatsapp: 'https://chat.whatsapp.com/BAqIf6cjG58KpBTdwXeLs3',
     herramienta: HERRAMIENTAS.saludMental,
     mensaje: 'Hola Karla, vengo de la comunidad de salud mental en edvanta.co y quiero entrar. ¿Me compartes las reglas?',
     keywords: ['grupo de apoyo depresión y ansiedad', 'grupo de apoyo depresión y ansiedad WhatsApp', 'grupo de apoyo emocional gratis', 'grupo de apoyo para personas con depresión', 'grupo de apoyo salud mental'],
@@ -1352,6 +1372,7 @@ export const COMUNIDADES = [
       'fluconazol-para-que-sirve',
     ],
     guiaPro: { ruta: '/guia/seguridad-del-medicamento', nombre: 'Seguridad del medicamento' },
+    grupoWhatsapp: 'https://chat.whatsapp.com/J8Tg6rBA0RIE1USCuKPQMh',
     herramienta: HERRAMIENTAS.piel,
     mensaje: 'Hola Karla, vengo de la comunidad de piel y dermatología en edvanta.co y quiero entrar. ¿Me compartes las reglas?',
     keywords: ['grupo de apoyo acné', 'grupo de apoyo dermatitis atópica', 'comunidad de dermatitis atópica', 'comunidad de dermatología'],
@@ -1389,6 +1410,7 @@ export const COMUNIDADES = [
     ],
     curso: { ruta: '/curso-de-farmacologia-endocrina', nombre: 'Farmacología Endocrina' },
     guiaPro: { ruta: '/guia/seguridad-del-medicamento', nombre: 'Seguridad del medicamento' },
+    grupoWhatsapp: 'https://chat.whatsapp.com/IlAWza7HNxTFtAro0N7P52',
     herramienta: HERRAMIENTAS.hueso,
     mensaje: 'Hola Karla, vengo de la comunidad de osteoporosis y menopausia en edvanta.co y quiero entrar. ¿Me compartes las reglas?',
     keywords: ['grupo de apoyo menopausia', 'grupo de apoyo osteoporosis', 'comunidad de menopausia', 'comunidad de pacientes con osteoporosis'],
@@ -1426,6 +1448,7 @@ export const COMUNIDADES = [
     ],
     curso: { ruta: '/curso-de-farmacologia-renal', nombre: 'Farmacología Renal' },
     guiaPro: { ruta: '/guia/seguridad-del-medicamento', nombre: 'Seguridad del medicamento' },
+    grupoWhatsapp: 'https://chat.whatsapp.com/EIpiS9tHfaeAance3rHA3X',
     herramienta: HERRAMIENTAS.calculos,
     mensaje: 'Hola Karla, vengo de la comunidad de cálculos renales en edvanta.co y quiero entrar. ¿Me compartes las reglas?',
     keywords: ['grupo de apoyo cálculos renales', 'grupo de apoyo piedras en el riñón', 'comunidad de pacientes con cálculos', 'comunidad de cálculos renales'],
@@ -1435,7 +1458,11 @@ export const COMUNIDADES = [
       seo: 'Grupo de apoyo para cálculos renales',
     },
   },
-].map((c) => ({ ...c, ruta: `/comunidades/${c.slug}`, whatsapp: whatsappDe(c) }));
+].map((c) => {
+  const whatsapp = whatsappDe(c);
+  // `entrar`: el grupo de WhatsApp si ya existe; si no, el chat con Karla.
+  return { ...c, ruta: `/comunidades/${c.slug}`, whatsapp, entrar: c.grupoWhatsapp || whatsapp, entraAlGrupo: Boolean(c.grupoWhatsapp) };
+});
 
 function whatsappDe(c) {
   return waLink(`${c.mensaje} Vengo de: https://edvanta.co/comunidades/${c.slug}`);

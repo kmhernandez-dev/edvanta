@@ -69,7 +69,10 @@ export function preguntasDeComunidad(c, tituloDeArticulo = () => null) {
   const p = [];
   p.push([
     `¿Cómo entro al grupo de apoyo de ${n}?`,
-    `Escribe por WhatsApp a Karla Hernández, química farmacéutica de Edvanta, y dile que quieres entrar al grupo de ${n}. Recibes las reglas y la bienvenida, y desde ahí participas a tu ritmo, sin obligación de escribir.`,
+    // Con grupo de WhatsApp creado se entra directo; si no, por el WhatsApp de Karla.
+    c.grupoWhatsapp
+      ? `Toca «Entrar al grupo de WhatsApp» en esta página: el botón te lleva directo al grupo de ${n}, que coordina Karla Hernández, química farmacéutica de Edvanta. Al entrar lees las reglas y desde ahí participas a tu ritmo, sin obligación de escribir. Si te inscribes con la encuesta, también recibes el enlace en tu correo.`
+      : `Escribe por WhatsApp a Karla Hernández, química farmacéutica de Edvanta, y dile que quieres entrar al grupo de ${n}. Recibes las reglas y la bienvenida, y desde ahí participas a tu ritmo, sin obligación de escribir.`,
   ]);
   p.push(['¿El grupo de apoyo es gratis?', `Sí. Entrar al grupo de ${n} no cuesta nada y dentro del grupo no se vende nada.`]);
   if (c.paraQuien?.length) {

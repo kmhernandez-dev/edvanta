@@ -58,6 +58,26 @@ export const GRUPOS = {
 export const GRUPOS_WHATSAPP = {
   tiroides: 'https://chat.whatsapp.com/EBk67w0Xy88FFWpZVmmdJf',
   'diabetes-tipo-2': 'https://chat.whatsapp.com/FSdupEkOaqf1IpViuxbTf0',
+  'hipertension-arterial': 'https://chat.whatsapp.com/BfQovlkgfmIDwAO6h2U1pj',
+  'colesterol-alto': 'https://chat.whatsapp.com/CZS3OTPvWvh4sCuNrrWWYT',
+  'insuficiencia-cardiaca': 'https://chat.whatsapp.com/CGxJPUNiF3967e9SQFGCfp',
+  asma: 'https://chat.whatsapp.com/EIyU5CIiu3n5OksuonUzPX',
+  epoc: 'https://chat.whatsapp.com/EwGdlzw75R6Lrtu02uemqT',
+  obesidad: 'https://chat.whatsapp.com/HnvLDicDBkK4Fg1UL09hrY',
+  'higado-graso': 'https://chat.whatsapp.com/IBpPHcY7yE280Ax20y4KAY',
+  'gastritis-y-reflujo': 'https://chat.whatsapp.com/CUzBkbRg0Gq7VErWhxm899',
+  estrenimiento: 'https://chat.whatsapp.com/HqE9LPesMzSJbec5RDXz5l',
+  'infeccion-urinaria': 'https://chat.whatsapp.com/EgG995912tv55D9nhlfQmy',
+  'artrosis-y-dolor-cronico': 'https://chat.whatsapp.com/L599T3MCUTH9H375RaEQ4c',
+  migrana: 'https://chat.whatsapp.com/Eam3GjYuUWw9wJmY9zJk4W',
+  'ansiedad-e-insomnio': 'https://chat.whatsapp.com/JyEPDRpbzCgFncuAKMLiNx',
+  'gota-y-acido-urico': 'https://chat.whatsapp.com/KNtHwGQrUstGcJe06W3urV',
+  'enfermedad-renal-cronica': 'https://chat.whatsapp.com/DH7bnwCIq7H8Tqhf4WLezQ',
+  'fibrilacion-auricular': 'https://chat.whatsapp.com/Lj8kb7P8y6t6cgbSx5ypNH',
+  'salud-mental': 'https://chat.whatsapp.com/BAqIf6cjG58KpBTdwXeLs3',
+  'piel-y-dermatologia': 'https://chat.whatsapp.com/J8Tg6rBA0RIE1USCuKPQMh',
+  'osteoporosis-y-menopausia': 'https://chat.whatsapp.com/IlAWza7HNxTFtAro0N7P52',
+  'calculos-renales': 'https://chat.whatsapp.com/EIpiS9tHfaeAance3rHA3X',
 };
 
 export const ROLES = ['paciente', 'cuidador', 'en-estudio', 'profesional', 'otro'];

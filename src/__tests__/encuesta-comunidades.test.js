@@ -19,6 +19,27 @@ describe('encuesta de los grupos de apoyo', () => {
     for (const url of Object.values(enlaces)) expect(url).toMatch(/^https:\/\/chat\.whatsapp\.com\/[A-Za-z0-9]+$/);
   });
 
+  it('cada comunidad con grupo entra directo a su grupo, sin repetir enlaces; la que no, por el WhatsApp de Karla', () => {
+    const conGrupo = COMUNIDADES.filter((c) => c.grupoWhatsapp);
+    expect(conGrupo.length).toBe(22);
+    expect(new Set(conGrupo.map((c) => c.grupoWhatsapp)).size).toBe(conGrupo.length);
+    for (const c of conGrupo) {
+      expect(c.entrar, c.slug).toBe(c.grupoWhatsapp);
+      expect(c.entraAlGrupo, c.slug).toBe(true);
+    }
+    const sinGrupo = COMUNIDADES.filter((c) => !c.grupoWhatsapp);
+    expect(sinGrupo.map((c) => c.slug)).toEqual(['colon-irritable']);
+    for (const c of sinGrupo) {
+      expect(c.entrar).toMatch(/^https:\/\/wa\.me\//);
+      expect(c.entraAlGrupo).toBe(false);
+    }
+    // Los que se entregaron el 8-dic-2026 (muestra): hipertensión, obesidad y cálculos renales.
+    const de = (slug) => COMUNIDADES.find((c) => c.slug === slug).entrar;
+    expect(de('hipertension-arterial')).toBe('https://chat.whatsapp.com/BfQovlkgfmIDwAO6h2U1pj');
+    expect(de('obesidad')).toBe('https://chat.whatsapp.com/HnvLDicDBkK4Fg1UL09hrY');
+    expect(de('calculos-renales')).toBe('https://chat.whatsapp.com/EIpiS9tHfaeAance3rHA3X');
+  });
+
   it('el servidor valida las mismas opciones que muestra el formulario', () => {
     expect(api.ROLES).toEqual(ids(ROLES_COMUNIDAD));
     expect(api.TIEMPOS).toEqual(ids(TIEMPOS));
