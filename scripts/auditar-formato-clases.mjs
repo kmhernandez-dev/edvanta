@@ -70,7 +70,7 @@ for (const f of filas) for (const m of f.marcas_de_plantilla.split('; ').filter(
 
 const md = `# Formato de las clases del aula
 
-Generado por \`node scripts/auditar-formato-clases.mjs\` sobre las migraciones del repositorio (incluye \`202_formato_unico_de_clases.sql\`). Lo editado a mano en el panel de producción no aparece aquí. Detalle por clase: \`formato-clases.csv\`.
+Generado por \`node scripts/auditar-formato-clases.mjs\` sobre las migraciones del repositorio. Las cifras de bloques de este informe se midieron con \`202_formato_unico_de_clases.sql\` aplicada; esa migración está apartada en \`api/migrations-pendientes/\` y todavía no corre en producción. Lo editado a mano en el panel de producción no aparece aquí. Detalle por clase: \`formato-clases.csv\`.
 
 ## El formato de referencia (cursos de Farmacoterapia)
 

@@ -1,5 +1,6 @@
 /**
- * 202_formato_unico_de_clases.sql: todas las clases con el formato de
+ * api/migrations-pendientes/202_formato_unico_de_clases.sql (no se ejecuta en
+ * producción hasta que se decida): todas las clases con el formato de
  * Farmacoterapia, sin contenido nuevo (solo vuelve el texto retirado).
  */
 import { PGlite } from '@electric-sql/pglite';
@@ -14,8 +15,9 @@ import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { cleanMigrationSql } from '../lib/sql-text.js';
 
 const dir = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'migrations');
-const MIGRACION = '202_formato_unico_de_clases.sql';
-const sql = (f) => cleanMigrationSql(readFileSync(path.join(dir, f), 'utf8'));
+// Apartada del despliegue: vive en api/migrations-pendientes (ver su LEEME.md).
+const MIGRACION = path.join(dir, '..', 'migrations-pendientes', '202_formato_unico_de_clases.sql');
+const sql = (f) => cleanMigrationSql(readFileSync(path.isAbsolute(f) ? f : path.join(dir, f), 'utf8'));
 
 const BLOQUES = `
   SELECT l.id AS clase, l.title AS titulo, c.title AS curso, c.category AS categoria,
@@ -36,7 +38,7 @@ const esLista = (b) => b.type === 'texto' && (/^<ol>/.test(b.html || '') || /^<h
 
 beforeAll(async () => {
   db = new PGlite({ extensions: { pg_trgm, pgcrypto, unaccent, uuid_ossp } });
-  for (const f of readdirSync(dir).filter((x) => x.endsWith('.sql') && x < MIGRACION).sort()) await db.exec(sql(f));
+  for (const f of readdirSync(dir).filter((x) => x.endsWith('.sql')).sort()) await db.exec(sql(f));
   antes = await leer();
   await db.exec(sql(MIGRACION));
   clases = await leer();
