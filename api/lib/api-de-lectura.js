@@ -18,7 +18,16 @@ export const RUTAS_DE_LECTURA = [
   'companies', 'projects', 'groups', 'certifications', 'resources', 'search', 'clase-publica',
 ];
 
-const PATRON = new RegExp(`^/api/(${RUTAS_DE_LECTURA.join('|')})(/|$)`);
+/**
+ * Dos lecturas públicas del aula que la clase abierta y la ficha piden al
+ * cargar: las valoraciones del curso y el precio del certificado. Sin sesión
+ * no devuelven nada de la persona. La prueba en tiempo real de Search
+ * Console las mostraba bloqueadas (11-dic-2026). El resto de /api/aula/
+ * (cuenta, cursos de la persona, administración) sigue bloqueado.
+ */
+export const LECTURAS_DEL_AULA = ['opiniones/curso/', 'precio-certificado/'];
+
+const PATRON = new RegExp(`^/api/(${RUTAS_DE_LECTURA.join('|')})(/|$)|^/api/aula/(${LECTURAS_DEL_AULA.join('|')})`);
 
 export function esApiDeLectura(ruta = '') {
   return PATRON.test(ruta);

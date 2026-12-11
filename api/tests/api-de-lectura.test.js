@@ -29,13 +29,14 @@ function permitido(ruta) {
 describe('API de lectura del catálogo', () => {
   it('robots.txt deja a Google leer lo que las páginas piden al cargar', () => {
     for (const r of ['/api/ficha/curso-de-manipulacion-de-alimentos', '/api/clase-publica/curso-x/clase-y', '/api/courses?category=Calidad',
-      '/api/cursos-edvanta/7', '/api/cursos-edvanta/7/portada', '/api/careers/medical-affairs', '/api/search?q=invima']) {
+      '/api/cursos-edvanta/7', '/api/cursos-edvanta/7/portada', '/api/careers/medical-affairs', '/api/search?q=invima',
+      '/api/aula/opiniones/curso/edvanta-67', '/api/aula/opiniones/curso/edvanta-67/comentarios?pagina=1', '/api/aula/precio-certificado/67']) {
       expect(permitido(r), r).toBe(true);
     }
   });
 
   it('el resto de la API y las áreas privadas siguen bloqueadas', () => {
-    for (const r of ['/api/aula/me', '/api/admin/edvanta', '/api/academia/auth/login', '/api/create-preference', '/api/list-orders',
+    for (const r of ['/api/aula/me', '/api/aula/me/courses', '/api/aula/admin/courses', '/api/aula/opiniones/mias','/api/admin/edvanta', '/api/academia/auth/login', '/api/create-preference', '/api/list-orders',
       '/api/course-clicks', '/api/cv-ia', '/api/fst-app/x', '/aula', '/cuenta?next=/x', '/fst-app']) {
       expect(permitido(r), r).toBe(false);
     }
@@ -55,6 +56,9 @@ describe('API de lectura del catálogo', () => {
     };
     expect(cabecera('/api/ficha/curso-x')).toBe('noindex');
     expect(cabecera('/api/courses')).toBe('noindex');
+    expect(cabecera('/api/aula/opiniones/curso/edvanta-67')).toBe('noindex');
+    expect(cabecera('/api/aula/precio-certificado/67')).toBe('noindex');
+    expect(cabecera('/api/aula/me/courses')).toBeUndefined();
     expect(cabecera('/api/cursos-edvanta/7/portada')).toBeUndefined();
     expect(cabecera('/api/paginas/slug/curso-x')).toBeUndefined();
     expect(cabecera('/api/sitemap-cursos.xml')).toBeUndefined();

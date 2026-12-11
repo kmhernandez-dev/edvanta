@@ -24,6 +24,10 @@ Allow: /api/certifications
 Allow: /api/resources
 Allow: /api/search
 Allow: /api/clase-publica
+# Lecturas públicas del aula que la clase y la ficha piden al cargar
+# (valoraciones y precio del certificado). Lista: LECTURAS_DEL_AULA.
+Allow: /api/aula/opiniones/curso/
+Allow: /api/aula/precio-certificado/
 Disallow: /aula
 Disallow: /fst-app
 Disallow: /mi-espacio
