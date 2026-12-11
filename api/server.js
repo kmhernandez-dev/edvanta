@@ -66,9 +66,17 @@ import { createAulaRouter, startAula } from './routes/aula/index.js';
 import { fromPgPool } from './lib/aula/db.js';
 import { createDiskStorage } from './lib/aula/storage.js';
 import { parseAdminEmails, parseAdminHashes } from './lib/aula/accounts.js';
-import { sendEmail, fromWithName } from './lib/resend.js';
+import { enviarCorreo, sendEmail, fromWithName } from './lib/resend.js';
+import { sincronizarContactos } from './lib/aula/crm-contactos.js';
+import { crearRutaDeEventos } from './routes/correo-eventos.js';
 import { correrEmbudoProgramado } from './lib/aula/embudo-programado.js';
+import { configDeCampana, correrCampana } from './lib/aula/campana-gestion-calidad.js';
+import { secretoDeBajas } from './lib/aula/bajas.js';
+import { crearRutasDeBajas } from './routes/correos-baja.js';
+import { crearRutasDeNovedades } from './routes/correos-novedades.js';
+import { configDeRuta, correrRuta } from './lib/aula/campana-ruta-gratuita.js';
 import { crearWebhookHotmart } from './routes/hotmart-webhook.js';
+import { noIndexarApiDeLectura } from './lib/api-de-lectura.js';
 
 const PORT = parseInt(process.env.PORT || '3000', 10);
 const NODE_ENV = process.env.NODE_ENV || 'development';
@@ -97,8 +105,10 @@ app.disable('x-powered-by');
 
 // ── Middlewares ──────────────────────────────────────────────
 // El aula trae su propio parser (contenidos más largos y subidas por partes).
+// Los eventos de Resend necesitan el cuerpo crudo para verificar la firma.
 const jsonSmall = express.json({ limit: '128kb' });
-app.use((req, res, next) => (req.path.startsWith('/api/aula/') ? next() : jsonSmall(req, res, next)));
+const conParserPropio = (p) => p.startsWith('/api/aula/') || p.startsWith('/api/correos/eventos');
+app.use((req, res, next) => (conParserPropio(req.path) ? next() : jsonSmall(req, res, next)));
 
 app.use(cors({
   origin(origin, callback) {
@@ -139,6 +149,10 @@ app.use((req, res, next) => {
   });
   next();
 });
+
+// La API de lectura del catálogo la puede pedir Google al renderizar
+// (robots.txt la permite), pero su JSON no se indexa.
+app.use(noIndexarApiDeLectura);
 
 // ── Health ───────────────────────────────────────────────────
 // Liveness: ¿el proceso está vivo? No consulta dependencias externas.
@@ -404,7 +418,12 @@ const aulaDb = fromPgPool(pool);
 const aulaStorage = createDiskStorage(process.env.AULA_STORAGE_DIR || './.data/aula');
 const aulaAdminHashes = parseAdminHashes(process.env.AULA_ADMIN_EMAIL_HASHES);
 const aulaMailer = {
-  send: ({ to, subject, html }) => sendEmail({ to, subject, html, from: fromWithName('Edvanta') || undefined }),
+  // Devuelve el id de Resend (o true) si salió y false si no: el embudo y
+  // las campañas guardan el id para unir cada envío con sus eventos (CRM).
+  send: async ({ to, subject, html, headers, tags }) => {
+    const r = await enviarCorreo({ to, subject, html, headers, tags, from: fromWithName('Edvanta') || undefined });
+    return r.ok ? (r.id || true) : false;
+  },
 };
 app.use('/api/aula', createAulaRouter({
   db: aulaDb,
@@ -420,6 +439,19 @@ app.use('/api/aula', createAulaRouter({
 // Ventas de guías: Hotmart avisa compras, reembolsos y carritos
 // abandonados (HOTMART_HOTTOK en Coolify; ver routes/hotmart-webhook.js).
 app.use('/api/hotmart/webhook', crearWebhookHotmart({ db: aulaDb }));
+
+// Eventos de cada correo que avisa Resend (entregado, abierto, clic, rebote,
+// queja): alimentan el CRM y suprimen rebotes y quejas. Sin
+// RESEND_WEBHOOK_SECRET responde 503 (routes/correo-eventos.js).
+app.use('/api/correos/eventos', crearRutaDeEventos({ db: aulaDb, secreto: process.env.RESEND_WEBHOOK_SECRET || null }));
+
+// Baja de los correos comerciales con un clic (Ley 1581): el enlace de
+// cada correo de campaña y el List-Unsubscribe de Gmail y Apple Mail.
+app.use('/api/correos', crearRutasDeBajas({ db: aulaDb, secreto: secretoDeBajas(), siteUrl: SITIO_PUBLICO }));
+
+// «Quiero seguir recibiendo novedades»: el permiso que confirma quien vino
+// de una lista importada, con su evidencia (lib/aula/permiso-novedades.js).
+app.use('/api/correos', crearRutasDeNovedades({ db: aulaDb, secreto: secretoDeBajas(), siteUrl: SITIO_PUBLICO }));
 
 // La portada de un curso publicado es pública. Va aquí abajo porque
 // necesita el almacenamiento del aula, que se crea unas líneas antes.
@@ -553,6 +585,66 @@ async function start() {
     };
     setTimeout(vuelta, 3 * 60 * 1000);
     setInterval(vuelta, 60 * 60 * 1000);
+  }
+
+  // Campaña del Curso de Gestión de Calidad (lib/aula/campana-gestion-calidad.js).
+  // CAMPANA_GESTION_CALIDAD=simular solo cuenta; =enviar envía por tandas;
+  // sin valor no hace nada. El log lleva solo números, nunca correos.
+  const campana = configDeCampana();
+  if (process.env.DATABASE_URL && campana.modo) {
+    const vueltaCampana = async () => {
+      try {
+        const { corrio, resultado } = await conCandado(pool, CANDADOS.CAMPANA, () => correrCampana(aulaDb, aulaMailer, {
+          ...campana,
+          siteUrl: SITIO_PUBLICO,
+          secreto: secretoDeBajas(),
+        }));
+        if (corrio) console.log(JSON.stringify({ level: 'info', msg: 'Campaña Gestión de Calidad', ...resultado }));
+      } catch (e) {
+        console.error(JSON.stringify({ level: 'error', msg: 'Falló la campaña Gestión de Calidad', error: e.message }));
+      }
+    };
+    setTimeout(vueltaCampana, 5 * 60 * 1000);
+    setInterval(vueltaCampana, 60 * 60 * 1000);
+  }
+
+  // Ruta gratuita a las listas importadas (lib/aula/campana-ruta-gratuita.js):
+  // un solo correo por persona, con la pregunta de si quiere seguir.
+  // CAMPANA_RUTA_GRATUITA=simular solo cuenta; =enviar envía por tandas;
+  // sin valor no hace nada. El log lleva solo números, nunca correos.
+  const ruta = configDeRuta();
+  if (process.env.DATABASE_URL && ruta.modo) {
+    const vueltaRuta = async () => {
+      try {
+        const { corrio, resultado } = await conCandado(pool, CANDADOS.CAMPANA_RUTA, () => correrRuta(aulaDb, aulaMailer, {
+          ...ruta,
+          siteUrl: SITIO_PUBLICO,
+          secreto: secretoDeBajas(),
+        }));
+        if (corrio) console.log(JSON.stringify({ level: 'info', msg: 'Campaña ruta gratuita', ...resultado }));
+      } catch (e) {
+        console.error(JSON.stringify({ level: 'error', msg: 'Falló la campaña ruta gratuita', error: e.message }));
+      }
+    };
+    setTimeout(vueltaRuta, 7 * 60 * 1000);
+    setInterval(vueltaRuta, 60 * 60 * 1000);
+  }
+
+  // CRM de contactos (lib/aula/crm-contactos.js): cada hora consolida las
+  // fichas, los permisos y las bajas de todas las fuentes. Un proceso a la
+  // vez (candado dentro de la transacción). Se apaga con
+  // CRM_SINCRONIZACION=apagado. El log lleva solo números.
+  if (process.env.DATABASE_URL && process.env.CRM_SINCRONIZACION !== 'apagado') {
+    const vueltaCrm = async () => {
+      try {
+        const r = await sincronizarContactos(aulaDb, { origen: 'programada' });
+        if (!r.ocupado && !r.reciente) console.log(JSON.stringify({ level: 'info', msg: 'CRM sincronizado', ...r }));
+      } catch (e) {
+        console.error(JSON.stringify({ level: 'error', msg: 'Falló la sincronización del CRM', error: e.message }));
+      }
+    };
+    setTimeout(vueltaCrm, 2 * 60 * 1000);
+    setInterval(vueltaCrm, 60 * 60 * 1000);
   }
 }
 

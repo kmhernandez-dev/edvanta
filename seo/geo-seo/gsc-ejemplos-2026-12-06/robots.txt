@@ -1,0 +1,11 @@
+/fst-app/levotiroxina
+/fst-app/citas
+/fst-app/consulta
+/fst-app/laboratorios
+/fst-app
+/cuenta?next=/cursos/urgencias-obstetricas-23066
+/api/cursos-edvanta/7/portada
+/vida-360
+/fst-app?modo=registro
+/cuenta?next=/curso-de-lean-six-sigma
+/cuenta?next=/curso-de-auditoria-de-calidad-farmaceutica

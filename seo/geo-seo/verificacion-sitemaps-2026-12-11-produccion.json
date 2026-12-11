@@ -1,0 +1,1494 @@
+{
+  "fecha": "2026-12-11T15:54:35.668Z",
+  "modo": "live",
+  "muestraPorSitemap": 25,
+  "sitemaps": [
+    {
+      "sitemap": "https://edvanta.co/sitemap-paginas.xml",
+      "urls": 186
+    },
+    {
+      "sitemap": "https://edvanta.co/sitemap-salud.xml",
+      "urls": 598
+    },
+    {
+      "sitemap": "https://edvanta.co/sitemap-brasil.xml",
+      "urls": 16
+    },
+    {
+      "sitemap": "https://edvanta.co/sitemap-herramientas.xml",
+      "urls": 10
+    },
+    {
+      "sitemap": "https://edvanta.co/sitemap-articulos.xml",
+      "urls": 654
+    },
+    {
+      "sitemap": "https://edvanta.co/sitemap-articulos-comunidades.xml",
+      "urls": 10
+    },
+    {
+      "sitemap": "https://edvanta.co/sitemap-cursos.xml",
+      "urls": 863
+    },
+    {
+      "sitemap": "https://edvanta.co/sitemap-profesional.xml",
+      "urls": 72
+    }
+  ],
+  "urlsUnicas": 2409,
+  "paginasRevisadas": 161,
+  "errores": [],
+  "avisos": [],
+  "paginas": [
+    {
+      "loc": "https://edvanta.co/academia",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/academia",
+      "h1": "Academia Feliz Sin Tiroides"
+    },
+    {
+      "loc": "https://edvanta.co/academia/retos/core-girl",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/academia/retos/core-girl",
+      "h1": "Core Girl"
+    },
+    {
+      "loc": "https://edvanta.co/academia/retos/strong-girl",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/academia/retos/strong-girl",
+      "h1": "Strong Girl"
+    },
+    {
+      "loc": "https://edvanta.co/competencias",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/competencias",
+      "h1": "Competencias para la industria farmacéutica"
+    },
+    {
+      "loc": "https://edvanta.co/comunidad/temas/asuntos-regulatorios/reporte-de-eventos-adversos",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/comunidad/temas/asuntos-regulatorios/reporte-de-eventos-adversos",
+      "h1": "Reporte de eventos adversos: qué información sí importa"
+    },
+    {
+      "loc": "https://edvanta.co/comunidad/temas/carrera-farmaceutica/primer-empleo-farmaceutico",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/comunidad/temas/carrera-farmaceutica/primer-empleo-farmaceutico",
+      "h1": "Primer empleo farmacéutico: cómo prepararte antes de postular"
+    },
+    {
+      "loc": "https://edvanta.co/comunidad/temas/farmacia-clinica",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/comunidad/temas/farmacia-clinica",
+      "h1": "Farmacia clínica y atención farmacéutica"
+    },
+    {
+      "loc": "https://edvanta.co/comunidad/temas/instituciones/capacitacion-en-servicio-farmaceutico-hospitalario",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/comunidad/temas/instituciones/capacitacion-en-servicio-farmaceutico-hospitalario",
+      "h1": "Capacitación en servicio farmacéutico hospitalario: qué sí funciona"
+    },
+    {
+      "loc": "https://edvanta.co/comunidad/temas/webinars-y-formacion/como-aprovechar-un-webinar",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/comunidad/temas/webinars-y-formacion/como-aprovechar-un-webinar",
+      "h1": "Cómo aprovechar un webinar farmacéutico: antes, durante y después"
+    },
+    {
+      "loc": "https://edvanta.co/cursos/edutin",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/cursos/edutin",
+      "h1": "Cursos de Edutin Academy para farmacéuticos"
+    },
+    {
+      "loc": "https://edvanta.co/empresas/aseguramiento-de-la-calidad",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/empresas/aseguramiento-de-la-calidad",
+      "h1": "Aseguramiento de la calidad farmacéutica"
+    },
+    {
+      "loc": "https://edvanta.co/empresas/farmacia-magistral",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/empresas/farmacia-magistral",
+      "h1": "Farmacia magistral: formulación, control y documentación"
+    },
+    {
+      "loc": "https://edvanta.co/empresas/marketing/comunicacion-cientifica",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/empresas/marketing/comunicacion-cientifica",
+      "h1": "Comunicación científica"
+    },
+    {
+      "loc": "https://edvanta.co/empresas/recluta-talento-farmaceutico",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/empresas/recluta-talento-farmaceutico",
+      "h1": "Recluta talento farmacéutico"
+    },
+    {
+      "loc": "https://edvanta.co/escuelas/marketing-y-comunicacion-farmaceutica",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/escuelas/marketing-y-comunicacion-farmaceutica",
+      "h1": "Conecta ciencia, estrategia y marketing"
+    },
+    {
+      "loc": "https://edvanta.co/guia/atencion-farmaceutica-fibrosis-quistica",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/guia/atencion-farmaceutica-fibrosis-quistica",
+      "h1": "Acompaña al paciente con fibrosis quística con un plan farmacéutico ordenado"
+    },
+    {
+      "loc": "https://edvanta.co/guia/curso-autocuidado-de-la-tiroides",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/guia/curso-autocuidado-de-la-tiroides",
+      "h1": "Aprende a cuidarte cada día con tu tiroides"
+    },
+    {
+      "loc": "https://edvanta.co/guia/guia-completa-de-ayunos",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/guia/guia-completa-de-ayunos",
+      "h1": "Si piensas en ayunar, hazlo con información y cuidando tu tiroides"
+    },
+    {
+      "loc": "https://edvanta.co/guia/jugos-digestivos-para-tu-tiroides",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/guia/jugos-digestivos-para-tu-tiroides",
+      "h1": "Recetas de jugos y bebidas para acompañar tu digestión"
+    },
+    {
+      "loc": "https://edvanta.co/guia/problemas-farmacoterapeuticos-iesa",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/guia/problemas-farmacoterapeuticos-iesa",
+      "h1": "Clasifica cada problema farmacoterapéutico con el sistema IESA"
+    },
+    {
+      "loc": "https://edvanta.co/instituciones",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/instituciones",
+      "h1": "Capacitación farmacéutica para empresas"
+    },
+    {
+      "loc": "https://edvanta.co/ofertas",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/ofertas",
+      "h1": "Guías para químicos farmacéuticos y pacientes"
+    },
+    {
+      "loc": "https://edvanta.co/privacidad",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/privacidad",
+      "h1": "Política de privacidad"
+    },
+    {
+      "loc": "https://edvanta.co/tratamiento-de-datos",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/tratamiento-de-datos",
+      "h1": "Política de tratamiento de datos personales"
+    },
+    {
+      "loc": "https://edvanta.co/webinars/conciliacion-de-medicamentos-sin-errores",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/webinars/conciliacion-de-medicamentos-sin-errores",
+      "h1": "Conciliación de medicamentos sin errores: transiciones seguras"
+    },
+    {
+      "loc": "https://edvanta.co/casos-clinicos",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/casos-clinicos",
+      "h1": "Casos clínicos para practicar"
+    },
+    {
+      "loc": "https://edvanta.co/casos-clinicos/dislipidemia",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/casos-clinicos/dislipidemia",
+      "h1": "Caso clínico de dislipidemia"
+    },
+    {
+      "loc": "https://edvanta.co/casos-clinicos/migrana",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/casos-clinicos/migrana",
+      "h1": "Caso clínico de migraña"
+    },
+    {
+      "loc": "https://edvanta.co/comunidades/calculos-renales",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/comunidades/calculos-renales",
+      "h1": "Grupo de apoyo para cálculos renales (piedras en el riñón)"
+    },
+    {
+      "loc": "https://edvanta.co/enfermedades/cancer-de-tiroides",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/enfermedades/cancer-de-tiroides",
+      "h1": "Cáncer de tiroides: tipos, tratamiento y vida después"
+    },
+    {
+      "loc": "https://edvanta.co/examenes/examen-de-asuntos-regulatorios",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/examenes/examen-de-asuntos-regulatorios",
+      "h1": "Examen de asuntos regulatorios"
+    },
+    {
+      "loc": "https://edvanta.co/medicamentos/cefadroxilo",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/medicamentos/cefadroxilo",
+      "h1": "Cefadroxilo: para qué sirve y cuidados"
+    },
+    {
+      "loc": "https://edvanta.co/medicamentos/formoterol",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/medicamentos/formoterol",
+      "h1": "Formoterol: para qué sirve y cuidados"
+    },
+    {
+      "loc": "https://edvanta.co/medicamentos/mepolizumab",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/medicamentos/mepolizumab",
+      "h1": "Mepolizumab: para qué sirve y cuidados"
+    },
+    {
+      "loc": "https://edvanta.co/medicamentos/salmeterol",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/medicamentos/salmeterol",
+      "h1": "Salmeterol: para qué sirve y cuidados"
+    },
+    {
+      "loc": "https://edvanta.co/salud/ajo",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/salud/ajo",
+      "h1": "Ajo: para qué sirve"
+    },
+    {
+      "loc": "https://edvanta.co/salud/cafe",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/salud/cafe",
+      "h1": "Café: para qué sirve"
+    },
+    {
+      "loc": "https://edvanta.co/salud/cranberry",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/salud/cranberry",
+      "h1": "Cranberry: para qué sirve"
+    },
+    {
+      "loc": "https://edvanta.co/salud/ginseng",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/salud/ginseng",
+      "h1": "Ginseng: para qué sirve"
+    },
+    {
+      "loc": "https://edvanta.co/salud/lidocaina",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/salud/lidocaina",
+      "h1": "Lidocaína: para qué sirve"
+    },
+    {
+      "loc": "https://edvanta.co/salud/omega-3",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/salud/omega-3",
+      "h1": "Omega-3: para qué sirve"
+    },
+    {
+      "loc": "https://edvanta.co/salud/romero",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/salud/romero",
+      "h1": "Romero: para qué sirve"
+    },
+    {
+      "loc": "https://edvanta.co/salud/topiramato",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/salud/topiramato",
+      "h1": "Topiramato: para qué sirve"
+    },
+    {
+      "loc": "https://edvanta.co/vademecum",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/vademecum",
+      "h1": "Vademécum de Edvanta"
+    },
+    {
+      "loc": "https://edvanta.co/vademecum/bortezomib",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/vademecum/bortezomib",
+      "h1": "Bortezomib: farmacología, toxicidad y atención farmacéutica"
+    },
+    {
+      "loc": "https://edvanta.co/vademecum/dasatinib",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/vademecum/dasatinib",
+      "h1": "Dasatinib: farmacología, toxicidad y atención farmacéutica"
+    },
+    {
+      "loc": "https://edvanta.co/vademecum/fluoxetina",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/vademecum/fluoxetina",
+      "h1": "Fluoxetina: farmacología y atención farmacéutica"
+    },
+    {
+      "loc": "https://edvanta.co/vademecum/levotiroxina",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/vademecum/levotiroxina",
+      "h1": "Levotiroxina: farmacología y atención farmacéutica"
+    },
+    {
+      "loc": "https://edvanta.co/vademecum/nilotinib",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/vademecum/nilotinib",
+      "h1": "Nilotinib: farmacología, toxicidad y atención farmacéutica"
+    },
+    {
+      "loc": "https://edvanta.co/vademecum/rivaroxaban",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/vademecum/rivaroxaban",
+      "h1": "Rivaroxabán: inhibidor del factor Xa, evidencia y atención farmacéutica"
+    },
+    {
+      "loc": "https://edvanta.co/br",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/br",
+      "h1": "Educação farmacêutica para aprender, aplicar e avançar."
+    },
+    {
+      "loc": "https://edvanta.co/br/artigos",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/br/artigos",
+      "h1": "Artigos em português"
+    },
+    {
+      "loc": "https://edvanta.co/br/cursos",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/br/cursos",
+      "h1": "Cursos para o Brasil"
+    },
+    {
+      "loc": "https://edvanta.co/br/cursos/assuntos-regulatorios-no-brasil",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/br/cursos/assuntos-regulatorios-no-brasil",
+      "h1": "Assuntos Regulatórios Farmacêuticos no Brasil"
+    },
+    {
+      "loc": "https://edvanta.co/br/cursos/boas-praticas-de-fabricacao",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/br/cursos/boas-praticas-de-fabricacao",
+      "h1": "Boas Práticas de Fabricação de Medicamentos"
+    },
+    {
+      "loc": "https://edvanta.co/br/cursos/controle-de-qualidade-de-medicamentos",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/br/cursos/controle-de-qualidade-de-medicamentos",
+      "h1": "Controle de Qualidade de Medicamentos"
+    },
+    {
+      "loc": "https://edvanta.co/br/cursos/farmacoterapia-da-hipertensao-arterial",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/br/cursos/farmacoterapia-da-hipertensao-arterial",
+      "h1": "Farmacoterapia da Hipertensão Arterial"
+    },
+    {
+      "loc": "https://edvanta.co/br/cursos/farmacoterapia-do-diabetes",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/br/cursos/farmacoterapia-do-diabetes",
+      "h1": "Farmacoterapia do Diabetes"
+    },
+    {
+      "loc": "https://edvanta.co/br/cursos/farmacovigilancia",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/br/cursos/farmacovigilancia",
+      "h1": "Farmacovigilância e Segurança de Medicamentos"
+    },
+    {
+      "loc": "https://edvanta.co/br/guias",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/br/guias",
+      "h1": "Guias práticos"
+    },
+    {
+      "loc": "https://edvanta.co/br/guias/atencao-farmaceutica-na-pratica",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/br/guias/atencao-farmaceutica-na-pratica",
+      "h1": "Atenção farmacêutica na prática"
+    },
+    {
+      "loc": "https://edvanta.co/br/guias/checklist-de-boas-praticas",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/br/guias/checklist-de-boas-praticas",
+      "h1": "Checklist de Boas Práticas de Fabricação"
+    },
+    {
+      "loc": "https://edvanta.co/br/guias/investigacao-de-resultados-oos",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/br/guias/investigacao-de-resultados-oos",
+      "h1": "Guia para investigação de resultados fora de especificação"
+    },
+    {
+      "loc": "https://edvanta.co/br/guias/notificacao-em-farmacovigilancia",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/br/guias/notificacao-em-farmacovigilancia",
+      "h1": "Notificação em farmacovigilância"
+    },
+    {
+      "loc": "https://edvanta.co/br/guias/primeiros-passos-em-assuntos-regulatorios",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/br/guias/primeiros-passos-em-assuntos-regulatorios",
+      "h1": "Primeiros passos em assuntos regulatórios"
+    },
+    {
+      "loc": "https://edvanta.co/br/guias/rotina-de-levotiroxina",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/br/guias/rotina-de-levotiroxina",
+      "h1": "Como organizar sua rotina de levotiroxina"
+    },
+    {
+      "loc": "https://edvanta.co/herramientas",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/herramientas",
+      "h1": "Herramientas profesionales farmacéuticas"
+    },
+    {
+      "loc": "https://edvanta.co/herramientas/analizador-ats-de-hoja-de-vida",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/herramientas/analizador-ats-de-hoja-de-vida",
+      "h1": "Descubre qué tan compatible es tu hoja de vida con el cargo"
+    },
+    {
+      "loc": "https://edvanta.co/herramientas/banco-de-vacantes-farmaceuticas",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/herramientas/banco-de-vacantes-farmaceuticas",
+      "h1": "Encuentra vacantes farmacéuticas y comparte las tuyas"
+    },
+    {
+      "loc": "https://edvanta.co/herramientas/creador-de-hoja-de-vida",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/herramientas/creador-de-hoja-de-vida",
+      "h1": "Construye una hoja de vida lista para el sector farmacéutico"
+    },
+    {
+      "loc": "https://edvanta.co/herramientas/emprendimiento-farmaceutico",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/herramientas/emprendimiento-farmaceutico",
+      "h1": "Convierte tu idea farmacéutica en un proyecto validado"
+    },
+    {
+      "loc": "https://edvanta.co/herramientas/guia-para-mejorar-linkedin",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/herramientas/guia-para-mejorar-linkedin",
+      "h1": "Mejora tu LinkedIn con prompts pensados para farmacéuticos"
+    },
+    {
+      "loc": "https://edvanta.co/herramientas/orientacion-vocacional",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/herramientas/orientacion-vocacional",
+      "h1": "Descubre en qué área farmacéutica encajas mejor"
+    },
+    {
+      "loc": "https://edvanta.co/herramientas/perfil-profesional-para-empresas",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/herramientas/perfil-profesional-para-empresas",
+      "h1": "Muestra tus habilidades y proyectos a las empresas"
+    },
+    {
+      "loc": "https://edvanta.co/herramientas/plantillas-de-correo-para-recursos-humanos",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/herramientas/plantillas-de-correo-para-recursos-humanos",
+      "h1": "Envía correos profesionales a recursos humanos sin quedarte en blanco"
+    },
+    {
+      "loc": "https://edvanta.co/herramientas/practicas-farmaceuticas",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/herramientas/practicas-farmaceuticas",
+      "h1": "Prepárate para tus prácticas paso a paso"
+    },
+    {
+      "loc": "https://edvanta.co/articulos",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos",
+      "h1": "Salud y farmacia, explicadas con claridad"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/amoxicilina-para-que-sirve",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/amoxicilina-para-que-sirve",
+      "h1": "Amoxicilina: para qué sirve, amigdalitis y tabletas"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/anvisa-prohibe-tiras-de-glucemia-accu-chek-identificadas-en-la-medida",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/anvisa-prohibe-tiras-de-glucemia-accu-chek-identificadas-en-la-medida",
+      "h1": "Anvisa prohíbe tiras de glucemia Accu-Chek identificadas en la medida"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/betalactamicos-clasificacion",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/betalactamicos-clasificacion",
+      "h1": "Betalactámicos: clasificación y mecanismo"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/carfilzomib-para-que-sirve",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/carfilzomib-para-que-sirve",
+      "h1": "Carfilzomib: para qué sirve, cómo se administra y efectos secundarios"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/ceftriaxona-para-que-sirve",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/ceftriaxona-para-que-sirve",
+      "h1": "Ceftriaxona: para qué sirve, dosis y precauciones"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/claritromicina-para-que-sirve",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/claritromicina-para-que-sirve",
+      "h1": "Claritromicina: para qué sirve, dosis e interacciones"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/como-verificar-certificado-edvanta",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/como-verificar-certificado-edvanta",
+      "h1": "Cómo verificar un certificado de Edvanta en menos de un minuto"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/cursos-de-edutin-academy-para-salud-y-farmacia",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/cursos-de-edutin-academy-para-salud-y-farmacia",
+      "h1": "Cursos de Edutin Academy para salud y farmacia: cuáles valen la pena"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/cursos-gratis-analisis-farmaceutico",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/cursos-gratis-analisis-farmaceutico",
+      "h1": "Cursos de análisis farmacéutico: técnicas, farmacopeas y carrera"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/cursos-gratis-investigaciones-de-laboratorio",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/cursos-gratis-investigaciones-de-laboratorio",
+      "h1": "Cursos de investigaciones de laboratorio: resultados OOS y OOT"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/desabastecimiento-medicamentos-proyecto-resolucion-2026",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/desabastecimiento-medicamentos-proyecto-resolucion-2026",
+      "h1": "Desabastecimiento de medicamentos: lo que propone el Ministerio de Salud en 2026"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/dolor-de-rodilla-causas-y-cuidados",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/dolor-de-rodilla-causas-y-cuidados",
+      "h1": "Dolor de rodilla: causas, cuidados y cuándo consultar"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/estrenimiento-cronico-que-hacer",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/estrenimiento-cronico-que-hacer",
+      "h1": "Estreñimiento crónico: causas, laxantes y qué hacer"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/fda-aprueba-pritelivir-para-lesiones-por-herpes-simple-resistente",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/fda-aprueba-pritelivir-para-lesiones-por-herpes-simple-resistente",
+      "h1": "FDA aprueba pritelivir para lesiones por herpes simple resistente"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/gastritis-sintomas-causas-tratamiento",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/gastritis-sintomas-causas-tratamiento",
+      "h1": "Gastritis: síntomas, causas y tratamiento"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/ich-q2r2-q14-training-validacion-analitica",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/ich-q2r2-q14-training-validacion-analitica",
+      "h1": "ICH Q2(R2)/Q14 Training: validación y desarrollo de métodos analíticos"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/invima-alerta-sobre-ethiopian-black-seed-oil",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/invima-alerta-sobre-ethiopian-black-seed-oil",
+      "h1": "Invima alerta sobre Ethiopian Black Seed Oil"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/levotiroxina-trabajo-por-turnos",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/levotiroxina-trabajo-por-turnos",
+      "h1": "Cómo planear tu rutina de levotiroxina si trabajas por turnos"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/metodologia-dmaic",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/metodologia-dmaic",
+      "h1": "Metodología DMAIC: define, mide, analiza, mejora y controla"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/nilotinib-para-que-sirve",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/nilotinib-para-que-sirve",
+      "h1": "Nilotinib: para qué sirve, cómo se toma y efectos secundarios"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/pegfilgrastim-para-que-sirve",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/pegfilgrastim-para-que-sirve",
+      "h1": "Pegfilgrastim: para qué sirve, cómo se aplica y efectos secundarios"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/profesiones-digitales-mas-demandadas-2026",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/profesiones-digitales-mas-demandadas-2026",
+      "h1": "Profesiones digitales más demandadas en 2026: datos, salarios y cómo formarte"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/rosuvastatina-para-que-sirve",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/rosuvastatina-para-que-sirve",
+      "h1": "Rosuvastatina: para qué sirve y efectos secundarios"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/tecnologia-farmacia-clinica-herramientas-digitales",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/tecnologia-farmacia-clinica-herramientas-digitales",
+      "h1": "Tecnología aplicada a la farmacia clínica: herramientas digitales"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/capacitacion-farmaceutica-para-instituciones",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/capacitacion-farmaceutica-para-instituciones",
+      "h1": "Capacitación farmacéutica para instituciones: cómo diseñar un plan que se aplique"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/comunidad-de-quimicos-farmaceuticos-como-elegir",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/comunidad-de-quimicos-farmaceuticos-como-elegir",
+      "h1": "Comunidad de químicos farmacéuticos: cómo elegir una que aporte a tu carrera"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/comunidad-farmaceutica-para-estudiantes",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/comunidad-farmaceutica-para-estudiantes",
+      "h1": "Comunidad farmacéutica para estudiantes: qué buscar y cómo participar"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/curso-webinar-o-diplomado",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/curso-webinar-o-diplomado",
+      "h1": "Curso, webinar o diplomado: qué elegir según tu objetivo profesional"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/educacion-continua-farmaceutica",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/educacion-continua-farmaceutica",
+      "h1": "Educación continua farmacéutica: cómo sostenerla sin dejar tu trabajo"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/medir-impacto-capacitacion-servicio-farmaceutico",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/medir-impacto-capacitacion-servicio-farmaceutico",
+      "h1": "Cómo medir el impacto de una capacitación en el servicio farmacéutico"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/mentoria-farmaceutica",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/mentoria-farmaceutica",
+      "h1": "Mentoría farmacéutica: cómo pedirla, aprovecharla y devolverla"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/red-profesional-farmaceutica-networking",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/red-profesional-farmaceutica-networking",
+      "h1": "Red profesional farmacéutica: cómo construir contactos con criterio"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/webinar-corporativo-sector-salud",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/webinar-corporativo-sector-salud",
+      "h1": "Webinar corporativo para el sector salud: cuándo conviene y cómo pedirlo"
+    },
+    {
+      "loc": "https://edvanta.co/articulos/webinars-para-quimicos-farmaceuticos",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index,follow",
+      "canonical": "https://edvanta.co/articulos/webinars-para-quimicos-farmaceuticos",
+      "h1": "Webinars para químicos farmacéuticos: cómo elegir y aprovechar cada sesión"
+    },
+    {
+      "loc": "https://edvanta.co/curso-de-administrador-de-bases-de-datos-mysql",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/curso-de-administrador-de-bases-de-datos-mysql",
+      "h1": "Curso de Administrador de bases de datos MySQL"
+    },
+    {
+      "loc": "https://edvanta.co/curso-de-certificado-profesional-de-google-business-intelligence",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/curso-de-certificado-profesional-de-google-business-intelligence",
+      "h1": "Certificado Profesional de Google Business Intelligence"
+    },
+    {
+      "loc": "https://edvanta.co/curso-de-drug-discovery",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/curso-de-drug-discovery",
+      "h1": "Curso de Drug Discovery"
+    },
+    {
+      "loc": "https://edvanta.co/curso-de-farmacologia-gastrointestinal",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/curso-de-farmacologia-gastrointestinal",
+      "h1": "Curso de Farmacología Gastrointestinal"
+    },
+    {
+      "loc": "https://edvanta.co/curso-de-ia-para-creacion-de-contenido",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/curso-de-ia-para-creacion-de-contenido",
+      "h1": "Curso de IA para creación de contenido"
+    },
+    {
+      "loc": "https://edvanta.co/curso-de-medication-prescribing",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/curso-de-medication-prescribing",
+      "h1": "Curso de Medication Prescribing"
+    },
+    {
+      "loc": "https://edvanta.co/curso-de-registro-sanitario-de-productos-fitoterapeuticos",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/curso-de-registro-sanitario-de-productos-fitoterapeuticos",
+      "h1": "Curso de Registro Sanitario de Productos Fitoterapéuticos"
+    },
+    {
+      "loc": "https://edvanta.co/curso-de-autocuidado-de-la-tiroides/clase/hipotiroidismo-e-hipertiroidismo-reconoce-las-diferencias",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/curso-de-autocuidado-de-la-tiroides/clase/hipotiroidismo-e-hipertiroidismo-reconoce-las-diferencias",
+      "h1": "Hipotiroidismo e hipertiroidismo: reconoce las diferencias"
+    },
+    {
+      "loc": "https://edvanta.co/curso-de-gestion-de-calidad-farmaceutica/clase/ich-q10-vs-iso-9001-vs-bpm-comparacion-e-integracion",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/curso-de-gestion-de-calidad-farmaceutica/clase/ich-q10-vs-iso-9001-vs-bpm-comparacion-e-integracion",
+      "h1": "ICH Q10 vs. ISO 9001 vs. BPM: comparación e integración"
+    },
+    {
+      "loc": "https://edvanta.co/curso-de-control-de-calidad-de-medicamentos/clase/uniformidad-de-unidades-de-dosificacion",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/curso-de-control-de-calidad-de-medicamentos/clase/uniformidad-de-unidades-de-dosificacion",
+      "h1": "Uniformidad de unidades de dosificación"
+    },
+    {
+      "loc": "https://edvanta.co/curso-de-buenas-practicas-de-manufactura-bpm/clase/despeje-de-linea",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/curso-de-buenas-practicas-de-manufactura-bpm/clase/despeje-de-linea",
+      "h1": "Despeje de línea"
+    },
+    {
+      "loc": "https://edvanta.co/curso-de-buenas-practicas-de-laboratorio-bpl/clase/mantenimiento-verificacion-intermedia-y-hoja-de-vida",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/curso-de-buenas-practicas-de-laboratorio-bpl/clase/mantenimiento-verificacion-intermedia-y-hoja-de-vida",
+      "h1": "Mantenimiento, verificación intermedia y hoja de vida de equipos"
+    },
+    {
+      "loc": "https://edvanta.co/curso-de-auditoria-de-calidad-farmaceutica/clase/auditoria-a-proveedores-y-fabricantes-por-contrato",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/curso-de-auditoria-de-calidad-farmaceutica/clase/auditoria-a-proveedores-y-fabricantes-por-contrato",
+      "h1": "Auditoría a proveedores y fabricantes por contrato"
+    },
+    {
+      "loc": "https://edvanta.co/curso-de-gestion-de-desviaciones-y-capa/clase/por-que-reentrenar-no-es-una-capa",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/curso-de-gestion-de-desviaciones-y-capa/clase/por-que-reentrenar-no-es-una-capa",
+      "h1": "Por qué 'reentrenar' no es una CAPA"
+    },
+    {
+      "loc": "https://edvanta.co/curso-de-asuntos-regulatorios-farmaceuticos-en-colombia/clase/caso-clasificacion-de-productos-frontera-ante-invima",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/curso-de-asuntos-regulatorios-farmaceuticos-en-colombia/clase/caso-clasificacion-de-productos-frontera-ante-invima",
+      "h1": "Caso: clasificación de productos frontera ante INVIMA"
+    },
+    {
+      "loc": "https://edvanta.co/curso-de-gestion-documental-de-tramites-ante-el-invima/clase/introduccion-a-la-unidad-documentos-legales-en-los-tramites",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/curso-de-gestion-documental-de-tramites-ante-el-invima/clase/introduccion-a-la-unidad-documentos-legales-en-los-tramites",
+      "h1": "Introducción a la unidad: documentos legales en los trámites sanitarios"
+    },
+    {
+      "loc": "https://edvanta.co/curso-de-terapias-dirigidas-en-oncologia/clase/introduccion-al-curso-de-la-quimioterapia-a-la-terapia",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/curso-de-terapias-dirigidas-en-oncologia/clase/introduccion-al-curso-de-la-quimioterapia-a-la-terapia",
+      "h1": "Introducción al curso: de la quimioterapia a la terapia dirigida"
+    },
+    {
+      "loc": "https://edvanta.co/curso-de-farmacologia-cardiovascular/clase/farmacos-cardiovasculares-en-erc-embarazo-adulto-mayor",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/curso-de-farmacologia-cardiovascular/clase/farmacos-cardiovasculares-en-erc-embarazo-adulto-mayor",
+      "h1": "Fármacos cardiovasculares en ERC, embarazo, adulto mayor y perioperatorio"
+    },
+    {
+      "loc": "https://edvanta.co/curso-de-farmacologia-endocrina/clase/caso-anticoncepcion-combinada-en-mujer-fumadora-con-migrana",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/curso-de-farmacologia-endocrina/clase/caso-anticoncepcion-combinada-en-mujer-fumadora-con-migrana",
+      "h1": "Caso: anticoncepción combinada en mujer fumadora con migraña con aura"
+    },
+    {
+      "loc": "https://edvanta.co/curso-de-farmacologia-del-sistema-nervioso-central/clase/esclerosis-multiple-vision-general-de-las-terapias",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/curso-de-farmacologia-del-sistema-nervioso-central/clase/esclerosis-multiple-vision-general-de-las-terapias",
+      "h1": "Esclerosis múltiple: visión general de las terapias modificadoras de la enfermedad"
+    },
+    {
+      "loc": "https://edvanta.co/curso-de-farmacologia-respiratoria/clase/caso-clinico-tb-sensible-en-paciente-con-vih-y-metadona",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/curso-de-farmacologia-respiratoria/clase/caso-clinico-tb-sensible-en-paciente-con-vih-y-metadona",
+      "h1": "Caso clínico: TB sensible en paciente con VIH y metadona — interacciones de la rifampicina"
+    },
+    {
+      "loc": "https://edvanta.co/curso-de-farmacoterapia-de-la-diabetes/clase/enfermedad-renal-cronica-y-diabetes-tamizaje-nefroproteccion",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/curso-de-farmacoterapia-de-la-diabetes/clase/enfermedad-renal-cronica-y-diabetes-tamizaje-nefroproteccion",
+      "h1": "Enfermedad renal crónica y diabetes: tamizaje, nefroprotección y ajuste de antidiabéticos"
+    },
+    {
+      "loc": "https://edvanta.co/curso-de-farmacoterapia-de-la-hipertension-arterial/clase/caso-hta-aparentemente-resistente-en-un-paciente",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/curso-de-farmacoterapia-de-la-hipertension-arterial/clase/caso-hta-aparentemente-resistente-en-un-paciente",
+      "h1": "Caso: HTA aparentemente resistente en un paciente con diabetes y enfermedad renal crónica"
+    },
+    {
+      "loc": "https://edvanta.co/curso-de-farmacoterapia-de-la-insuficiencia-cardiaca/clase/ic-descompensada-perfiles-clinicos-desencadenantes",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/curso-de-farmacoterapia-de-la-insuficiencia-cardiaca/clase/ic-descompensada-perfiles-clinicos-desencadenantes",
+      "h1": "IC descompensada: perfiles clínicos, desencadenantes, diuréticos intravenosos, vasodilatadores e inotrópicos"
+    },
+    {
+      "loc": "https://edvanta.co/curso-de-farmacoterapia-del-asma-y-la-epoc/clase/caso-asma-no-controlada-en-el-paso-4-con-mart",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/curso-de-farmacoterapia-del-asma-y-la-epoc/clase/caso-asma-no-controlada-en-el-paso-4-con-mart",
+      "h1": "Caso: asma no controlada en el paso 4 con MART"
+    },
+    {
+      "loc": "https://edvanta.co/carreras/aseguramiento-de-calidad",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/carreras/aseguramiento-de-calidad",
+      "h1": "Aseguramiento de calidad"
+    },
+    {
+      "loc": "https://edvanta.co/carreras/control-de-calidad",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/carreras/control-de-calidad",
+      "h1": "Control de calidad"
+    },
+    {
+      "loc": "https://edvanta.co/carreras/industria-cosmetica",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/carreras/industria-cosmetica",
+      "h1": "Industria cosmética"
+    },
+    {
+      "loc": "https://edvanta.co/carreras/medical-affairs",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/carreras/medical-affairs",
+      "h1": "Medical Affairs"
+    },
+    {
+      "loc": "https://edvanta.co/competencias/analisis-de-datos",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/competencias/analisis-de-datos",
+      "h1": "Análisis de datos"
+    },
+    {
+      "loc": "https://edvanta.co/competencias/buenas-practicas-de-manufactura",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/competencias/buenas-practicas-de-manufactura",
+      "h1": "Buenas Prácticas de Manufactura (BPM/GMP)"
+    },
+    {
+      "loc": "https://edvanta.co/competencias/comunicacion-cientifica",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/competencias/comunicacion-cientifica",
+      "h1": "Comunicación científica"
+    },
+    {
+      "loc": "https://edvanta.co/competencias/diseno-de-experimentos",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/competencias/diseno-de-experimentos",
+      "h1": "Diseño de experimentos"
+    },
+    {
+      "loc": "https://edvanta.co/competencias/estudios-de-estabilidad",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/competencias/estudios-de-estabilidad",
+      "h1": "Estudios de estabilidad"
+    },
+    {
+      "loc": "https://edvanta.co/competencias/excel",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/competencias/excel",
+      "h1": "Excel"
+    },
+    {
+      "loc": "https://edvanta.co/competencias/formulacion-cosmetica",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/competencias/formulacion-cosmetica",
+      "h1": "Formulación cosmética"
+    },
+    {
+      "loc": "https://edvanta.co/competencias/gestion-de-proyectos",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/competencias/gestion-de-proyectos",
+      "h1": "Gestión de proyectos"
+    },
+    {
+      "loc": "https://edvanta.co/competencias/gobernanza-de-datos",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/competencias/gobernanza-de-datos",
+      "h1": "Gobernanza de datos"
+    },
+    {
+      "loc": "https://edvanta.co/competencias/integridad-de-datos",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/competencias/integridad-de-datos",
+      "h1": "Integridad de datos"
+    },
+    {
+      "loc": "https://edvanta.co/competencias/lean",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/competencias/lean",
+      "h1": "Lean"
+    },
+    {
+      "loc": "https://edvanta.co/competencias/medical-affairs",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/competencias/medical-affairs",
+      "h1": "Medical Affairs"
+    },
+    {
+      "loc": "https://edvanta.co/competencias/pensamiento-critico",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/competencias/pensamiento-critico",
+      "h1": "Pensamiento crítico"
+    },
+    {
+      "loc": "https://edvanta.co/competencias/produccion-farmaceutica",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/competencias/produccion-farmaceutica",
+      "h1": "Producción farmacéutica"
+    },
+    {
+      "loc": "https://edvanta.co/competencias/regulacion-sanitaria",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/competencias/regulacion-sanitaria",
+      "h1": "Regulación sanitaria"
+    },
+    {
+      "loc": "https://edvanta.co/competencias/sistemas-de-gestion-de-calidad",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/competencias/sistemas-de-gestion-de-calidad",
+      "h1": "Sistemas de gestión de calidad"
+    },
+    {
+      "loc": "https://edvanta.co/competencias/tecnologia-farmaceutica",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/competencias/tecnologia-farmaceutica",
+      "h1": "Tecnología farmacéutica"
+    },
+    {
+      "loc": "https://edvanta.co/competencias/visualizacion-de-datos",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/competencias/visualizacion-de-datos",
+      "h1": "Visualización de datos"
+    },
+    {
+      "loc": "https://edvanta.co/rutas/control-de-calidad",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/rutas/control-de-calidad",
+      "h1": "Control de calidad"
+    },
+    {
+      "loc": "https://edvanta.co/rutas/formulacion-cosmetica",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/rutas/formulacion-cosmetica",
+      "h1": "Formulación cosmética"
+    },
+    {
+      "loc": "https://edvanta.co/rutas/medical-affairs",
+      "estado": 200,
+      "destino": null,
+      "xRobots": null,
+      "robots": "index, follow, max-image-preview:large",
+      "canonical": "https://edvanta.co/rutas/medical-affairs",
+      "h1": "Medical Affairs"
+    }
+  ]
+}

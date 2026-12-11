@@ -31,6 +31,7 @@ import Diploma from '../components/edvanta/Diploma';
 import { Btn, Card, Faq } from '../components/edvanta/ui';
 import { cleanHtml } from '../aula/ui/RichText';
 import { apiUrl } from '../config/api';
+import { datosDelHtml } from '../lib/datosIniciales';
 import { useCart } from '../context/CartContext';
 import { formatPrice } from '../utils/format';
 import { nombreDeCurso } from '../lib/slug';
@@ -70,6 +71,17 @@ function duracion(minutos) {
 }
 
 const imagen = (url) => (url && url.startsWith('/api') ? apiUrl(url) : url);
+
+/**
+ * La ficha que el servidor dejó en el HTML (api/routes/paginas-publicas.js,
+ * <script id="datos-iniciales">), solo si es la del curso que se pide.
+ * Sin ella, la app borraba la página del servidor y mostraba «Cargando el
+ * curso…» hasta que respondía la API: un renderizador que tomaba la foto
+ * en ese momento veía una página sin H1 (11-dic-2026).
+ */
+export function fichaDelHtml(ref, doc) {
+  return datosDelHtml('ficha', ref, doc);
+}
 
 /* ── Certificado ──────────────────────────────────────────── */
 
@@ -323,7 +335,7 @@ export default function FichaDeCurso({ modo = 'propio', slugPublico = '' }) {
   const ref = modo === 'publico' ? String(slugPublico || params.slugPublico || '').toLowerCase()
     : modo === 'propio' ? `edvanta-${params.id}` : params.slug;
 
-  const [ficha, setFicha] = useState(null);
+  const [ficha, setFicha] = useState(() => fichaDelHtml(ref)?.data ?? null);
   const [relacionados, setRelacionados] = useState([]);
   const [fallo, setFallo] = useState(null);
   const [estado, setEstado] = useState('visitante'); // visitante | fuera | dentro
@@ -349,18 +361,21 @@ export default function FichaDeCurso({ modo = 'propio', slugPublico = '' }) {
       setRelacionados(reciente.relacionados || []);
       return () => { vivo = false; };
     }
-    setFicha(null);
+    // La ficha que el servidor ya escribió en el HTML se pinta de una vez;
+    // la API solo completa lo que falta (cursos relacionados de la app).
+    const delHtml = fichaDelHtml(ref);
+    setFicha(delHtml?.data ?? null);
     fetch(apiUrl(`/api/ficha/${encodeURIComponent(ref)}`))
       .then(async (r) => {
         const j = await r.json().catch(() => null);
         if (!vivo) return;
-        if (!r.ok || !j?.ok) { setFallo(j?.error || 'No encontramos este curso.'); return; }
+        if (!r.ok || !j?.ok) { if (!delHtml) setFallo(j?.error || 'No encontramos este curso.'); return; }
         if (fichasRecientes.size > 20) fichasRecientes.clear();
         if (j.data?.url?.startsWith('/curso-')) fichasRecientes.set(j.data.url.slice(1), j);
         setFicha(j.data);
         setRelacionados(j.relacionados || []);
       })
-      .catch(() => { if (vivo) setFallo('No pudimos cargar el curso. Revisa tu conexión.'); });
+      .catch(() => { if (vivo && !delHtml) setFallo('No pudimos cargar el curso. Revisa tu conexión.'); });
     return () => { vivo = false; };
   }, [ref]);
 
@@ -574,9 +589,14 @@ export default function FichaDeCurso({ modo = 'propio', slugPublico = '' }) {
       trabajando: camino,
     }
     : null;
+  const precioNota = precioVisible > 0
+    ? (oferta?.conDescuento && oferta?.lista
+      ? `Oferta de lanzamiento: ${formatPrice(precioVisible)} COP; después, ${formatPrice(oferta.lista)} COP.`
+      : `Curso completo con certificado: ${formatPrice(precioVisible)} COP.`)
+    : '';
   const notaCertificado = {
     available: precioVisible > 0
-      ? `Primera unidad abierta. Curso completo con certificado: ${formatPrice(precioVisible)} COP.`
+      ? `Primera unidad abierta. ${precioNota}`
       : 'Acceso gratis al contenido. El certificado se emite desde tu aula al completar el curso.',
     pending_confirmation: 'Acceso gratis al contenido. Las condiciones del certificado están por confirmar.',
     not_offered: 'Acceso gratis al contenido. Este curso no incluye certificado.',

@@ -54,6 +54,7 @@ const esc = (t) => String(t ?? '')
 /** Cambia las etiquetas de la plantilla (index.html) por las de la página. */
 export function conMetadatos(html, {
   titulo, descripcion, canonical, imagen, tipo = 'website', jsonLd = [], cuerpo = '', indexar = true,
+  datosIniciales = null,
 }) {
   const t = esc(titulo);
   const d = esc(descripcion);
@@ -81,6 +82,12 @@ export function conMetadatos(html, {
   const extra = [
     indexar || /<meta name="robots"/.test(salida) ? '' : '<meta name="robots" content="noindex, follow" />',
     ...jsonLd.map((datos) => `<script type="application/ld+json" data-prerender>${JSON.stringify(datos).replaceAll('</', '<\\/')}</script>`),
+    // Los mismos datos que da la API (/api/ficha/…): la aplicación arranca
+    // con ellos y no borra la página mientras pide la ficha (11-dic-2026).
+    // Con «<» escapado no hay forma de cerrar el <script> desde los datos.
+    datosIniciales
+      ? `<script type="application/json" id="datos-iniciales">${JSON.stringify(datosIniciales).replaceAll('<', '\\u003c')}</script>`
+      : '',
   ].filter(Boolean).join('\n    ');
   if (extra) salida = salida.replace('</head>', () => `    ${extra}\n  </head>`);
   if (cuerpo) salida = salida.replace('<div id="root"></div>', () => `<div id="root">${cuerpo}</div>`);
@@ -258,6 +265,9 @@ export function crearRutasPublicas({ db, sitio = '', obtenerPlantilla = async ()
         ],
         // La ficha completa ya escrita: la reemplaza la aplicación al cargar.
         cuerpo: cuerpoDeCurso(ficha, { nombre, relacionados, emisor: EMISOR.nombre, articulos: articulosDelCurso(`/${slug}`) }),
+        // La aplicación pinta la ficha desde aquí, sin pasar por «Cargando
+        // el curso…» mientras responde la API.
+        datosIniciales: { tipo: 'ficha', ref: slug, data: ficha },
       });
       return aplicacion(res, 200, html);
     } catch (e) {
@@ -283,14 +293,18 @@ export function crearRutasPublicas({ db, sitio = '', obtenerPlantilla = async ()
       const plantilla = await obtenerPlantilla();
       if (!plantilla) return aplicacion(res, 200, null);
       const canonical = absoluta(ruta);
+      const urls = { canonical, cursoUrl: absoluta(`/${datos.curso.slug}`), inicio: absoluta('/') };
       const html = conMetadatos(plantilla, {
         titulo: tituloDeClase(datos),
         descripcion: descripcionDeClase(datos),
         canonical,
         imagen: imagenDeClase(datos, absoluta('/')),
         tipo: 'article',
-        jsonLd: datosDeClase(datos, { canonical, cursoUrl: absoluta(`/${datos.curso.slug}`), inicio: absoluta('/') }),
+        jsonLd: datosDeClase(datos, urls),
         cuerpo: cuerpoDeClase(datos),
+        // Lo mismo que da /api/clase-publica: la aplicación arranca con esto y
+        // no reemplaza la clase por «No pudimos cargar la clase» (11-dic-2026).
+        datosIniciales: { tipo: 'clase', ref: ruta.slice(1), data: resumenDeClase(datos, urls) },
       });
       return aplicacion(res, 200, html);
     } catch (e) {

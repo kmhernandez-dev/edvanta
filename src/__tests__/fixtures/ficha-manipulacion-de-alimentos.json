@@ -1,0 +1,212 @@
+{
+ "ok": true,
+ "data": {
+  "id": "edvanta-67",
+  "variante": "edvanta",
+  "dondeSeEstudia": "edvanta",
+  "proveedor": {
+   "clave": "edvanta",
+   "nombre": "Edvanta",
+   "imparte": "Edvanta"
+  },
+  "url": "/curso-de-manipulacion-de-alimentos",
+  "titulo": "Curso de Manipulación de Alimentos",
+  "resumen": "Curso para manipuladores de alimentos de restaurantes, cafeterías, servicios de alimentación, droguerías con alimentos y la industria: higiene personal, las cinco claves de la OMS, temperaturas seguras, limpieza y desinfección, y lo que exige la Resolución 2674 de 2013 en Colombia.",
+  "descripcionHtml": "<p>Curso para manipuladores de alimentos de restaurantes, cafeterías, servicios de alimentación, droguerías con alimentos y la industria: higiene personal, las cinco claves de la OMS, temperaturas seguras, limpieza y desinfección, y lo que exige la Resolución 2674 de 2013 en Colombia.</p><h2>Objetivo</h2><p>Que el participante aplique las prácticas higiénicas, el control de temperaturas y el plan de saneamiento que exige la Resolución 2674 de 2013, y reconozca en su puesto de trabajo los puntos donde un alimento se puede contaminar y cómo evitarlo.</p><h2>Para quién es</h2><p>Manipuladores de alimentos de restaurantes, cafeterías, panaderías, servicios de alimentación hospitalarios y escolares, tiendas y droguerías que venden alimentos, plantas de alimentos, emprendedores que preparan alimentos para la venta y estudiantes del área.</p><h2>Cómo está organizado</h2><p>Cinco unidades con tres clases cada una (10 horas). Cada clase trae un ejemplo aplicado, errores comunes, puntos clave y sus fuentes. Cada unidad cierra con un quiz, una actividad y un foro; la última actividad es el proyecto final.</p><h2>Alcance del certificado</h2><p>La Resolución 2674 de 2013 del Ministerio de Salud y Protección Social (art. 12) exige que todo manipulador tenga formación en educación sanitaria, principios básicos de Buenas Prácticas de Manufactura y prácticas higiénicas, y que la empresa mantenga un plan de capacitación continuo de al menos 10 horas al año. Cuando la capacitación la da un tercero, este debe demostrar idoneidad técnica y científica. Este curso lo diseña y certifica Edvanta con la dirección académica de una química farmacéutica con experiencia en BPM, y suma <strong>10 horas</strong>.</p><p>El certificado sirve como evidencia de capacitación dentro del plan de la empresa. No reemplaza el <strong>certificado médico de aptitud</strong> (art. 11) ni la capacitación específica del puesto. Algunas secretarías de salud exigen autorización propia para capacitar a manipuladores de expendios de carne, de leche cruda, de bebidas alcohólicas y de alimentos en vía pública: en esos casos, consulta a tu secretaría antes de inscribirte.</p><h2>Fuentes</h2><p>Resolución 2674 de 2013 del Ministerio de Salud y Protección Social; INVIMA, concepto 2036144 de 2018; OMS, Manual sobre las cinco claves para la inocuidad de los alimentos (2007).</p>",
+  "objetivo": "Que el participante aplique las prácticas higiénicas, el control de temperaturas y el plan de saneamiento que exige la Resolución 2674 de 2013, y reconozca en su puesto de trabajo los puntos donde un alimento se puede contaminar y cómo evitarlo.",
+  "publico": "Manipuladores de alimentos de restaurantes, cafeterías, panaderías, servicios de alimentación hospitalarios y escolares, tiendas y droguerías que venden alimentos, plantas de alimentos, emprendedores que preparan alimentos para la venta y estudiantes del área.",
+  "requisitos": null,
+  "queAprenderas": [
+   "Explicar qué es la inocuidad, qué causa una enfermedad transmitida por alimentos y qué exige la Resolución 2674 de 2013 al manipulador.",
+   "Aplicar las prácticas higiénicas del artículo 14: lavado de manos, dotación, presentación personal y comportamientos en el área.",
+   "Controlar la contaminación cruzada y las temperaturas: cocción a 70 °C y la zona de peligro de 5 a 60 °C.",
+   "Ejecutar los programas del plan de saneamiento: limpieza y desinfección, residuos, plagas y agua potable.",
+   "Recibir, almacenar y registrar materias primas de forma segura y documentar el autocontrol."
+  ],
+  "categoria": "Calidad e inocuidad",
+  "area": null,
+  "nivel": "Básico",
+  "idioma": "Español",
+  "modalidad": "A tu ritmo",
+  "duracionMinutos": 600,
+  "unidades": 5,
+  "clases": 15,
+  "portada": null,
+  "autoria": "Edvanta",
+  "temario": [
+   {
+    "id": 310,
+    "numero": 1,
+    "title": "Unidad 1. Inocuidad y lo que exige la norma",
+    "lessons": [
+     {
+      "id": 1804,
+      "title": "Qué es la inocuidad y por qué un alimento enferma",
+      "durationMinutes": 40,
+      "isRequired": true,
+      "hasVideo": true,
+      "ruta": "/curso-de-manipulacion-de-alimentos/clase/que-es-la-inocuidad-y-por-que-un-alimento-enferma"
+     },
+     {
+      "id": 1805,
+      "title": "La Resolución 2674 de 2013: obligaciones del manipulador y de la empresa",
+      "durationMinutes": 40,
+      "isRequired": true,
+      "hasVideo": true,
+      "ruta": "/curso-de-manipulacion-de-alimentos/clase/la-resolucion-2674-de-2013-obligaciones-del-manipulador"
+     },
+     {
+      "id": 1806,
+      "title": "Estado de salud del manipulador",
+      "durationMinutes": 40,
+      "isRequired": true,
+      "hasVideo": true,
+      "ruta": "/curso-de-manipulacion-de-alimentos/clase/estado-de-salud-del-manipulador"
+     }
+    ]
+   },
+   {
+    "id": 311,
+    "numero": 2,
+    "title": "Unidad 2. Higiene personal y prácticas higiénicas",
+    "lessons": [
+     {
+      "id": 1807,
+      "title": "Lavado de manos: cuándo y cómo",
+      "durationMinutes": 40,
+      "isRequired": true,
+      "hasVideo": true,
+      "ruta": "/curso-de-manipulacion-de-alimentos/clase/lavado-de-manos-cuando-y-como"
+     },
+     {
+      "id": 1808,
+      "title": "Dotación y presentación personal",
+      "durationMinutes": 40,
+      "isRequired": true,
+      "hasVideo": true,
+      "ruta": "/curso-de-manipulacion-de-alimentos/clase/dotacion-y-presentacion-personal"
+     },
+     {
+      "id": 1809,
+      "title": "Guantes, tapabocas y comportamientos prohibidos",
+      "durationMinutes": 40,
+      "isRequired": true,
+      "hasVideo": true,
+      "ruta": "/curso-de-manipulacion-de-alimentos/clase/guantes-tapabocas-y-comportamientos-prohibidos"
+     }
+    ]
+   },
+   {
+    "id": 312,
+    "numero": 3,
+    "title": "Unidad 3. Las cinco claves y el control de temperaturas",
+    "lessons": [
+     {
+      "id": 1810,
+      "title": "Separe crudos y cocinados: la contaminación cruzada",
+      "durationMinutes": 40,
+      "isRequired": true,
+      "hasVideo": true,
+      "ruta": "/curso-de-manipulacion-de-alimentos/clase/separe-crudos-y-cocinados-la-contaminacion-cruzada"
+     },
+     {
+      "id": 1811,
+      "title": "Cocine completamente: 70 °C y el recalentado",
+      "durationMinutes": 40,
+      "isRequired": true,
+      "hasVideo": true,
+      "ruta": "/curso-de-manipulacion-de-alimentos/clase/cocine-completamente-70-c-y-el-recalentado"
+     },
+     {
+      "id": 1812,
+      "title": "Temperaturas seguras: la zona de peligro",
+      "durationMinutes": 40,
+      "isRequired": true,
+      "hasVideo": true,
+      "ruta": "/curso-de-manipulacion-de-alimentos/clase/temperaturas-seguras-la-zona-de-peligro"
+     }
+    ]
+   },
+   {
+    "id": 313,
+    "numero": 4,
+    "title": "Unidad 4. Plan de saneamiento",
+    "lessons": [
+     {
+      "id": 1813,
+      "title": "Limpieza y desinfección",
+      "durationMinutes": 40,
+      "isRequired": true,
+      "hasVideo": true,
+      "ruta": "/curso-de-manipulacion-de-alimentos/clase/limpieza-y-desinfeccion"
+     },
+     {
+      "id": 1814,
+      "title": "Residuos sólidos y control integrado de plagas",
+      "durationMinutes": 40,
+      "isRequired": true,
+      "hasVideo": true,
+      "ruta": "/curso-de-manipulacion-de-alimentos/clase/residuos-solidos-y-control-integrado-de-plagas"
+     },
+     {
+      "id": 1815,
+      "title": "Agua potable y materias primas seguras",
+      "durationMinutes": 40,
+      "isRequired": true,
+      "hasVideo": true,
+      "ruta": "/curso-de-manipulacion-de-alimentos/clase/agua-potable-y-materias-primas-seguras"
+     }
+    ]
+   },
+   {
+    "id": 314,
+    "numero": 5,
+    "title": "Unidad 5. Recepción, almacenamiento y registros",
+    "lessons": [
+     {
+      "id": 1816,
+      "title": "Recepción de materias primas",
+      "durationMinutes": 40,
+      "isRequired": true,
+      "hasVideo": true,
+      "ruta": "/curso-de-manipulacion-de-alimentos/clase/recepcion-de-materias-primas"
+     },
+     {
+      "id": 1817,
+      "title": "Almacenamiento seco, refrigerado y congelado",
+      "durationMinutes": 40,
+      "isRequired": true,
+      "hasVideo": true,
+      "ruta": "/curso-de-manipulacion-de-alimentos/clase/almacenamiento-seco-refrigerado-y-congelado"
+     },
+     {
+      "id": 1818,
+      "title": "Registros, autocontrol y caso integrador",
+      "durationMinutes": 40,
+      "isRequired": true,
+      "hasVideo": true,
+      "ruta": "/curso-de-manipulacion-de-alimentos/clase/registros-autocontrol-y-caso-integrador"
+     }
+    ]
+   }
+  ],
+  "certificado": {
+   "estado": "available",
+   "emisor": "Edvanta S.A.S. (NIT 902.120.527-6)",
+   "condiciones": "Completa todas las clases obligatorias del curso, paga el certificado y pídelo desde tu aula.",
+   "horas": 10,
+   "precio": 60000,
+   "nota": "La primera unidad es abierta. El curso completo tiene un pago único que incluye el certificado: lo emites al completar el curso, con tu nombre, sus horas y un código para verificarlo."
+  },
+  "capacidades": {
+   "inscribirse": true,
+   "verTemario": true,
+   "comentarios": false,
+   "valoraciones": false,
+   "irAlProveedor": false
+  },
+  "valoraciones": null,
+  "valoracionesDelProveedor": null,
+  "guia": null
+ }
+}

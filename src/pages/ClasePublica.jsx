@@ -20,6 +20,7 @@ import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
 import ExperienciaDeClase from '../components/experiencia/ExperienciaDeClase';
 import { apiUrl } from '../config/api';
+import { datosDelHtml } from '../lib/datosIniciales';
 import { updatePageSeo } from '../utils/seo';
 import { faqDeExperiencia, textoDeExperiencia } from '../../api/lib/experiencia.js';
 import { REVISION_DE_CLASES, fechaLarga } from '../../api/lib/revision-de-clases.js';
@@ -139,13 +140,26 @@ function Indice({ indice, actual }) {
 export default function ClasePublica() {
   const { slugPublico = '', claseSlug = '' } = useParams();
   const navigate = useNavigate();
-  const [estado, setEstado] = useState({ cargando: true, datos: null, error: null });
+  const refClase = `${String(slugPublico).toLowerCase()}/clase/${String(claseSlug).toLowerCase()}`;
+  // La clase que el servidor ya escribió en el HTML (datos-iniciales): se
+  // pinta de una vez, sin pasar por la espera ni por el error si /api falla.
+  const [estado, setEstado] = useState(() => {
+    const delHtml = datosDelHtml('clase', refClase);
+    return delHtml ? { cargando: false, datos: delHtml.data, error: null } : { cargando: true, datos: null, error: null };
+  });
   const contenedor = useRef(null);
   // En el teléfono el índice empieza cerrado: primero la clase.
   const [indiceAbierto] = useState(() => typeof window === 'undefined' || !window.matchMedia || window.matchMedia('(min-width: 1100px)').matches);
 
   useEffect(() => {
     let vivo = true;
+    const delHtml = datosDelHtml('clase', refClase);
+    if (delHtml) {
+      // Ya está pintada con los datos del servidor: no hace falta la API.
+      setEstado({ cargando: false, datos: delHtml.data, error: null });
+      window.scrollTo(0, 0);
+      return () => { vivo = false; };
+    }
     setEstado({ cargando: true, datos: null, error: null });
     fetch(apiUrl(`/api/clase-publica/${encodeURIComponent(slugPublico)}/${encodeURIComponent(claseSlug)}`))
       .then((r) => r.json().then((j) => ({ ok: r.ok, j })))
@@ -158,7 +172,7 @@ export default function ClasePublica() {
       .catch(() => vivo && setEstado({ cargando: false, datos: null, error: 'No pudimos cargar la clase. Revisa tu conexión.' }));
     window.scrollTo(0, 0);
     return () => { vivo = false; };
-  }, [slugPublico, claseSlug, navigate]);
+  }, [slugPublico, claseSlug, refClase, navigate]);
 
   const d = estado.datos;
   const ruta = d ? `/${d.curso.slug}/clase/${d.clase.slug}` : '';

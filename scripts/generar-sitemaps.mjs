@@ -1,4 +1,4 @@
-import { existsSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
@@ -54,6 +54,26 @@ const canonicalDe = (html, ruta) => {
   }
 };
 
+/**
+ * La fecha que el propio HTML declara como modificación. Si no hay,
+ * devuelve null: es mejor no poner `lastmod` que repetir la fecha del
+ * build en todas las URLs, porque Google deja de confiar en ella.
+ */
+const fechaDeModificacion = (html) => {
+  const meta = /<meta property="(?:article:modified_time|og:updated_time)" content="([^"]+)"/i.exec(html)?.[1];
+  if (meta) return meta.slice(0, 10);
+  for (const bloque of html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)) {
+    try {
+      const datos = JSON.parse(bloque[1]);
+      const nodos = datos['@graph'] || [datos];
+      for (const nodo of nodos) {
+        if (nodo?.dateModified) return String(nodo.dateModified).slice(0, 10);
+      }
+    } catch { /* un JSON-LD inválido no frena el sitemap */ }
+  }
+  return null;
+};
+
 const porUrl = new Map();
 
 for (const { absoluto, relativo } of archivos) {
@@ -64,7 +84,7 @@ for (const { absoluto, relativo } of archivos) {
   const loc = canonicalDe(html, ruta);
   if (loc === `${SITIO}/` && ruta !== '/') continue;
   if (loc.endsWith('/404')) continue;
-  const lastmod = statSync(absoluto).mtime.toISOString().slice(0, 10);
+  const lastmod = fechaDeModificacion(html);
   if (!porUrl.has(loc)) porUrl.set(loc, { loc, lastmod });
 }
 
@@ -123,18 +143,25 @@ const maxFecha = (lista) => lista.map((u) => u.lastmod).filter(Boolean).sort().a
 
 const segmentos = Object.entries(grupos).map(([nombre, lista]) => [`sitemap-${nombre}.xml`, lista]);
 
-for (const [archivo, lista] of segmentos) {
+// Un sitemap sin URL no se publica (11-dic-2026). Antes se escribía un
+// <urlset> vacío para que no diera 404 a Search Console, y Google lo
+// marcaba como error («falta la etiqueta url», 0 páginas): así pasaba con
+// articulos-cursos, articulos-vademecum y articulos-estudiantes, colecciones
+// en noindex por el plan de recuperación del 30-nov. El envío obsoleto se
+// quita en Search Console; si una colección vuelve a tener URL indexables,
+// su sitemap reaparece solo, en el índice y en dist.
+const publicados = segmentos.filter(([, lista]) => lista.length);
+const vacios = segmentos.filter(([, lista]) => !lista.length).map(([archivo]) => archivo);
+for (const [archivo, lista] of publicados) {
   writeFileSync(path.join(dist, archivo), urlset(lista));
 }
 
-const fecha = new Date().toISOString().slice(0, 10);
 const entradas = [
-  // Un sitemap vacío (p. ej. las colecciones en noindex por el plan de
-  // recuperación, 30-nov) se escribe igual, para que no dé 404 si Search
-  // Console lo tiene enviado, pero no se anuncia en el índice.
-  ...segmentos.filter(([, lista]) => lista.length).map(([archivo, lista]) => ({ loc: `${SITIO}/${archivo}`, lastmod: maxFecha(lista) })),
-  { loc: `${SITIO}/sitemap-cursos.xml`, lastmod: fecha },
-  { loc: `${SITIO}/sitemap-profesional.xml`, lastmod: fecha },
+  ...publicados.map(([archivo, lista]) => ({ loc: `${SITIO}/${archivo}`, lastmod: maxFecha(lista) })),
+  // Los genera la API en cada petición: el build no sabe cuándo cambiaron,
+  // y la fecha del build no es un cambio real, así que van sin lastmod.
+  { loc: `${SITIO}/sitemap-cursos.xml`, lastmod: null },
+  { loc: `${SITIO}/sitemap-profesional.xml`, lastmod: null },
 ];
 
 const indice = [
@@ -148,4 +175,5 @@ const indice = [
 writeFileSync(path.join(dist, 'sitemap.xml'), indice);
 writeFileSync(path.join(dist, 'sitemap-index.xml'), indice);
 
+if (vacios.length) console.log(`Sitemaps sin URL, no se publican: ${vacios.join(', ')}`);
 console.log(`Sitemaps: ${porUrl.size} URLs únicas · ${segmentos.map(([archivo, lista]) => `${archivo.replace(/^sitemap-|\.xml$/g, '')} ${lista.length}`).join(' · ')}`);

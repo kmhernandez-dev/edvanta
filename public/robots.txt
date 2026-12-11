@@ -6,6 +6,24 @@ Disallow: /api/
 # Las portadas de los cursos propios son la imagen de su ficha (og:image y
 # Course.image): Google tiene que poder leerlas. La regla más larga gana.
 Allow: /api/cursos-edvanta/*/portada
+# Lecturas públicas del catálogo que las páginas piden al cargar (ficha de
+# curso, clase abierta, catálogo, carreras). Sin ellas Google renderizaba
+# la ficha como «No encontramos este curso» (11-dic-2026). Su JSON lleva
+# X-Robots-Tag: noindex. Lista: api/lib/api-de-lectura.js.
+Allow: /api/courses
+Allow: /api/cursos-edvanta
+Allow: /api/ficha/
+Allow: /api/careers
+Allow: /api/learning-paths
+Allow: /api/skills
+Allow: /api/opportunities
+Allow: /api/companies
+Allow: /api/projects
+Allow: /api/groups
+Allow: /api/certifications
+Allow: /api/resources
+Allow: /api/search
+Allow: /api/clase-publica
 Disallow: /aula
 Disallow: /fst-app
 Disallow: /mi-espacio

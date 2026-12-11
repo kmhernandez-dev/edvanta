@@ -69,7 +69,9 @@ const MUESTRA = [
   ['Inicio', '/'],
   ['Artículo de salud', '/articulos/cefalexina-para-que-sirve'],
   ['Artículo regulatorio', '/articulos/como-consultar-registro-sanitario-invima'],
-  ['Artículo de tanda generada', 'sitemap:sitemap-articulos-cursos.xml'],
+  // Desde el 11-dic-2026 las tandas generadas no tienen sitemap (están en
+  // noindex por el plan de recuperación): se vigila una URL fija del lote.
+  ['Artículo de lote masivo (noindex)', '/articulos/aplicar-aseguramiento-de-la-calidad-farmaceutica-en-el-trabajo'],
   ['Monografía del vademécum', '/vademecum/orlistat'],
   ['Ficha de curso propio', '/curso-de-registro-sanitario-de-medicamentos-ante-el-invima'],
   ['Clase abierta', 'sitemap:sitemap-cursos.xml:/clase/'],
