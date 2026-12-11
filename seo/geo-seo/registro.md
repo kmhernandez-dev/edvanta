@@ -28,3 +28,8 @@ Lo usa el workflow `/edvanta-geo-seo`. Cada cambio se anota con su fecha, el hal
 
 | Fecha | Hallazgo | Commit | URL | Verificación |
 |---|---|---|---|---|
+| 2026-12-02 | Ficha de curso: decía «Gratis: todo el contenido» y «comprar cuando quieras», aunque la primera unidad es gratis y el curso completo se paga; el precio no explicaba 60.000/65.000/199.000 ni el plazo de 7 días | Sin commit (árbol de trabajo) | `/curso-de-buenas-practicas-de-manufactura-bpm`, `/curso-de-aseguramiento-de-la-calidad-farmaceutica`, `/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica` y todas las fichas propias | `node --check`; 44 archivos y 573 pruebas API; 53 archivos y 842 pruebas frontend; build final correcto |
+| 2026-12-02 | JSON-LD de curso: `isAccessibleForFree: true` prometía el curso entero; sin autor ni fechas; descripción truncada con puntos suspensivos | Sin commit (árbol de trabajo) | fichas de curso | `datos-de-curso.test.js`, `direcciones-publicas.test.js` |
+| 2026-12-02 | Escuela de Calidad: 111 palabras y ningún curso propio en el HTML inicial | Sin commit (árbol de trabajo) | `/escuelas/calidad-y-produccion-farmaceutica` | HTML local: 240 palabras y 12 cursos propios enlazados; `escuela-calidad-html.test.js` |
+| 2026-12-02 | `sitemap-paginas.xml`: 186/186 URL con la fecha del build como `lastmod` | Sin commit (árbol de trabajo) | `/sitemap-paginas.xml` | Se omite `lastmod` cuando el HTML no declara fecha real; el índice deja de anunciar fechas falsas |
+| 2026-12-02 | Títulos y descripciones de BPM, aseguramiento y riesgos sin la sigla o la modalidad | Sin commit (árbol de trabajo) | tres fichas prioritarias | `meta-seo.test.js`; longitudes 56/53/55 y 144/150/149 |

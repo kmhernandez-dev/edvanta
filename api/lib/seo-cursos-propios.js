@@ -79,5 +79,25 @@ export const PALABRA_CLAVE_DE_PROPIOS = {
   '/curso-para-perder-el-miedo-a-hablar-en-publico': 'Curso para hablar en público',
 };
 
+/**
+ * Títulos y descripciones revisados a mano para las fichas prioritarias.
+ * Mandan sobre la generación automática: conservan la búsqueda principal,
+ * añaden la sigla o la modalidad y no prometen nada que la ficha no diga.
+ */
+export const META_DE_PROPIOS = {
+  '/curso-de-buenas-practicas-de-manufactura-bpm': {
+    titulo: 'Curso de buenas prácticas de manufactura (BPM) | Edvanta',
+    descripcion: 'Curso de BPM online para profesionales farmacéuticos: Resolución 1160 de 2016, personal, instalaciones, productos estériles y certificación BPM.',
+  },
+  '/curso-de-aseguramiento-de-la-calidad-farmaceutica': {
+    titulo: 'Curso de aseguramiento de la calidad online | Edvanta',
+    descripcion: 'Curso de aseguramiento de la calidad farmacéutica online: liberación de lotes, RAP, control de cambios, proveedores, validación e integridad de datos.',
+  },
+  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica': {
+    titulo: 'Curso de gestión de riesgos de calidad online | Edvanta',
+    descripcion: 'Curso de gestión de riesgos de calidad online según ICH Q9(R1): evaluación, control, comunicación y revisión de riesgos en la industria farmacéutica.',
+  },
+};
+
 /** La búsqueda principal del curso, o null si no tiene. */
 export const palabraClaveDe = (ficha) => PALABRA_CLAVE_DE_PROPIOS[ficha?.url] || null;

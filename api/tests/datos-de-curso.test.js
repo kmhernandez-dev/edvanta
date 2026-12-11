@@ -53,6 +53,26 @@ describe('datos del curso (schema.org/Course)', () => {
     expect(datosDeCurso(curado({ precio: { tipo: '' } }), base).offers).toBeUndefined();
   });
 
+  it('la descripción no termina en puntos suspensivos y declara autor y fechas', () => {
+    const d = datosDeCurso({
+      dondeSeEstudia: 'edvanta',
+      proveedor: { nombre: 'Edvanta' },
+      resumen: 'Curso de aseguramiento de la calidad farmacéutica online: liberación de lotes, RAP, cambios, proveedores, validación e integridad de datos…',
+      descripcionHtml: '<p>Curso práctico sobre la función de Aseguramiento de la Calidad en la empresa farmacéutica colombiana.</p>',
+      autoria: 'Karla Hernández',
+      publicadoEl: '2026-11-19T00:00:00.000Z',
+      actualizadoEl: '2026-12-02T00:00:00.000Z',
+      certificado: { precio: 60000 },
+      temario: [],
+      queAprenderas: [],
+    }, { ...base, horas: 20 });
+    expect(d.description).toBe('Curso práctico sobre la función de Aseguramiento de la Calidad en la empresa farmacéutica colombiana.');
+    expect(d.description).not.toMatch(/…$/);
+    expect(d.author).toMatchObject({ '@type': 'Person', name: 'Karla Hernández' });
+    expect(d.datePublished).toBe('2026-11-19T00:00:00.000Z');
+    expect(d.dateModified).toBe('2026-12-02T00:00:00.000Z');
+  });
+
   it('un propio con certificado de pago sigue siendo «parcialmente gratis»', () => {
     const d = datosDeCurso({
       dondeSeEstudia: 'edvanta',
@@ -62,8 +82,13 @@ describe('datos del curso (schema.org/Course)', () => {
       temario: [],
       queAprenderas: [],
     }, { ...base, horas: 20 });
-    expect(d.offers).toMatchObject({ category: 'Partially Free', price: 60000, priceCurrency: 'COP' });
-    expect(d.isAccessibleForFree).toBe(true);
+    expect(d.offers).toMatchObject({
+      category: 'Partially Free',
+      price: 60000,
+      priceCurrency: 'COP',
+      description: expect.stringContaining('Primera unidad gratis'),
+    });
+    expect(d.isAccessibleForFree).toBe(false);
     expect(d.hasCourseInstance.courseWorkload).toBe('PT1200M');
   });
 });

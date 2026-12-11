@@ -43,4 +43,36 @@ describe('Preguntas de la ficha con la búsqueda del curso', () => {
     expect(html).not.toMatch(/Acceso gratis al contenido/);
     expect(html).toMatch(/Primera unidad abierta\. Curso completo con certificado/);
   });
+
+  it('el curso de BPM distingue su certificado de la certificación BPM del establecimiento', () => {
+    const f = ficha({ url: '/curso-de-buenas-practicas-de-manufactura-bpm' });
+    const p = preguntasDeCurso(f, 'Edvanta S.A.S.').find((x) => x.q.includes('BPM de mi planta'));
+    expect(p.a).toMatch(/no sustituye esa certificación/i);
+    expect(p.a).toMatch(/la otorga el INVIMA/i);
+  });
+
+  it('no promete todo el contenido gratis y explica la oferta real', () => {
+    const html = cuerpoDeCurso(ficha(), { nombre: 'Curso de Control de Calidad de Medicamentos', relacionados: [], emisor: 'Edvanta S.A.S.' });
+    expect(html).not.toMatch(/todo el contenido del curso, sin certificado/i);
+    expect(html).toMatch(/Primera unidad abierta/);
+    expect(html).toMatch(/\$60\.000 COP en Colombia/);
+    expect(html).toMatch(/\$65\.000 COP desde otros países/);
+    expect(html).toMatch(/\$199\.000 COP/);
+    expect(html).toMatch(/7 días siguientes/);
+  });
+
+  it('enlaza la escuela del área, la evaluación y la landing de inscripción', () => {
+    const html = cuerpoDeCurso(ficha({ area: 'Calidad' }), { nombre: 'Curso de Control de Calidad de Medicamentos', relacionados: [], emisor: 'Edvanta S.A.S.' });
+    expect(html).toContain('href="/escuelas/calidad-y-produccion-farmaceutica"');
+    expect(html).toContain('href="/curso-de-control-de-calidad-de-medicamentos/inscripcion"');
+    expect(html).toContain('Evaluaciones por unidad, actividades de aplicación y foros de discusión.');
+  });
+
+  it('la pregunta de precio incluye el plazo y no dice «cuando quieras»', () => {
+    const p = preguntasDeCurso(ficha(), 'Edvanta S.A.S.').find((x) => x.q.includes('Cuánto cuesta'));
+    expect(p.a).toMatch(/\$60\.000 COP en Colombia/);
+    expect(p.a).toMatch(/\$199\.000 COP/);
+    expect(p.a).toMatch(/7 días siguientes/);
+    expect(p.a).not.toMatch(/cuando quieras/i);
+  });
 });

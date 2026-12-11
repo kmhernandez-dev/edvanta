@@ -44,9 +44,10 @@ const ESTADO = { disponible: 'Disponible', proxima_apertura: 'próxima apertura'
  * /escuelas/<slug>: recorridos de la escuela con sus áreas, y lo que
  * el sitio ya ofrece en ella sin consultar la base: áreas del catálogo,
  * cursos seleccionados y productos o kits.
- *  extras.areas      [{ titulo, subtitulo }]
- *  extras.cursos     [{ titulo, to }]
- *  extras.productos  [{ nombre, to, necesidad }]
+ *  extras.areas        [{ titulo, subtitulo }]
+ *  extras.cursosPropios [{ titulo, to }]
+ *  extras.cursos       [{ titulo, to }]
+ *  extras.productos    [{ nombre, to, necesidad }]
  */
 export function contenidoEscuela(escuela, extras = {}) {
   const recorridos = (escuela.recorridos || []).map((r) => {
@@ -56,11 +57,14 @@ export function contenidoEscuela(escuela, extras = {}) {
       : ''}</section>`;
   }).join('');
   const areas = (extras.areas || []).filter((a) => a && a.titulo);
+  const propios = (extras.cursosPropios || []).filter((c) => c && c.titulo && c.to);
   const cursos = (extras.cursos || []).filter((c) => c && c.titulo && c.to);
   const productos = (extras.productos || []).filter((p) => p && p.nombre);
   return [
+    parrafo(escuela.resumen),
     recorridos,
     areas.length ? seccion('Áreas del catálogo', `<ul>${areas.map((a) => `<li><strong>${esc(a.titulo)}</strong>${a.subtitulo ? `: ${esc(a.subtitulo)}` : ''}</li>`).join('')}</ul>`) : '',
+    propios.length ? seccion('Cursos de la escuela', enlaces(propios.map((c) => ({ nombre: c.titulo, url: c.to })))) : '',
     cursos.length ? seccion('Cursos seleccionados', enlaces(cursos.map((c) => ({ nombre: c.titulo, url: c.to })))) : '',
     productos.length
       ? seccion('Cursos en vivo, guías y kits', `<ul>${productos.map((p) => `<li>${p.to ? `<a href="${esc(p.to)}">${esc(p.nombre)}</a>` : `<strong>${esc(p.nombre)}</strong>`}${p.necesidad ? `: ${esc(p.necesidad)}` : ''}</li>`).join('')}</ul>`)

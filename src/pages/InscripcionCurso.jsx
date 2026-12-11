@@ -240,7 +240,7 @@ export default function InscripcionCurso() {
             <p className="ins-plan__etiqueta ins-plan__etiqueta--suave">Para conocer el curso</p>
             <h2 className="ins-plan__nombre">Primera unidad</h2>
             <p className="ins-plan__precio">$ 0 <span>COP</span></p>
-            <p className="ins-plan__nota">Sin certificado. Compras el curso completo cuando quieras, desde tu aula.</p>
+            <p className="ins-plan__nota">Sin certificado. Puedes comprar el curso completo desde tu aula; el descuento rige 7 días desde tu inscripción.</p>
             <ul className="ins-plan__lista-beneficios">
               {COMPARATIVA_CAMINOS.map((f) => (
                 <li key={f.id} className={f.gratis ? '' : 'is-no'}><Chulo si={f.gratis} /><span><b>{f.titulo}</b></span></li>
@@ -319,7 +319,7 @@ export default function InscripcionCurso() {
           <div className="ins-contenedor ins-faq">
             <h2 className="ins-h2">Preguntas frecuentes</h2>
             <Faq items={[
-              { q: '¿Puedo probar el curso antes de pagar?', a: `Sí. Al inscribirte ves la primera unidad completa y, en las demás clases, el video y el inicio. Compras el curso completo cuando quieras, desde tu aula. El precio con descuento rige 7 días desde tu inscripción${conDescuento ? `; después, el curso completo cuesta ${formatPrice(oferta.lista)}` : ''}.` },
+              { q: '¿Puedo probar el curso antes de pagar?', a: `Sí. Al inscribirte ves la primera unidad completa y, en las demás clases, el video y el inicio. Puedes comprar el curso completo desde tu aula; el precio con descuento rige 7 días desde tu inscripción${conDescuento ? `; después, el curso completo cuesta ${formatPrice(oferta.lista)}` : ''}.` },
               { q: '¿Cuándo recibo el certificado?', a: 'Al completar todas las clases obligatorias del curso. Lo emites tú mismo desde el aula y lo descargas en PDF.' },
               { q: '¿Cómo funciona el acompañamiento?', a: 'Escribes por WhatsApp con tus dudas del curso y Karla o un docente te responde en 48 horas hábiles.' },
               { q: '¿Cómo pago?', a: 'Con Mercado Pago: tarjeta débito o crédito, PSE, Nequi o Efecty. Es un pago único, sin suscripción.' },

@@ -37,6 +37,7 @@ import { EDVANTA_EMAIL, EDVANTA_WHATSAPP_URL } from '../src/config/links.js';
 import { NOTICIAS } from '../src/data/noticiasReescritas.js';
 import { fuentesNoticias } from '../src/data/careerHub.js';
 import { CURSOS_HABILIDADES_BLANDAS } from '../src/data/edvanta/cursosHabilidadesBlandas.js';
+import { CURSOS_CALIDAD } from '../src/data/edvanta/cursosCalidad.js';
 import { GRUPOS_VADEMECUM, MONOGRAFIAS, META_VADEMECUM, grupoDe, monografiasDelGrupo } from '../src/data/vademecum/index.js';
 import { htmlDePagina, jsonLdDePagina } from '../src/lib/vademecum/html.js';
 import { clasesDelVademecum, urlsAbsolutas } from '../api/lib/enlaces-de-salud.js';
@@ -71,14 +72,18 @@ const AREAS_POR_SLUG = new Map(AREAS_CAPACITACION.map((a) => [a.slug, a]));
  * cursos propios viven en el aula; los de Habilidades Blandas tienen una
  * lista estática (migración 075) para que el HTML enlace sus fichas.
  */
-const CURSOS_PROPIOS_ESTATICOS = { 'habilidades-blandas': CURSOS_HABILIDADES_BLANDAS };
+const CURSOS_PROPIOS_ESTATICOS = {
+  'habilidades-blandas': CURSOS_HABILIDADES_BLANDAS,
+  'calidad-y-produccion-farmaceutica': CURSOS_CALIDAD,
+};
 
 function extrasDeEscuela(slug) {
   const areas = AREAS_DEL_INICIO.filter((a) => a.escuela === slug);
   const ids = new Set(areas.map((a) => a.id));
   return {
     areas,
-    cursos: [...(CURSOS_PROPIOS_ESTATICOS[slug] || []), ...CURSOS_EDUTIN.filter((c) => ids.has(c.area))],
+    cursosPropios: CURSOS_PROPIOS_ESTATICOS[slug] || [],
+    cursos: CURSOS_EDUTIN.filter((c) => ids.has(c.area)),
     productos: productosDeEscuela(slug),
   };
 }

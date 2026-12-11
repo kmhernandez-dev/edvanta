@@ -22,6 +22,7 @@
 import { descripcionDeCurso, resumenUtil } from './meta-seo.js';
 import { palabraClaveDe } from './seo-cursos-propios.js';
 import { busquedasDeCompra, buscanGratis } from './keywords-cursos.js';
+import { OFERTA_CERTIFICADO } from './precio-certificado.js';
 
 const esc = (t) => String(t ?? '')
   .replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
@@ -70,6 +71,26 @@ function duracionEnMinutos(minutos) {
 
 const pesos = (valor) => `$${Number(valor).toLocaleString('es-CO', { maximumFractionDigits: 0 })} COP`;
 
+/**
+ * El precio del curso completo con la condición real de la oferta:
+ * Colombia, otros países, plazo de 7 días y precio de lista. Sin esta
+ * condición, «$60.000» se lee como precio permanente y la ficha no
+ * coincide con el checkout.
+ */
+export function textoDePrecioDelCurso(ficha) {
+  const co = Number(ficha?.certificado?.precio) || 0;
+  if (co <= 0) return 'Acceso gratis al contenido.';
+  const otros = Number(OFERTA_CERTIFICADO.resto) > 0 && Number(OFERTA_CERTIFICADO.resto) !== co
+    ? `; ${pesos(OFERTA_CERTIFICADO.resto)} desde otros países`
+    : '';
+  const dias = Number(OFERTA_CERTIFICADO.diasDeLaOferta) || 0;
+  const plazo = dias > 0 ? ` si compras al inscribirte o dentro de los ${dias} días siguientes` : '';
+  const lista = Number(OFERTA_CERTIFICADO.precioDeLista) > co
+    ? `; después, ${pesos(OFERTA_CERTIFICADO.precioDeLista)}`
+    : '';
+  return `${pesos(co)} en Colombia${otros}${plazo}${lista}`;
+}
+
 /** Las mismas preguntas frecuentes de la ficha (FichaDeCurso.jsx). */
 export function preguntasDeCurso(ficha, emisor) {
   const propio = ficha.dondeSeEstudia === 'edvanta';
@@ -87,9 +108,13 @@ export function preguntasDeCurso(ficha, emisor) {
     },
     ...(propio ? preguntasDeBusqueda(ficha) : []),
     ...(certificado ? [{ q: '¿Da certificado?', a: certificado }] : []),
+    ...(ficha.url === '/curso-de-buenas-practicas-de-manufactura-bpm' ? [{
+      q: '¿Este curso certifica las BPM de mi planta?',
+      a: 'No. El curso entrega un certificado de aprobación de Edvanta. La certificación de BPM de un establecimiento o de una línea de producción la otorga el INVIMA después de su visita; este curso te prepara para entender y sostener ese cumplimiento, pero no sustituye esa certificación.',
+    }] : []),
     ...(propio && Number(ficha.certificado?.precio) > 0 ? [{
       q: '¿Cuánto cuesta? ¿Puedo probarlo antes?',
-      a: `El curso completo, con el certificado incluido, cuesta ${pesos(ficha.certificado.precio)} en Colombia (pago único con Mercado Pago: tarjetas, PSE, Nequi y más). Al inscribirte puedes probar la primera unidad completa y comprar el curso cuando quieras desde tu aula.`,
+      a: `El curso completo, con el certificado incluido, cuesta ${textoDePrecioDelCurso(ficha)} (pago único con Mercado Pago: tarjetas, PSE, Nequi y más). Al inscribirte puedes probar la primera unidad completa; el pago del curso completo se hace desde tu aula.`,
     }] : []),
     { q: '¿Qué necesito para empezar?', a: ficha.requisitos || 'No hay requisitos declarados para este curso.' },
     ...(ficha.guia?.preguntas || []).map(([q, a]) => ({ q, a })),
@@ -174,14 +199,24 @@ function datosClave(ficha) {
     ficha.idioma ? `Idioma: ${ficha.idioma}` : null,
     ficha.modalidad ? `Modalidad virtual: ${ficha.modalidad.toLowerCase()}` : 'Modalidad virtual',
     ficha.categoria ? `Área: ${ficha.categoria}` : null,
+    propio ? 'Evaluaciones por unidad, actividades de aplicación y foros de discusión.' : null,
+    propio && precio > 0 ? 'Revisión docente de las actividades del curso completo.' : null,
     propio
-      ? (precio > 0 ? `Primera unidad abierta. Curso completo con certificado: ${pesos(precio)}.` : 'Acceso gratis al contenido.')
+      ? (precio > 0 ? `Primera unidad abierta. Curso completo con certificado: ${textoDePrecioDelCurso(ficha)}.` : 'Acceso gratis al contenido.')
       : null,
   ].filter(Boolean);
 }
 
 const lista = (items) => `<ul>${items.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>`;
 const seccion = (titulo, html) => (html ? `<section><h2>${esc(titulo)}</h2>${html}</section>` : '');
+
+/** La escuela que agrupa el área del curso, para enlazar el hub. */
+const ESCUELA_POR_AREA = {
+  Calidad: ['Escuela de Calidad y Producción Farmacéutica', '/escuelas/calidad-y-produccion-farmaceutica'],
+  'Asuntos Regulatorios': ['Escuela de Asuntos Regulatorios', '/escuelas/asuntos-regulatorios'],
+  Farmacología: ['Escuela de Salud y Farmacia Clínica', '/escuelas/salud-y-farmacia-clinica'],
+  'Habilidades Blandas': ['Escuela de Habilidades Blandas', '/escuelas/habilidades-blandas'],
+};
 
 /**
  * El <main> de la página de curso.
@@ -202,9 +237,9 @@ export function cuerpoDeCurso(ficha, { nombre, relacionados = [], emisor = 'Edva
     ficha.resumen ? `<p>${esc(ficha.resumen)}</p>` : '',
     seccion('Este curso incluye', lista(datosClave(ficha))),
     propio && Number(certificado.precio) > 0
-      ? seccion('Dos formas de estudiar este curso', lista([
-        `Con certificado (${pesos(certificado.precio)}, pago único con Mercado Pago): al completar el curso emites desde tu aula el certificado de aprobación de ${emisor}, con código y QR verificables en edvanta.co/certificados.`,
-        'Gratis: todo el contenido del curso, sin certificado. Puedes pasarte al certificado cuando quieras.',
+      ? seccion('Precio y acceso', lista([
+        'Primera unidad abierta: al inscribirte estudias la primera unidad completa sin pagar.',
+        `Curso completo con certificado: ${textoDePrecioDelCurso(ficha)}, pago único con Mercado Pago. Incluye todas las clases, las evaluaciones, los foros, la revisión docente de actividades y el certificado de aprobación de ${emisor}, con código y QR verificables en edvanta.co/certificados.`,
       ]))
       : '',
     ficha.queAprenderas?.length ? seccion('Qué aprenderás', lista(ficha.queAprenderas)) : '',
@@ -216,6 +251,10 @@ export function cuerpoDeCurso(ficha, { nombre, relacionados = [], emisor = 'Edva
     descripcion.length ? seccion('Descripción', descripcion.map((p) => `<p>${esc(p)}</p>`).join('')) : '',
     ficha.publico ? seccion('¿A quién está dirigido?', `<p>${esc(ficha.publico)}</p>`) : '',
     ficha.requisitos ? seccion('Qué necesitas antes', `<p>${esc(ficha.requisitos)}</p>`) : '',
+    propio ? seccion('Quién lo prepara', `<p>${esc(ficha.autoria || 'Equipo académico de Edvanta')}</p>`) : '',
+    propio && ESCUELA_POR_AREA[ficha.area]
+      ? seccion('Escuela', `<p><a href="${esc(ESCUELA_POR_AREA[ficha.area][1])}">${esc(ESCUELA_POR_AREA[ficha.area][0])}</a></p>`)
+      : '',
     // Las clases abiertas (con ruta) se enlazan: la ficha lleva a cada una.
     temario.length
       ? seccion('Temario', `<ol>${temario.map((u) => `<li><h3>${esc(u.title)}</h3>${
@@ -233,6 +272,9 @@ export function cuerpoDeCurso(ficha, { nombre, relacionados = [], emisor = 'Edva
       : '',
     relacionados.length
       ? seccion('Cursos relacionados', `<ul>${relacionados.map((r) => `<li><a href="/${esc(r.slug)}">${esc(r.titulo)}</a></li>`).join('')}</ul>`)
+      : '',
+    propio && ficha.url?.startsWith('/curso-')
+      ? `<p><a href="${esc(ficha.url)}/inscripcion">Inscribirme o probar la primera unidad</a></p>`
       : '',
     '<p><a href="/cursos">Ver todos los cursos</a></p>',
   ];
@@ -257,13 +299,20 @@ const CATEGORIA_DE_OFERTA = {
  * hay nada más, la misma descripción de la página.
  */
 function descripcionParaDatos(ficha, nombre) {
-  return resumenUtil(ficha.resumen) || ficha.guia?.porQue || descripcionDeCurso(ficha, nombre);
+  const resumen = resumenUtil(ficha.resumen);
+  if (resumen && !/(?:…|\.\.\.)\s*$/.test(resumen)) return resumen;
+  if (ficha.dondeSeEstudia === 'edvanta') {
+    const primerParrafo = parrafosDeHtml(ficha.descripcionHtml)[0];
+    if (primerParrafo && !/(?:…|\.\.\.)\s*$/.test(primerParrafo)) return primerParrafo;
+  }
+  return ficha.guia?.porQue || descripcionDeCurso(ficha, nombre);
 }
 
 /**
  * Datos del curso para Google (schema.org/Course). Solo lo que consta:
- * en los propios, la oferta gratuita y la instancia en línea; en los
- * curados, el modelo de acceso que registra el catálogo y la modalidad.
+ * en los propios, la primera unidad gratis, el curso completo de pago y la
+ * instancia en línea; en los curados, el modelo de acceso del catálogo y la
+ * modalidad.
  */
 export function datosDeCurso(ficha, { nombre, canonical, imagen, horas }) {
   const propio = ficha.dondeSeEstudia === 'edvanta';
@@ -276,6 +325,13 @@ export function datosDeCurso(ficha, { nombre, canonical, imagen, horas }) {
     inLanguage: ficha.idioma === 'Inglés' ? 'en' : ficha.idioma === 'Portugués' ? 'pt' : 'es',
     ...(imagen ? { image: imagen } : {}),
     provider: { '@type': 'Organization', name: ficha.proveedor.nombre, ...(propio ? { sameAs: 'https://edvanta.co' } : {}) },
+    ...(propio ? {
+      author: ficha.autoria
+        ? { '@type': 'Person', name: ficha.autoria }
+        : { '@type': 'Organization', name: 'Edvanta' },
+    } : {}),
+    ...(ficha.publicadoEl ? { datePublished: ficha.publicadoEl } : {}),
+    ...(ficha.actualizadoEl ? { dateModified: ficha.actualizadoEl } : {}),
     ...(ficha.nivel ? { educationalLevel: ficha.nivel } : {}),
     ...(ficha.queAprenderas?.length ? { teaches: ficha.queAprenderas.slice(0, 12) } : {}),
     ...(propio && (palabraClaveDe(ficha) || busquedasDeCompra(ficha.url).length)
@@ -295,17 +351,19 @@ export function datosDeCurso(ficha, { nombre, canonical, imagen, horas }) {
   };
   if (propio) {
     const h = Number(horas);
-    // El contenido es gratis; si el certificado se paga, el curso es
-    // «parcialmente gratis» y así se declara.
+    // La primera unidad es gratis; el curso completo se paga. «Partially
+    // Free» describe esa mezcla y «isAccessibleForFree: false» evita
+    // prometer el curso entero como gratuito.
     const precioCertificado = Number(ficha.certificado?.precio) || 0;
-    datos.isAccessibleForFree = true;
+    datos.isAccessibleForFree = false;
     // El precio declarado es el que cobra Mercado Pago en Colombia, el
     // mismo que muestra la ficha (lib/precio-certificado.js).
     datos.offers = precioCertificado > 0
       ? {
         '@type': 'Offer',
         category: 'Partially Free',
-        name: 'Certificado de aprobación de Edvanta',
+        name: 'Curso completo con certificado',
+        description: 'Primera unidad gratis; el curso completo, con certificado, se paga una vez.',
         price: precioCertificado,
         priceCurrency: 'COP',
         availability: 'https://schema.org/InStock',

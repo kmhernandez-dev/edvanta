@@ -18,7 +18,7 @@
  *     solo en los propios sin precio (Ley 1480: la publicidad obliga).
  * ============================================================
  */
-import { palabraClaveDe } from './seo-cursos-propios.js';
+import { META_DE_PROPIOS, palabraClaveDe } from './seo-cursos-propios.js';
 
 export const MAX_TITULO = 60;
 export const MAX_DESCRIPCION = 155;
@@ -120,6 +120,9 @@ const NOMBRES_CORTOS_DE_PROPIOS = {
  * puntos: «Curso para Hablar Frente a la Cámara: Oratoria Digital…».
  */
 export function tituloDeCurso(ficha, nombre) {
+  // Las fichas prioritarias llevan un título revisado a mano.
+  const manual = META_DE_PROPIOS[ficha?.url];
+  if (manual?.titulo) return manual.titulo;
   // La guía editorial de un curado puede traer su título de búsqueda en
   // español («Curso de farmacovigilancia en inglés: …»), escrito a mano.
   const elegido = limpio(ficha?.guia?.tituloSeo);
@@ -160,6 +163,9 @@ const primeraFrase = (t) => {
 /** Descripción del curso con lo que la ficha sabe y una promesa verdadera. */
 export function descripcionDeCurso(ficha, nombre) {
   const n = limpio(nombre || ficha?.titulo);
+  // Las fichas prioritarias llevan una descripción revisada a mano.
+  const manual = META_DE_PROPIOS[ficha?.url];
+  if (manual?.descripcion) return manual.descripcion;
   if (esPropio(ficha)) {
     const precio = Number(ficha.certificado?.precio) || 0;
     const ritmo = ficha.modalidad === 'A tu ritmo' ? ', a tu ritmo' : '';

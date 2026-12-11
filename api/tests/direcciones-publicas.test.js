@@ -211,8 +211,11 @@ describe('slugs de curso · base de datos y rutas', () => {
       // Un «$1» del texto no se lee como patrón de reemplazo.
       expect(html).toContain('Precio de referencia $150.000 y $1 de prueba.');
       expect(html).not.toMatch(/content="Curso para elegir tratamientos\. Precio de referencia <meta/);
-      // Datos estructurados del curso: gratis el contenido, certificado de pago.
+      // Datos estructurados: primera unidad gratis y curso completo de pago.
       expect(html).toContain('"category":"Partially Free"');
+      expect(html).toContain('"isAccessibleForFree":false');
+      expect(cuerpo).toContain('<h2>Precio y acceso</h2>');
+      expect(cuerpo).not.toMatch(/todo el contenido del curso, sin certificado/i);
       expect(html).toContain('"courseMode":"Online"');
       expect(html).toContain('"courseWorkload":"PT750M"');
       expect(html).toContain('"syllabusSections":[{"@type":"Syllabus","name":"Unidad 1. Bases de la diabetes"}');

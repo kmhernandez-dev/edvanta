@@ -12,7 +12,7 @@ import {
   descripcionConCierre, descripcionDeCurso, limpiarDescripcion, metaDeCarrera, metaDeCompetencia, metaDeRuta,
   recortarDescripcion, tituloConMarca, tituloDeCurso, tituloQueCabe,
 } from '../lib/meta-seo.js';
-import { PALABRA_CLAVE_DE_PROPIOS } from '../lib/seo-cursos-propios.js';
+import { META_DE_PROPIOS, PALABRA_CLAVE_DE_PROPIOS } from '../lib/seo-cursos-propios.js';
 
 const propio = (extra = {}) => ({
   dondeSeEstudia: 'edvanta',
@@ -126,6 +126,16 @@ describe('cursos', () => {
       const t = tituloDeCurso(propio({ url }), 'Curso de un nombre cualquiera bastante largo para la prueba');
       expect(t.length, url).toBeLessThanOrEqual(60);
       expect(t.toLowerCase(), url).toContain(PALABRA_CLAVE_DE_PROPIOS[url].toLowerCase());
+    }
+  });
+
+  it('las tres fichas prioritarias de calidad usan el título y la descripción revisados', () => {
+    for (const [url, meta] of Object.entries(META_DE_PROPIOS)) {
+      const f = propio({ url });
+      expect(tituloDeCurso(f, 'Curso de un nombre largo para la prueba')).toBe(meta.titulo);
+      expect(descripcionDeCurso(f, 'Curso de un nombre largo para la prueba')).toBe(meta.descripcion);
+      expect(meta.titulo.length, url).toBeLessThanOrEqual(60);
+      expect(meta.descripcion.length, url).toBeLessThanOrEqual(155);
     }
   });
 

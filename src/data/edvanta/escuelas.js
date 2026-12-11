@@ -76,6 +76,7 @@ export const ESCUELAS = [
         id: 'talento',
         titulo: 'Áreas de la escuela',
         publico: 'profesionales',
+        texto: 'Para químicos farmacéuticos, regentes, auxiliares y profesionales de producción, aseguramiento y control de calidad que necesitan aplicar BPM, documentación, riesgos y validación en una operación farmacéutica colombiana.',
         areas: [
           { nombre: 'Sistemas de gestión de calidad', estado: 'disponible', nota: 'Aseguramiento, gestión y auditoría de calidad.' },
           { nombre: 'Buenas prácticas de manufactura', estado: 'disponible', nota: 'BPM, BPL y BPE.' },

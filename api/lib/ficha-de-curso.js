@@ -22,6 +22,7 @@
 import { EMISOR, horasDe } from './aula/certificados.js';
 import { guiaDeCursoCurado } from './guias-de-cursos-curados.js';
 import { precioDelCertificado } from './precio-certificado.js';
+import { resultadosDeCurso } from './resultados-de-cursos.js';
 
 /** Dónde se estudia de verdad el curso. */
 export const EN_EDVANTA = 'edvanta';
@@ -148,6 +149,7 @@ export async function valoracionesPublicas(db, entidad, id) {
 /** Un curso propio (aula_courses + su snapshot publicado) → ficha. */
 export function fichaDeCursoPropio(curso, temario) {
   const clases = temario.reduce((n, u) => n + u.lessons.length, 0);
+  const resultados = Array.isArray(curso.learning_outcomes) ? curso.learning_outcomes.filter(Boolean) : [];
   return {
     id: `edvanta-${curso.id}`,
     variante: 'edvanta',
@@ -161,10 +163,10 @@ export function fichaDeCursoPropio(curso, temario) {
     objetivo: texto(curso.objective),
     publico: texto(curso.audience),
     requisitos: texto(curso.prerequisites),
-    // El archivo de curaduría no traía lista de resultados; traía un
-    // objetivo general. Repetir el objetivo aquí sería decir dos veces
-    // lo mismo con otro título.
-    queAprenderas: Array.isArray(curso.learning_outcomes) ? curso.learning_outcomes.filter(Boolean) : [],
+    // Si el aula no trae resultados, se usan los derivados del temario
+    // para las fichas prioritarias (resultados-de-cursos.js). No se
+    // repite el objetivo general con otro título.
+    queAprenderas: resultados.length ? resultados : resultadosDeCurso(curso.public_slug),
     categoria: texto(curso.category),
     area: texto(curso.area),
     nivel: NIVELES[curso.level] || null,
@@ -175,6 +177,8 @@ export function fichaDeCursoPropio(curso, temario) {
     clases: clases || null,
     portada: texto(curso.cover_file_id ? `/api/cursos-edvanta/${curso.id}/portada` : curso.cover_url),
     autoria: texto(curso.author_name),
+    publicadoEl: curso.published_at ? new Date(curso.published_at).toISOString() : null,
+    actualizadoEl: curso.updated_at ? new Date(curso.updated_at).toISOString() : null,
     temario,
     certificado: certificado({ propio: true, curso }),
     capacidades: capacidades({ propio: true, temario, curso }),

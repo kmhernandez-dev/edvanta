@@ -1,6 +1,6 @@
 # Auditoría del catálogo del Aula Edvanta
 
-Generada por `scripts/auditar-catalogo-aula.mjs` sobre 177 migraciones.
+Generada por `scripts/auditar-catalogo-aula.mjs` sobre 178 migraciones.
 
 ## Totales
 

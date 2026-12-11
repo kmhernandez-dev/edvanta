@@ -158,3 +158,17 @@ describe('nada se rellena con ceros', () => {
     expect(f.autoria).toBeNull();
   });
 });
+
+describe('resultados de las fichas prioritarias', () => {
+  it('las tres fichas de calidad tienen cuatro resultados derivados del temario', () => {
+    for (const slug of [
+      'curso-de-buenas-practicas-de-manufactura-bpm',
+      'curso-de-aseguramiento-de-la-calidad-farmaceutica',
+      'curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica',
+    ]) {
+      const f = fichaDeCursoPropio({ ...cursoPropio, public_slug: slug }, temario);
+      expect(f.queAprenderas, slug).toHaveLength(4);
+      expect(f.queAprenderas.every((x) => typeof x === 'string' && x.length > 30), slug).toBe(true);
+    }
+  });
+});
