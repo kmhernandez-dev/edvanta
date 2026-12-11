@@ -496,7 +496,9 @@ export const GUIAS_LOTE_6 = {
     ],
   },
   'manipulacion-de-alimentos-22143': {
-    tituloSeo: 'Curso de manipulación de alimentos online',
+    // Con el proveedor: sin él se confundía con el curso propio de la misma
+    // búsqueda y Google la tomaba como duplicada (Search Console, 11-dic-2026).
+    tituloSeo: 'Curso de manipulación de alimentos en Edutin Academy',
     meta: 'Curso de manipulación de alimentos en español de Edutin Academy, con la guía de Edvanta sobre higiene y prevención de intoxicaciones.',
     porQue: 'Las enfermedades transmitidas por alimentos se previenen con prácticas sencillas pero constantes: higiene personal, temperaturas seguras, separación de alimentos crudos y cocidos, y limpieza. Quien prepara o vende alimentos necesita dominarlas, y en muchos casos demostrar su formación.',
     aplicaciones: [
