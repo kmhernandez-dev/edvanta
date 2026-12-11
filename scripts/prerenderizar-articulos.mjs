@@ -100,6 +100,9 @@ function markdownAHtml(md) {
     h2: ({ children }) => React.createElement('h2', { id: id(textoDe(children)) }, children),
     h3: ({ children }) => React.createElement('h3', { id: slugify(textoDe(children)) }, children),
     table: ({ children }) => React.createElement('div', { className: 'ed-table' }, React.createElement('table', null, children)),
+    // Las del cuerpo, diferidas: la imagen principal (LCP) se descarga sola
+    // primero (Core Web Vitals, Search Console 11-dic-2026).
+    img: ({ src, alt }) => React.createElement('img', { src, alt: alt || '', loading: 'lazy', decoding: 'async' }),
     // Los mismos atributos que pone la página: los de afiliado, patrocinados.
     a: ({ href = '', children }) => (href.startsWith('/') || href.startsWith('#')
       ? React.createElement('a', { href }, children)

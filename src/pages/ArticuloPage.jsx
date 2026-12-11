@@ -126,6 +126,9 @@ function crearComponentes(imagenes = []) {
     },
     h3: ({ children }) => <h3 id={slugify(textoDe(children))}>{children}</h3>,
     table: ({ children }) => <div className="ed-table"><table>{children}</table></div>,
+    // Las imágenes del cuerpo esperan a que se acerque la lectura: no le
+    // quitan ancho de banda a la imagen principal (LCP, Search Console 11-dic).
+    img: ({ src, alt }) => <img src={src} alt={alt || ''} loading="lazy" decoding="async" />,
     a: ({ href = '', children }) => (href.startsWith('/')
       ? <Link to={href}>{children}</Link>
       : <a href={href} target="_blank" rel={relDeEnlaceExterno(href)}>{children}</a>),
