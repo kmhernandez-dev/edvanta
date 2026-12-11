@@ -37,6 +37,7 @@ import {
   clasePublica, clasesPublicas, cuerpoDeClase, datosDeClase, descripcionDeClase, enlazarTemario, imagenDeClase,
   resumenDeClase, rutaDeClase, rutasDeClasesAbiertas, tituloDeClase,
 } from '../lib/clase-publica.js';
+import { claseIndexable } from '../lib/clases-indexables.js';
 import { REVISION_DE_CLASES } from '../lib/revision-de-clases.js';
 import { EMISOR, verificarCertificado } from '../lib/aula/certificados.js';
 import { cuerpoDeCurso, datosDeCurso, faqDeCurso } from '../lib/html-de-ficha.js';
@@ -52,6 +53,13 @@ const esc = (t) => String(t ?? '')
   .replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 
 /** Cambia las etiquetas de la plantilla (index.html) por las de la página. */
+/** El resumen de la clase con la misma decisión de indexar que su HTML. */
+function resumenConRobots(datos, urls, ruta) {
+  const data = resumenDeClase(datos, urls);
+  if (data.seo) data.seo.robots = claseIndexable(ruta) ? 'index,follow' : 'noindex,follow';
+  return data;
+}
+
 export function conMetadatos(html, {
   titulo, descripcion, canonical, imagen, tipo = 'website', jsonLd = [], cuerpo = '', indexar = true,
   datosIniciales = null,
@@ -302,9 +310,10 @@ export function crearRutasPublicas({ db, sitio = '', obtenerPlantilla = async ()
         tipo: 'article',
         jsonLd: datosDeClase(datos, urls),
         cuerpo: cuerpoDeClase(datos),
+        indexar: claseIndexable(ruta),
         // Lo mismo que da /api/clase-publica: la aplicación arranca con esto y
         // no reemplaza la clase por «No pudimos cargar la clase» (11-dic-2026).
-        datosIniciales: { tipo: 'clase', ref: ruta.slice(1), data: resumenDeClase(datos, urls) },
+        datosIniciales: { tipo: 'clase', ref: ruta.slice(1), data: resumenConRobots(datos, urls, ruta) },
       });
       return aplicacion(res, 200, html);
     } catch (e) {
@@ -329,7 +338,7 @@ export function crearRutasPublicas({ db, sitio = '', obtenerPlantilla = async ()
       // El mismo título, descripción y datos estructurados que el HTML del servidor.
       const ruta = rutaDeClase(datos.curso.slug, datos.clase.slug);
       const urls = { canonical: absoluta(ruta), cursoUrl: absoluta(`/${datos.curso.slug}`), inicio: absoluta('/') };
-      return res.json({ ok: true, data: resumenDeClase(datos, urls) });
+      return res.json({ ok: true, data: resumenConRobots(datos, urls, ruta) });
     } catch (e) {
       console.error(JSON.stringify({ level: 'error', msg: 'clase publica', error: e.message }));
       return res.status(500).json({ ok: false, error: 'No pudimos cargar la clase' });
@@ -629,7 +638,9 @@ export function crearRutasPublicas({ db, sitio = '', obtenerPlantilla = async ()
       for (const c of conClases) {
         const fecha = c.fecha && new Date(c.fecha) > revisadas ? c.fecha : revisadas;
         for (const clase of await clasesPublicas(db, c.id, c.snapshot)) {
-          rows.push({ ruta: rutaDeClase(c.slug, clase.slug), fecha });
+          const ruta = rutaDeClase(c.slug, clase.slug);
+          // Solo las clases que se indexan (api/lib/clases-indexables.js).
+          if (claseIndexable(ruta)) rows.push({ ruta, fecha });
         }
       }
       const dia = (f) => (f ? new Date(f).toISOString().slice(0, 10) : null);

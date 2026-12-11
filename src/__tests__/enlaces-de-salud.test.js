@@ -103,7 +103,7 @@ describe('enlaces de salud', () => {
   it('una clase sabe qué páginas la enlazan y las escribe de vuelta', () => {
     const lecturas = lecturasDeClase(METFORMINA_DM);
     expect(lecturas.vademecum[0]).toEqual({ nombre: 'Metformina', ruta: '/vademecum/metformina' });
-    expect(lecturas.articulos).toContainEqual({ titulo: 'Metformina para qué sirve: usos, efectos y cuidados', ruta: '/articulos/metformina-para-que-sirve', paciente: true });
+    expect(lecturas.articulos).toContainEqual({ titulo: 'Metformina: para qué sirve y cómo se toma (500 y 850 mg)', ruta: '/articulos/metformina-para-que-sirve', paciente: true });
     // Cada página que enlaza a la clase aparece en sus lecturas.
     for (const [pagina, clases] of todasLasParejas()) {
       for (const ruta of clases) {

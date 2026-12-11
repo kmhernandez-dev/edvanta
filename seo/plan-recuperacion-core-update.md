@@ -86,3 +86,10 @@ Para cada una, a mano y con revisión de Karla: responder la búsqueda en el pri
 ## Avance
 
 - 30-nov · Fase 0 aplicada con el sí de Karla (3580e11): los 2.500 artículos del 26-nov quedan `noindex,follow` y fuera del sitemap (`esLoteMasivo()` en `src/lib/seo/indexabilidad.js`); el sitemap de artículos pasa de ~3.150 a 653 URL. Las clases ya no repiten las 4 preguntas del curso en su FAQPage (se siguen viendo en la página). Verificado en producción. Congelamiento de lotes avisado a la sesión principal.
+- 6-dic · Semrush, captura de Karla (visión general del dominio, base Colombia). Es una estimación por posiciones, no clics reales; se contrasta con Search Console.
+  - 401 keywords posicionadas (+12 %). Tráfico estimado 554 (−60 % frente al periodo anterior, que incluye los días del core update en que Google probó el sitio más arriba). Tráfico de marca: 0.
+  - El 71 % del tráfico estimado depende de una sola búsqueda: «diclofenaco sódico», posición 1 (4.400 búsquedas/mes).
+  - En primera y segunda página: «presión alta síntomas» 8 (4.400; el 29-nov su página estaba en 45), «enalapril para qué sirve» 9 (2.900; no estaba en el CSV del 29-nov), «vancomicina» 15 (6.600), «vitamina E» 30 (27.100).
+  - Entran nuevas entre 59 y 91: «componentes de metformina», «omeprazol presentación», «buscapina para la fiebre», «cómo se baja la presión alta», «giardameb secnidazol para qué sirve».
+  - Lectura: las páginas reforzadas y revisadas suben; el tráfico sigue concentrado y frágil. No cambia el plan: reforzar a mano lo que ya está cerca de la primera página y no publicar en serie.
+  - Propuesta de lote 2 (pendiente del sí de Karla y del CSV completo de Semrush): `/articulos/presion-alta-sintomas-y-como-bajarla`, `/articulos/enalapril-para-que-sirve`, la página de vancomicina (probablemente `/medicamentos/vancomicina`; confirmar la URL con el CSV), más lo pendiente del lote 1 (diclofenaco, cefalexina, amoxicilina).

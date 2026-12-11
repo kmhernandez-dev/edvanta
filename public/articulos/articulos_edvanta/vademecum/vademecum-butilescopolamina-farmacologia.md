@@ -2,15 +2,15 @@
 
 La monografía de Butilescopolamina (hioscina) permite estudiar tres preguntas en orden: qué es, cómo actúa y cómo se mueve por el organismo. Este artículo reúne las secciones de farmacoquímica, farmacodinamia y farmacocinética, con las cifras de dosis omitidas y la referencia a la monografía revisada.
 
-**Clase:** Antiespasmódico antimuscarínico · **Código ATC:** A03BB01 · **Grupo:** Medicamentos para el aparato digestivo. Acción espasmolítica sobre el músculo liso digestivo, biliar y genitourinario por bloqueo ganglionar visceral y actividad antimuscarínica.
+**Clase:** Antiespasmódico antimuscarínico · **Código ATC:** A03BB01 · **Grupo:** Medicamentos para el aparato digestivo. Acción espasmolítica sobre el músculo liso digestivo; puede tener efectos anticolinérgicos periféricos por bloqueo ganglionar visceral y actividad antimuscarínica.
 
 > **Monografía revisada:** [Butilescopolamina (hioscina)](/vademecum/butilescopolamina). Contenido clínico revisado por Karla Hernández, Química Farmacéutica. Este artículo es una guía de estudio y no reproduce posologías ni reemplaza la consulta.
 
 ## Resumen de la monografía
 
-La butilescopolamina, también llamada butilbromuro de hioscina, es un antiespasmódico que relaja el músculo liso del tubo digestivo, las vías biliares y las vías genitourinarias. Por vía oral se absorbe muy poco, lo que limita sus efectos sistémicos, pero conserva el perfil anticolinérgico: está contraindicada en glaucoma de ángulo estrecho no tratado, hiperplasia prostática con retención urinaria, taquicardia y obstrucción intestinal. En Colombia también se combina con dipirona. La atención farmacéutica se centra en distinguir un cólico simple de un abdomen agudo.
+La butilescopolamina, también llamada butilbromuro de hioscina, es un antiespasmódico que relaja el músculo liso del tubo digestivo. Por vía oral se absorbe muy poco, lo que limita sus efectos sistémicos, pero conserva el perfil anticolinérgico: está contraindicada en glaucoma de ángulo estrecho no tratado, hiperplasia prostática con retención urinaria, taquicardia y obstrucción intestinal. En Colombia se comercializa sola y combinada con paracetamol, ibuprofeno o dipirona. La atención farmacéutica se centra en distinguir un cólico simple de un abdomen agudo.
 
-**Mecanismo descrito en la monografía:** Acción espasmolítica sobre el músculo liso digestivo, biliar y genitourinario por bloqueo ganglionar visceral y actividad antimuscarínica.
+**Mecanismo descrito en la monografía:** Acción espasmolítica sobre el músculo liso digestivo; puede tener efectos anticolinérgicos periféricos por bloqueo ganglionar visceral y actividad antimuscarínica.
 
 | Marcas | Vías |
 | --- | --- |
@@ -40,7 +40,7 @@ Dentro de Medicamentos para el aparato digestivo, Butilescopolamina (hioscina) s
 
 Su alta polaridad explica la absorción oral muy baja: cerca del 8 % se absorbe y la biodisponibilidad absoluta es menor del 1 % [1].
 
-Ejerce una acción espasmolítica sobre el músculo liso gastrointestinal, biliar y genitourinario mediante bloqueo ganglionar visceral y actividad antimuscarínica [1].
+Ejerce una acción espasmolítica sobre el músculo liso del tracto gastrointestinal; la acción anticolinérgica periférica resulta del bloqueo ganglionar visceral y de la actividad antimuscarínica [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 

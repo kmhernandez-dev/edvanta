@@ -32,6 +32,31 @@ import { PRECIO_CURSO_TEXTO, medirCta, rutaPrimeraUnidad } from '../components/c
  * Lo que enlaza a esta clase (api/lib/enlaces-de-salud.js): la monografía
  * del vademécum y la lectura para explicarle al paciente.
  */
+/**
+ * La parte en texto de la clase: «En esta clase», «La clase en texto»,
+ * ejemplo aplicado, puntos clave y referencias (el mismo formato en todos
+ * los cursos). El HTML llega saneado desde la API (apoyoDeClase).
+ */
+function ClaseEnTexto({ apoyo }) {
+  if (!apoyo?.length) return null;
+  return (
+    <section className="cp-texto" id="clase-en-texto" aria-label="La clase en texto">
+      {apoyo.map((p, i) => {
+        if (p.tipo === 'encabezado') return <h2 key={i} className="cp-texto__titulo">{p.titulo}</h2>;
+        if (p.tipo === 'destacado') {
+          return (
+            <div key={i} className="cp-texto__destacado">
+              {p.titulo && <h2>{p.titulo}</h2>}
+              <div className="cp-texto__html" dangerouslySetInnerHTML={{ __html: p.html }} />
+            </div>
+          );
+        }
+        return <div key={i} className="cp-texto__html" dangerouslySetInnerHTML={{ __html: p.html }} />;
+      })}
+    </section>
+  );
+}
+
 function Lecturas({ lecturas }) {
   const vademecum = lecturas?.vademecum || [];
   const articulos = lecturas?.articulos || [];
@@ -73,7 +98,7 @@ function Revision({ revision = REVISION_DE_CLASES }) {
     <p className="cp-revision">
       <BadgeCheck size={17} aria-hidden="true" />
       <span>Verificada por <Link to={revision.perfil}>{revision.nombre}</Link>, {revision.profesion.toLowerCase()}</span>
-      <span className="cp-revision__fecha">· Última revisión: <time dateTime={revision.fecha}>{fechaLarga(revision.fecha)}</time></span>
+      <span className="cp-revision__fecha">· Revisada el <time dateTime={revision.fecha}>{fechaLarga(revision.fecha)}</time></span>
     </p>
   );
 }
@@ -200,6 +225,7 @@ export default function ClasePublica() {
       keywords: exp.keywords,
       jsonLdId: `clase-${d.clase.id}`,
       jsonLd: d.seo.jsonLd,
+      robots: d.seo.robots || 'index,follow',
     } : {
       title: titulo.length <= 60 ? titulo : `${d.clase.titulo} | Edvanta`,
       description: descripcion(exp),
@@ -270,7 +296,7 @@ export default function ClasePublica() {
                 <p className="cp-eyebrow"><BookOpenCheck size={15} aria-hidden="true" /> Clase abierta · {d.clase.unidad}</p>
                 <h1 className="cp-titulo">{d.clase.titulo}</h1>
                 <p className="cp-sub">Clase {d.numero} de {d.total} clases abiertas del <Link to={`/${d.curso.slug}`}>{d.curso.nombre}</Link>.</p>
-                <Revision revision={d.revision || REVISION_DE_CLASES} />
+                {(d.revision === undefined ? REVISION_DE_CLASES : d.revision) && <Revision revision={d.revision || REVISION_DE_CLASES} />}
                 <div className="cp-acciones">
                   {conCertificado ? (
                     <>
@@ -303,6 +329,7 @@ export default function ClasePublica() {
               <article className="cp-clase">
                 {(d.clase.videos || []).map((v) => <VideoDeClase key={v.videoId} video={v} />)}
                 <ExperienciaDeClase key={d.clase.id} data={d.clase.experiencia} idBase={`clase-${d.clase.id}`} />
+                <ClaseEnTexto apoyo={d.clase.apoyo} />
 
                 <nav className="cp-pasos" aria-label="Otras clases">
                   {d.anterior ? (

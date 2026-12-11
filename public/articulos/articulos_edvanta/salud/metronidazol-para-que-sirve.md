@@ -11,8 +11,6 @@ El metronidazol es un antibiótico y antiparasitario que actúa contra bacterias
 
 El metronidazol es un nitroimidazol activo contra bacterias anaerobias y protozoos (tricomonas, amebas, giardias). Se absorbe por completo por vía oral, se distribuye ampliamente y su principal metabolito conserva parte de la actividad. Sus problemas de práctica más frecuentes son la interacción con el alcohol, la warfarina y el litio.
 
-Pertenece al grupo farmacológico de Nitroimidazol (antibacteriano y antiprotozoario).
-
 ## ¿Para qué sirve el metronidazol?
 
 Según su ficha técnica, el metronidazol se usa en adultos y niños para:
@@ -26,6 +24,8 @@ Según su ficha técnica, el metronidazol se usa en adultos y niños para:
 - Infección por *Helicobacter pylori* asociada a úlcera péptica, siempre junto con otros medicamentos.
 
 ## Cómo funciona
+
+El metronidazol entra al microorganismo y, en ausencia de oxígeno, se transforma en radicales que dañan su ADN y lo destruyen. Por eso funciona contra bacterias anaerobias y protozoos, pero no contra bacterias que necesitan oxígeno.
 
 El metronidazol no es activo en sí mismo. En condiciones anaerobias, la piruvato-ferredoxina oxidorreductasa lo reduce a radicales nitrosos que forman aductos con las bases del ADN, rompen la cadena y causan la muerte celular.
 
@@ -116,10 +116,6 @@ Está contraindicado en el primer trimestre. En el segundo y el tercero solo se 
 
 Contraindicado en el primer trimestre; en el segundo y el tercero, solo si el beneficio supera el riesgo. Pasa a la leche en concentraciones similares a las plasmáticas: no se usa durante la lactancia o se interrumpe la lactancia.
 
-## Cómo actúa
-
-El metronidazol entra al microorganismo y, en ausencia de oxígeno, se transforma en radicales que dañan su ADN y lo destruyen. Por eso funciona contra bacterias anaerobias y protozoos, pero no contra bacterias que necesitan oxígeno.
-
 ## El alcohol: la advertencia que más importa
 
 La ficha técnica pide no tomar alcohol durante el tratamiento y **durante al menos 48 horas después de terminarlo**, por el riesgo de una reacción tipo disulfiram: mareo, vómito y malestar. Revisa también los jarabes, enjuagues y otros productos que contengan alcohol.
@@ -128,21 +124,13 @@ La ficha técnica pide no tomar alcohol durante el tratamiento y **durante al me
 
 El Código Único de Medicamentos del INVIMA registra 71 registros sanitarios vigentes con metronidazol, en suspensión oral, óvulos, cápsulas, tabletas, crema vaginal y solución inyectable. Compra solo productos con registro sanitario y con fórmula médica.
 
-## Evidencia y situación en Colombia
+## Qué dice la evidencia
 
 El efecto del metronidazol depende de la concentración (Cmáx/CMI), y la ficha técnica incluye pautas de dosis única de 2 g en la tricomoniasis y la vaginosis bacteriana. Su espectro se limita a anaerobios y protozoos; en una infección mixta debe combinarse con un antibiótico activo contra aerobios.
 
 La gonorrea puede persistir aunque se haya eliminado la tricomona, por lo que no sustituye el estudio de otras infecciones de transmisión sexual.
 
-Colombia: 71 registros sanitarios vigentes en suspensión oral, óvulos, cápsulas, tabletas, crema vaginal y solución inyectable. En Estados Unidos se comercializa como Flagyl.
-
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
+En Estados Unidos se comercializa como Flagyl.
 
 ## Cuándo consultar
 
@@ -172,22 +160,9 @@ No es el antibiótico habitual para la cistitis. Lee sobre la [infección urinar
 
 En la tricomoniasis sí: la ficha técnica indica tratar a las parejas sexuales al mismo tiempo. En la vaginosis bacteriana, sigue la indicación de tu médico.
 
-### ¿Cuánto tarda en hacer efecto Metronidazol?
-
-Unos 10 µg/ml una hora después de 500 mg  Su efecto se mantiene mientras el medicamento permanece en el cuerpo; la semivida es de 8 a 10 horas. La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Metronidazol en el embarazo?
-
-Contraindicado en el primer trimestre; en el segundo y el tercero, solo si el beneficio supera el riesgo. Pasa a la leche en concentraciones similares a las plasmáticas: no se usa durante la lactancia o se interrumpe la lactancia.
-
-### ¿Qué efectos secundarios de Metronidazol son graves?
-
-- Frecuentes: sobreinfección por cándida; ardor uretral, disuria. - De frecuencia no conocida: disgeusia, glositis, estomatitis, náuseas, vómito, dolor abdominal y diarrea. - Raras o muy raras: colitis seudomembranosa, anafilaxia, agranulocitosis, encefalopatía, hepatitis y pancreatitis.
-
 ## Artículos relacionados
 
 - [Monografía de Metronidazol en el vademécum](/vademecum/metronidazol)
-- [Metronidazol para qué sirve (para pacientes)](/articulos/metronidazol-para-que-sirve)
 
 ## Fuentes
 

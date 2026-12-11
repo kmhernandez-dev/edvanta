@@ -149,10 +149,10 @@ export default function BloqueComunidad({ comunidad, articuloSlug = '', origen =
                 <ArrowRight aria-hidden="true" />
               </Link>
               <a
-                href={comunidad.whatsapp}
+                href={comunidad.entrar}
                 target="_blank"
-                rel="noopener noreferrer"
-                onClick={() => medir('community_join_clicked', { destino: 'whatsapp', quien: quien || 'sin-elegir' })}
+                rel="nofollow noopener noreferrer"
+                onClick={() => medir('community_join_clicked', { destino: comunidad.entraAlGrupo ? 'grupo' : 'whatsapp', quien: quien || 'sin-elegir' })}
                 className="ed-btn ed-btn--whatsapp"
               >
                 <MessageCircle aria-hidden="true" />

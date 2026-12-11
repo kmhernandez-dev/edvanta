@@ -160,13 +160,13 @@ export default function ComunidadesIndex() {
                     <ArrowRight className="h-4 w-4" aria-hidden="true" />
                   </Link>
                   <a
-                    href={c.whatsapp}
+                    href={c.entrar}
                     target="_blank"
-                    rel="noopener noreferrer"
+                    rel="nofollow noopener noreferrer"
                     className="inline-flex items-center gap-1.5 text-sm font-semibold text-edvanta-tealdark hover:underline"
                   >
                     <MessageCircle className="h-4 w-4" aria-hidden="true" />
-                    WhatsApp
+                    {c.entraAlGrupo ? 'Entrar al grupo' : 'WhatsApp'}
                   </a>
                 </div>
               </article>
@@ -179,8 +179,8 @@ export default function ComunidadesIndex() {
             <h2 className="font-display text-2xl font-extrabold text-edvanta-deep sm:text-3xl">Cómo funciona</h2>
             <div className="mt-6 grid gap-4 sm:grid-cols-3">
               {[
-                ['1. Escribes por WhatsApp', 'Cuéntanos qué comunidad te interesa. Te respondemos con las reglas y el paso siguiente.'],
-                ['2. Entras al grupo', 'Cada grupo de apoyo se organiza por enfermedad. No hay ventas dentro del grupo.'],
+                ['1. Eliges tu grupo', 'Busca tu enfermedad en la lista. Puedes inscribirte con la encuesta de un minuto o entrar de una vez.'],
+                ['2. Entras al grupo de WhatsApp', '«Entrar al grupo» te lleva directo al grupo de esa enfermedad. Lee las reglas al llegar; dentro del grupo no se vende nada.'],
                 ['3. Sigues con contenido', 'Artículos revisados, herramientas interactivas y cursos con certificado cuando quieras profundizar.'],
               ].map(([t, d]) => (
                 <div key={t} className="rounded-2xl border border-edvanta-border bg-white p-5">

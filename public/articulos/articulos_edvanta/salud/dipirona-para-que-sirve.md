@@ -11,8 +11,6 @@ La dipirona, también llamada metamizol, es un analgésico y antipirético que s
 
 La dipirona, también llamada metamizol, es una pirazolona analgésica, antipirética y espasmolítica. Se usa a corto plazo en el dolor agudo moderado o intenso (posoperatorio, postraumático, cólico o tumoral) y en la fiebre alta que no responde a otras medidas. Su riesgo más grave es la agranulocitosis, idiosincrática e independiente de la dosis, que puede ser mortal; también puede causar hipotensión y daño hepático. La atención farmacéutica se centra en educar sobre los síntomas de alarma, limitar la duración y revisar contraindicaciones.
 
-Pertenece al grupo farmacológico de Pirazolona analgésica no opioide.
-
 ## ¿Para qué sirve la dipirona (metamizol)?
 
 Según la ficha técnica de referencia, el metamizol está indicado para:
@@ -117,7 +115,7 @@ Si alguna vez tuviste agranulocitosis con metamizol, no debes volver a tomarlo.
 
 ## Hioscina con dipirona
 
-En Colombia hay productos que combinan la dipirona con butilescopolamina, también llamada hioscina, como la Buscapina Compositum. La hioscina relaja el músculo del intestino y la dipirona calma el dolor, por eso la combinación se usa en cólicos. Suma los riesgos de ambos: la agranulocitosis y la presión baja de la dipirona, y la boca seca, las palpitaciones, la dificultad para orinar y el estreñimiento de la hioscina. No es intercambiable con la [Buscapina](/articulos/buscapina-para-que-sirve) sola, y no se toma junto con otra dipirona.
+En Colombia hay productos que combinan la dipirona con butilescopolamina, también llamada hioscina: en el Código Único de Medicamentos del INVIMA, consultado el 2 de diciembre de 2026, figuran cinco registros vigentes, cuatro inyectables y uno en grageas. **La Buscapina Compositum NF no es uno de ellos: lleva hioscina con paracetamol.** La hioscina relaja el músculo del intestino y la dipirona calma el dolor, por eso la combinación se usa en cólicos. Suma los riesgos de ambos: la agranulocitosis y la presión baja de la dipirona, y la boca seca, las palpitaciones, la dificultad para orinar y el estreñimiento de la hioscina. No es intercambiable con la [Buscapina](/articulos/buscapina-para-que-sirve) sola, y no se toma junto con otra dipirona.
 
 ## Otras combinaciones con dipirona
 
@@ -127,22 +125,13 @@ Además de la combinación con hioscina, en Colombia hay productos que combinan 
 
 El Código Único de Medicamentos del INVIMA registra 29 registros sanitarios vigentes con dipirona o metamizol, la mayoría en solución inyectable y el resto en tabletas.
 
-## Evidencia y situación en Colombia
+## Qué dice la evidencia
 
 La ficha técnica respalda su uso a corto plazo en el dolor agudo moderado o intenso y en la fiebre refractaria, con un efecto espasmolítico que lo distingue de los AINE.
 
 La seguridad es el eje de la decisión: la agranulocitosis no depende de la dosis, por lo que no existe una dosis «segura» que la evite. La vigilancia de los síntomas de alarma es la medida que protege al paciente.
 
-- Colombia: el CUM del INVIMA registra 29 registros sanitarios vigentes con dipirona o metamizol (código ATC N02BB02), en sales sódicas y magnésicas; la mayoría son soluciones inyectables y el resto tabletas. Consulta del 16-nov-2026.
 - España: autorizado como Nolotil y genéricos, con advertencias reforzadas sobre agranulocitosis en la ficha técnica y el prospecto.
-
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
 
 ## Cuándo consultar
 
@@ -176,18 +165,9 @@ Pocos días y solo con indicación médica. Mientras la tomes, vigila la fiebre,
 
 Solo si el médico la indica y calcula la dosis por el peso. Las presentaciones para adultos, como las cápsulas de 575 mg, no se recomiendan en menores de 15 años.
 
-### ¿Se puede usar Dipirona (metamizol) en el embarazo?
-
-- Primer y segundo trimestre: en general no se recomienda; solo dosis únicas cuando no hay otra opción. - Tercer trimestre: contraindicado por fetotoxicidad (insuficiencia renal y constricción del ductus arterioso). - Lactancia: sus productos de degradación pasan a la leche en cantidades considerables; evitar el uso repetido y, tras una dosis única, desechar la leche durante 48 horas.
-
-### ¿Qué efectos secundarios de Dipirona (metamizol) son graves?
-
-La reacción adversa frecuente es la hipotensión. - Graves: agranulocitosis (con casos mortales), trombocitopenia, anemia aplásica y pancitopenia. - Shock anafiláctico, síndrome de Stevens-Johnson, necrólisis epidérmica tóxica y DRESS. - Insuficiencia renal aguda, nefritis intersticial, hemorragia digestiva y lesión hepática inducida por fármacos.
-
 ## Artículos relacionados
 
 - [Monografía de Dipirona (metamizol) en el vademécum](/vademecum/dipirona)
-- [Dipirona: para qué sirve](/articulos/dipirona-para-que-sirve)
 - [Acetaminofén: para qué sirve](/articulos/acetaminofen-para-que-sirve)
 - [Medicamentos para el dolor y la inflamación](/vademecum/medicamentos-para-el-dolor-y-la-inflamacion)
 - [Curso gratis: Farmacología del Sistema Nervioso Central](/curso-de-farmacologia-del-sistema-nervioso-central)

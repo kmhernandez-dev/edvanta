@@ -93,7 +93,7 @@ export default function ComunidadDetalle() {
   const entrar = () => trackEvent('community_join_clicked', {
     enfermedad: comunidad.slug,
     origen: 'comunidad_pagina',
-    destino: 'whatsapp',
+    destino: comunidad.entraAlGrupo ? 'grupo' : 'whatsapp',
   });
 
   return (
@@ -127,15 +127,16 @@ export default function ComunidadDetalle() {
                 Inscribirme gratis
                 <ArrowRight aria-hidden="true" />
               </a>
+              {/* Con grupo creado, el botón lleva directo al grupo de WhatsApp de esta comunidad. */}
               <a
-                href={comunidad.whatsapp}
+                href={comunidad.entrar}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="nofollow noopener noreferrer"
                 onClick={entrar}
                 className="ed-btn ed-btn--whatsapp"
               >
                 <MessageCircle aria-hidden="true" />
-                Escribir por WhatsApp
+                {comunidad.entraAlGrupo ? 'Entrar al grupo de WhatsApp' : 'Escribir por WhatsApp'}
               </a>
               {comunidad.grupo && (
                 <a
@@ -274,21 +275,21 @@ export default function ComunidadDetalle() {
                 </p>
                 <ol className="mt-3 space-y-3 text-sm leading-6 text-edvanta-ink/80">
                   <li><span className="font-bold text-edvanta-deep">1.</span> Inscríbete y responde la encuesta: toma un minuto.</li>
-                  <li><span className="font-bold text-edvanta-deep">2.</span> Escribe por WhatsApp para recibir el acceso y las reglas.</li>
+                  <li><span className="font-bold text-edvanta-deep">2.</span> {comunidad.entraAlGrupo ? 'Entra al grupo de WhatsApp con el botón y lee las reglas.' : 'Escribe por WhatsApp para recibir el acceso y las reglas.'}</li>
                   <li><span className="font-bold text-edvanta-deep">3.</span> Participa cuando quieras; no hay obligación de escribir.</li>
                 </ol>
                 <a href="#inscripcion" className="ed-btn ed-btn--primary ed-btn--block mt-4">
                   Inscribirme gratis
                 </a>
                 <a
-                  href={comunidad.whatsapp}
+                  href={comunidad.entrar}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="nofollow noopener noreferrer"
                   onClick={entrar}
-                  className="mt-3 inline-flex w-full items-center justify-center gap-1.5 text-sm font-semibold text-edvanta-tealdark hover:underline"
+                  className="mt-1 inline-flex min-h-11 w-full items-center justify-center gap-1.5 text-sm font-semibold text-edvanta-tealdark hover:underline"
                 >
                   <MessageCircle className="h-4 w-4" aria-hidden="true" />
-                  O escribe a Karla por WhatsApp
+                  {comunidad.entraAlGrupo ? 'O entra de una vez al grupo de WhatsApp' : 'O escribe a Karla por WhatsApp'}
                 </a>
               </div>
 
@@ -340,9 +341,9 @@ export default function ComunidadDetalle() {
               No tienes que contar tu historia para pertenecer. Puedes leer, aprender y participar a tu ritmo.
             </p>
             <a
-              href={comunidad.whatsapp}
+              href={comunidad.entrar}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="nofollow noopener noreferrer"
               onClick={entrar}
               className="mt-6 inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#25D366] px-7 text-sm font-bold text-white transition hover:bg-[#1fb959]"
             >

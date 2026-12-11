@@ -4,13 +4,14 @@ import { AREAS_CAPACITACION } from '../src/data/edvanta/capacitacion.js';
 import { PAQUETES } from '../src/data/edvanta/servicios.js';
 import { enfermedades } from '../src/data/enfermedades.js';
 import { ebooks } from '../src/data/fst.js';
-import { AUTORA_PERFIL } from '../src/data/edvanta/eeat.js';
+import { AUTORA_PERFIL, PAGINAS_EEAT } from '../src/data/edvanta/eeat.js';
+import { legalDocs } from '../src/data/legal.js';
 import { CASOS, META_CASOS, areaDe, siguienteCaso } from '../src/data/casosClinicos/index.js';
 import { htmlDeCaso, jsonLdDeCaso, robotsDeCaso, rutaDeCaso, tituloDeCaso } from '../src/lib/casosClinicos/motor.js';
 import { htmlDelCatalogo, PREGUNTAS_CASOS, robotsDelCatalogo } from '../src/lib/casosClinicos/catalogo.js';
 import { tieneRevisionClinica } from '../src/lib/seo/indexabilidad.js';
 import {
-  contenidoAlianzas, contenidoArea, contenidoAutora, contenidoContacto, contenidoEnfermedad, contenidoEscuela, contenidoEscuelas,
+  contenidoAlianzas, contenidoArea, contenidoAutora, contenidoContacto, contenidoEditorial, contenidoEnfermedad, contenidoEscuela, contenidoEscuelas, contenidoLegal,
   contenidoGuias, contenidoInstituciones, contenidoNoticias, contenidoPaquete, contenidoPrensa, contenidoRecursosEstudiantes,
   contenidoSobreEdvanta,
 } from './lib/contenido-paginas-fijas.mjs';
@@ -95,6 +96,10 @@ const add = (ruta, titulo, descripcion, extra = {}) => {
 
 const cursoAutocuidado = ebooks.find((c) => c.id === 'fst-autocuidado');
 
+/** Las páginas de confianza (src/data/edvanta/eeat.js) con su texto en el HTML. */
+const EEAT = new Map(PAGINAS_EEAT.map((p) => [p.slug, p]));
+const paginaEeat = (slug) => ({ h1: EEAT.get(slug).h1, contenido: contenidoEditorial(EEAT.get(slug)) });
+
 /** HTML de una comunidad, el mismo contenido que muestra la página. */
 const contenidoComunidad = (c) => {
   const porSlug = new Map(ARTICULOS.map((a) => [a.slug, a]));
@@ -111,7 +116,9 @@ ${(DIFICULTADES[c.slug] || []).length ? `<section><h2>Temas que se conversan en 
 <section><h2>Reglas del grupo</h2><ol>${c.reglas.map((t) => `<li>${t}</li>`).join('')}</ol><p>${c.noEs}</p></section>
 ${articulos ? `<section><h2>Artículos para empezar</h2><ul>${articulos}</ul></section>` : ''}
 ${htmlDeArticulos(TITULO_GUIAS_COMUNIDAD, articulosDeComunidad(c.slug, ARTICULOS), TEXTO_GUIAS_COMUNIDAD)}
-<section><h2>Cómo entrar al grupo de apoyo</h2><p>Inscríbete gratis en esta página y responde la encuesta de un minuto; después escribe por WhatsApp a Karla Hernández, química farmacéutica, para recibir el acceso al grupo de apoyo de ${cortoDeComunidad(c)}. <a href="${c.whatsapp}">Abrir WhatsApp</a>.</p>${curso}${guia}${guiaPaciente}</section>
+<section><h2>Cómo entrar al grupo de apoyo</h2><p>${c.grupoWhatsapp
+    ? `Inscríbete gratis en esta página con la encuesta de un minuto, o toca «Entrar al grupo de WhatsApp»: el botón te lleva directo al grupo de apoyo de ${cortoDeComunidad(c)}, que coordina Karla Hernández, química farmacéutica. ¿Dudas antes de entrar? <a href="${c.whatsapp}">Escríbele por WhatsApp</a>.`
+    : `Inscríbete gratis en esta página y responde la encuesta de un minuto; después escribe por WhatsApp a Karla Hernández, química farmacéutica, para recibir el acceso al grupo de apoyo de ${cortoDeComunidad(c)}. <a href="${c.whatsapp}">Abrir WhatsApp</a>.`}</p>${curso}${guia}${guiaPaciente}</section>
 <section><h2>Preguntas sobre el grupo de apoyo</h2>${faq}</section>`;
 };
 
@@ -342,7 +349,7 @@ const legales = [
 ];
 
 for (const [slug, title, description] of legales) {
-  add(`/${slug}`, `${title} | Edvanta`, description, { tipo: 'WebPage', seccion: 'Información legal', enlaces: [['Información legal', '/privacidad'], ['Contacto', '/contacto'], ['Términos', '/terminos']] });
+  add(`/${slug}`, `${title} | Edvanta`, description, { tipo: 'WebPage', seccion: 'Información legal', contenido: contenidoLegal(legalDocs[slug]), enlaces: [['Información legal', '/privacidad'], ['Contacto', '/contacto'], ['Términos', '/terminos']] });
 }
 
 // Las guías y los artículos que la página de cada enfermedad enlaza, solo
@@ -370,17 +377,6 @@ for (const enfermedad of enfermedades) {
   });
 }
 
-for (const slug of ['levotiroxina', 'nutricion-tiroidea']) {
-  const enfermedad = enfermedades.find((e) => e.slug === slug);
-  if (!enfermedad) continue;
-  add(`/${slug}`, tituloDeEnfermedad(enfermedad), enfermedad.seo.description, {
-    tipo: 'MedicalWebPage',
-    seccion: 'Feliz Sin Tiroides',
-    robots: tieneRevisionClinica(enfermedad) ? 'index,follow' : 'noindex,follow',
-    enlaces: [['Feliz Sin Tiroides', '/feliz-sin-tiroides'], ['Contigo', '/contigo/tiroides'], ['Artículos', '/articulos']],
-    contenido: contenidoEnfermedad(enfermedad, extrasDeEnfermedad(enfermedad)),
-  });
-}
 
 add('/buscar', 'Buscar en Edvanta | Edvanta', 'Busca artículos, cursos, herramientas y recursos de Edvanta.', { tipo: 'SearchResultsPage', seccion: 'Edvanta', robots: 'noindex,follow', enlaces: [['Artículos', '/articulos'], ['Cursos', '/cursos'], ['Herramientas', '/herramientas']] });
 
@@ -521,12 +517,14 @@ add('/autores/karla-hernandez', 'Karla Melissa Hernández Salcedo | Autora y rev
 });
 
 add('/politica-editorial', 'Política editorial | Edvanta', 'Cómo seleccionamos, escribimos, revisamos y actualizamos el contenido de Edvanta.', {
+  ...paginaEeat('politica-editorial'),
   tipo: 'WebPage',
   seccion: 'Transparencia',
   enlaces: [['Política de revisión clínica', '/politica-de-revision-clinica'], ['Equipo editorial', '/equipo-editorial'], ['Fuentes', '/fuentes'], ['Metodología', '/metodologia']],
 });
 
 add('/politica-de-revision-clinica', 'Política de revisión clínica | Edvanta', 'Quién revisa el contenido clínico de Edvanta, qué se revisa, cómo y cada cuánto.', {
+  ...paginaEeat('politica-de-revision-clinica'),
   tipo: 'WebPage',
   seccion: 'Transparencia',
   reviewedBy: { '@type': 'Person', name: AUTORA_PERFIL.nombre, url: 'https://edvanta.co/autores/karla-hernandez', sameAs: AUTORA_PERFIL.linkedin },
@@ -534,6 +532,7 @@ add('/politica-de-revision-clinica', 'Política de revisión clínica | Edvanta'
 });
 
 add('/equipo-editorial', 'Equipo editorial | Edvanta', 'Quién dirige, escribe y revisa el contenido de Edvanta.', {
+  ...paginaEeat('equipo-editorial'),
   tipo: 'WebPage',
   seccion: 'Transparencia',
   enlaces: [['Autora y revisora', '/autores/karla-hernandez'], ['Política editorial', '/politica-editorial'], ['Política de revisión clínica', '/politica-de-revision-clinica']],
@@ -568,12 +567,14 @@ for (const c of CASOS) {
 }
 
 add('/fuentes', 'Fuentes y criterios de verificación | Edvanta', 'Qué fuentes usa Edvanta, cómo las verifica y cómo las cita.', {
+  ...paginaEeat('fuentes'),
   tipo: 'WebPage',
   seccion: 'Transparencia',
   enlaces: [['Política editorial', '/politica-editorial'], ['Política de revisión clínica', '/politica-de-revision-clinica'], ['Metodología', '/metodologia']],
 });
 
 add('/metodologia', 'Metodología editorial | Edvanta', 'Cómo investigamos, escribimos, revisamos y actualizamos el contenido de Edvanta.', {
+  ...paginaEeat('metodologia'),
   tipo: 'WebPage',
   seccion: 'Transparencia',
   enlaces: [['Política editorial', '/politica-editorial'], ['Política de revisión clínica', '/politica-de-revision-clinica'], ['Fuentes', '/fuentes'], ['Equipo editorial', '/equipo-editorial']],
@@ -662,7 +663,7 @@ for (const tema of TEMAS) {
   });
 }
 
-add('/webinars', 'Webinars para químicos farmacéuticos | Edvanta', 'Ciclo de webinars de Edvanta: farmacia clínica, calidad, regulatorio, carrera e instituciones. Fechas por confirmar e inscripción previa.', {
+add('/webinars', 'Webinars de Edvanta: ciclo y próximas sesiones | Edvanta', 'Ciclo de webinars de Edvanta: farmacia clínica, calidad, regulatorio, carrera e instituciones. Fechas por confirmar e inscripción previa.', {
   tipo: 'CollectionPage',
   seccion: 'Webinars',
   h1: 'Webinars para químicos farmacéuticos y equipos de salud',

@@ -2,8 +2,6 @@
 
 La rosuvastatina es una estatina de alta intensidad con evidencia de reducción de eventos vasculares en prevención primaria. Su potencia permite alcanzar metas de LDL con dosis bajas, pero exige ajustar la dosis en insuficiencia renal, en personas de origen asiático y en pacientes con riesgo de miopatía. La dosis de 40 mg se reserva para hipercolesterolemia grave con alto riesgo cardiovascular.
 
-Pertenece al grupo farmacológico de Inhibidor de la HMG-CoA reductasa (estatina).
-
 ## ¿Para qué sirve la rosuvastatina?
 
 La rosuvastatina es una estatina que reduce el colesterol LDL y el riesgo de infarto y accidente cerebrovascular. Se usa cuando el riesgo cardiovascular lo justifica, junto con alimentación y actividad física.
@@ -112,14 +110,6 @@ JUPITER respalda el uso de estatinas en prevención primaria en personas con inf
 - Unión Europea: la rosuvastatina está autorizada para las indicaciones descritas.
 - Estados Unidos: la FDA tiene etiquetas vigentes de rosuvastatina y de sus combinaciones.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 - Dolor muscular intenso, debilidad u orina oscura.
@@ -152,23 +142,10 @@ Puede aumentar ligeramente la glucosa y el riesgo de diabetes en personas predis
 
 No sin hablar con el médico. Al suspenderla, el LDL vuelve a subir y el riesgo cardiovascular regresa.
 
-### ¿Cuánto tarda en hacer efecto Rosuvastatina?
-
-Alrededor de 3 a 5 horas  Su efecto se mantiene mientras el medicamento permanece en el cuerpo; la semivida es de aproximadamente 19 horas. La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Rosuvastatina en el embarazo?
-
-- Embarazo: contraindicada. El colesterol es esencial para el desarrollo fetal; suspender si se produce un embarazo. - Lactancia: contraindicada; se desconoce si pasa a la leche humana. - Fertilidad: no hay datos en humanos; los estudios en animales no sugieren efectos.
-
-### ¿Qué efectos secundarios de Rosuvastatina son graves?
-
-Las reacciones más frecuentes son cefalea, mialgia, estreñimiento, náuseas, dolor abdominal, astenia y elevación de transaminasas. - Frecuentes: cefalea, mialgia, estreñimiento, náuseas, dolor abdominal, astenia, diabetes mellitus y aumento de transaminasas. - Poco frecuentes: mareo, pancreatitis, diarrea, prurito, exantema, urticaria, artralgia y proteinuria. - Raras: trombocitopenia, hipersensibilidad, polineuropatía, pérdida de memoria, ictericia, hepatitis, síndrome de Stevens-Johnson, DRESS y rabdomiólisis. - Muy raras o de frecuencia no conocida: miopatía necrosante inmunomediada,…
-
 ## Artículos relacionados
 
 - [Monografía de Rosuvastatina en el vademécum](/vademecum/rosuvastatina)
 - [Dislipidemias: manejo farmacológico](/articulos/dislipidemias-manejo-farmacologico)
-- [Rosuvastatina: para qué sirve y efectos secundarios](/articulos/rosuvastatina-para-que-sirve)
 - [Atorvastatina: para qué sirve](/articulos/atorvastatina-para-que-sirve)
 - [Alimentos para bajar el colesterol](/articulos/alimentos-para-bajar-el-colesterol)
 

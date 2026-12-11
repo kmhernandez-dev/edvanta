@@ -154,7 +154,7 @@ writeFileSync(REGISTRO, `/**
 export const ARTICULOS_CONDICIONES = ${JSON.stringify(entradas, null, 2)};
 `);
 // Bloque de public/llms.txt: solo guías con revisión clínica registrada.
-const LLMS = 'public/llms.txt';
+const LLMS = 'public/llms-full.txt';
 const INICIO = '<!-- condiciones:inicio (scripts/generar-guias-condiciones.mjs) -->';
 const FIN = '<!-- condiciones:fin -->';
 const revisadas = entradas.filter((e) => REVISION_CLINICA[e.slug]);

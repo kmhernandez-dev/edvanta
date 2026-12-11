@@ -2,8 +2,6 @@
 
 El alopurinol reduce la producción de ácido úrico: él y su metabolito principal, el oxipurinol, inhiben la xantina oxidasa. Su ficha técnica lo indica cuando la dieta y el control de la causa no bastan, en la gota, la litiasis y la nefropatía por ácido úrico, entre otras. Se inicia a dosis bajas, por ejemplo 100 mg al día, y se ajusta según el urato: 100 a 200 mg en alteraciones leves, 300 a 600 en moderadas y 700 a 900 en graves. Tres reglas lo definen: no se empieza hasta que el ataque agudo haya pasado; se suspende de inmediato ante cualquier erupción en la piel; y nunca se combina sin ajuste con azatioprina o mercaptopurina, por casos mortales.
 
-Pertenece al grupo farmacológico de Inhibidor de la xantina oxidasa (antigotoso).
-
 ## ¿Para qué sirve el alopurinol?
 
 El alopurinol reduce el ácido úrico en sangre y en orina. Inhibe la xantina oxidasa, la enzima que produce ácido úrico a partir de las purinas. Se usa para prevenir las crisis de gota, los cálculos de ácido úrico y las complicaciones de la hiperuricemia, y en situaciones de destrucción celular rápida, como algunos tratamientos oncológicos.
@@ -70,14 +68,6 @@ Su ficha técnica respalda el inicio con dosis bajas y el ajuste guiado por el u
 - Colombia: 9 registros sanitarios vigentes con el código ATC M04AA01; consulta del 16-nov-2026.
 - España: autorizado como Zyloric 100 mg y 300 mg comprimidos.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 - Erupción cutánea, fiebre, ampollas o inflamación de ganglios: suspende y busca atención inmediata.
@@ -115,18 +105,6 @@ El alcohol, sobre todo la cerveza, sube el ácido úrico y puede favorecer crisi
 ### ¿Se puede tomar con el estómago vacío?
 
 La ficha técnica recomienda tomarlo después de comer para reducir las molestias digestivas. Si tu médico indicó otra pauta, sigue esa indicación.
-
-### ¿Cuánto tarda en hacer efecto Alopurinol?
-
-Cerca de 1,5 horas  Su efecto se mantiene mientras el medicamento permanece en el cuerpo; la semivida es de 0,5 a 1,5 horas. La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Alopurinol en el embarazo?
-
-- Embarazo: solo si no hay alternativa más segura y la enfermedad es un riesgo mayor.
-
-### ¿Qué efectos secundarios de Alopurinol son graves?
-
-La ficha técnica no dispone de documentación clínica moderna para estimar frecuencias; la reacción que obliga a actuar es la erupción cutánea, que puede anunciar hipersensibilidad grave.
 
 ## Artículos relacionados
 

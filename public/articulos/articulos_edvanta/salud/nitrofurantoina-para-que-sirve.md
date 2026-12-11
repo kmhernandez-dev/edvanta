@@ -11,8 +11,6 @@ La nitrofurantoína es un antibiótico que se usa para la cistitis aguda, la inf
 
 La nitrofurantoína se usa en la cistitis aguda. Alcanza concentraciones útiles en la orina y conserva con frecuencia su actividad frente a enterobacterias productoras de BLEE y otras multirresistentes. Sus límites son estrictos: no se usa con aclaramiento de creatinina menor de 45 ml/min ni en tratamientos de más de 7 días, por el riesgo pulmonar y hepático.
 
-Pertenece al grupo farmacológico de Nitrofurano (antiséptico urinario).
-
 ## ¿Para qué sirve la nitrofurantoína?
 
 Según su ficha técnica, la nitrofurantoína está indicada para el tratamiento de la cistitis aguda en mujeres adultas, adolescentes y niñas mayores de 6 años. Mantiene con frecuencia su actividad contra bacterias resistentes a otros antibióticos, como las enterobacterias productoras de betalactamasas de espectro extendido (BLEE).
@@ -20,6 +18,8 @@ Según su ficha técnica, la nitrofurantoína está indicada para el tratamiento
 Si tienes fiebre, dolor en la espalda o escalofríos, la infección puede haber llegado al riñón y necesitas otro tratamiento. Lee sobre la [infección urinaria](/articulos/infeccion-urinaria-sintomas-tratamiento) y consulta.
 
 ## Cómo funciona
+
+Su mecanismo no está del todo establecido: inhibe varios sistemas enzimáticos de las bacterias, tanto gramnegativas como grampositivas. Cerca del 40 % de la dosis absorbida se elimina activa en la orina, que es donde ejerce su efecto.
 
 Es bactericida. Su mecanismo no está bien establecido: inhibe varios sistemas enzimáticos bacterianos de gramnegativos y grampositivos. Tampoco están bien definidos los mecanismos de resistencia.
 
@@ -79,27 +79,15 @@ No se han demostrado efectos teratógenos, pero se evita en las dos últimas sem
 
 No se han demostrado efectos teratógenos, pero se evita en las dos últimas semanas del embarazo por el riesgo de anemia hemolítica fetal. En la lactancia se evita si el niño tiene menos de 3 meses o hay sospecha de deficiencia de glucosa-6-fosfato deshidrogenasa.
 
-## Cómo actúa
-
-Su mecanismo no está del todo establecido: inhibe varios sistemas enzimáticos de las bacterias, tanto gramnegativas como grampositivas. Cerca del 40 % de la dosis absorbida se elimina activa en la orina, que es donde ejerce su efecto.
-
 ## En Colombia
 
 El Código Único de Medicamentos del INVIMA registra 5 registros sanitarios vigentes de nitrofurantoína, todos de 100 mg en cápsulas o tabletas.
 
-## Evidencia y situación en Colombia
+## Qué dice la evidencia
 
 Su principal valor clínico es conservar actividad frente a uropatógenos multirresistentes, incluidos productores de BLEE y carbapenemasas, en la cistitis. Ese valor depende de respetar su indicación (cistitis), la duración corta y el límite de función renal.
 
-Colombia: 5 registros sanitarios vigentes, en cápsulas y tabletas de 100 mg. En Estados Unidos existe como macrocristales y monohidrato (Macrobid).
-
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
+En Estados Unidos existe como macrocristales y monohidrato (Macrobid).
 
 ## Cuándo consultar
 
@@ -129,18 +117,9 @@ No. La ficha técnica la contraindica en tratamientos prolongados por el riesgo 
 
 Con comida: los alimentos aumentan su absorción.
 
-### ¿Se puede usar Nitrofurantoína en el embarazo?
-
-No se han demostrado efectos teratógenos, pero se evita en las dos últimas semanas del embarazo por el riesgo de anemia hemolítica fetal. En la lactancia se evita si el niño tiene menos de 3 meses o hay sospecha de deficiencia de glucosa-6-fosfato deshidrogenasa.
-
-### ¿Qué efectos secundarios de Nitrofurantoína son graves?
-
-- Frecuentes: náuseas, vómito, dolor abdominal y diarrea; mareo; neuropatía periférica en pacientes de riesgo; reacciones cutáneas alérgicas y manifestaciones seudolúpicas. - Con tratamientos prolongados: fibrosis pulmonar, hepatitis crónica, cirrosis y hepatitis autoinmune.
-
 ## Artículos relacionados
 
 - [Monografía de Nitrofurantoína en el vademécum](/vademecum/nitrofurantoina)
-- [Nitrofurantoína para qué sirve (para pacientes)](/articulos/nitrofurantoina-para-que-sirve)
 
 ## Fuentes
 

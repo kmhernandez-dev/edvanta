@@ -6,9 +6,9 @@ La seguridad de Butilescopolamina (hioscina) no se estudia con una lista de proh
 
 ## Resumen de la monografía
 
-La butilescopolamina, también llamada butilbromuro de hioscina, es un antiespasmódico que relaja el músculo liso del tubo digestivo, las vías biliares y las vías genitourinarias. Por vía oral se absorbe muy poco, lo que limita sus efectos sistémicos, pero conserva el perfil anticolinérgico: está contraindicada en glaucoma de ángulo estrecho no tratado, hiperplasia prostática con retención urinaria, taquicardia y obstrucción intestinal. En Colombia también se combina con dipirona. La atención farmacéutica se centra en distinguir un cólico simple de un abdomen agudo.
+La butilescopolamina, también llamada butilbromuro de hioscina, es un antiespasmódico que relaja el músculo liso del tubo digestivo. Por vía oral se absorbe muy poco, lo que limita sus efectos sistémicos, pero conserva el perfil anticolinérgico: está contraindicada en glaucoma de ángulo estrecho no tratado, hiperplasia prostática con retención urinaria, taquicardia y obstrucción intestinal. En Colombia se comercializa sola y combinada con paracetamol, ibuprofeno o dipirona. La atención farmacéutica se centra en distinguir un cólico simple de un abdomen agudo.
 
-**Mecanismo descrito en la monografía:** Acción espasmolítica sobre el músculo liso digestivo, biliar y genitourinario por bloqueo ganglionar visceral y actividad antimuscarínica.
+**Mecanismo descrito en la monografía:** Acción espasmolítica sobre el músculo liso digestivo; puede tener efectos anticolinérgicos periféricos por bloqueo ganglionar visceral y actividad antimuscarínica.
 
 | Marcas | Vías |
 | --- | --- |

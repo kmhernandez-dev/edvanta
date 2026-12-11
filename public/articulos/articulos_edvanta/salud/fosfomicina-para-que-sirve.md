@@ -11,8 +11,6 @@ La fosfomicina es un antibiótico que se usa sobre todo para la cistitis no comp
 
 La fosfomicina trometamol es un antibiótico oral que se usa en dosis única de 3 g para la cistitis no complicada. Inhibe la síntesis de la pared bacteriana por un mecanismo distinto al de los betalactámicos y alcanza concentraciones urinarias altas. No es adecuada para infecciones del riñón ni sistémicas. La atención farmacéutica se centra en la indicación, la administración nocturna, la hidratación, la adherencia y la prevención de resistencias.
 
-Pertenece al grupo farmacológico de Derivado del ácido fosfónico.
-
 ## ¿Para qué sirve la fosfomicina?
 
 La fosfomicina trometamol está indicada en:
@@ -25,6 +23,8 @@ La fosfomicina trometamol está indicada en:
 No se usa para pielonefritis, prostatitis, infecciones complicadas ni infecciones sistémicas, porque alcanza concentraciones altas en la orina pero no en la sangre.
 
 ## Cómo funciona
+
+La fosfomicina inhibe la enzima MurA, que participa en la primera etapa de la síntesis del peptidoglicano de la pared bacteriana. Es bactericida frente a muchas bacterias gramnegativas y grampositivas, incluida *Escherichia coli*, y tiene un mecanismo distinto al de otros antibióticos, lo que limita la resistencia cruzada.
 
 Inhibe la enzima MurA (UDP-N-acetilglucosamina enolpiruvil transferasa), que cataliza la primera etapa de la síntesis del peptidoglucano. El bloqueo detiene la formación de la pared y causa la lisis bacteriana.
 
@@ -106,33 +106,17 @@ La fosfomicina trometamol se ha usado en el embarazo para infecciones urinarias,
 - Lactancia: pasa en pequeñas cantidades; se considera compatible en tratamientos cortos, pero consultar.
 - Fertilidad: no se han descrito efectos adversos.
 
-## Cómo actúa
-
-La fosfomicina inhibe la enzima MurA, que participa en la primera etapa de la síntesis del peptidoglicano de la pared bacteriana. Es bactericida frente a muchas bacterias gramnegativas y grampositivas, incluida *Escherichia coli*, y tiene un mecanismo distinto al de otros antibióticos, lo que limita la resistencia cruzada.
-
 ## Fosfomicina en Colombia
 
 El CUM del INVIMA registra fosfomicina trometamol en granulado para solución oral. Verifica el registro y la concentración antes de dispensar. Es un medicamento de prescripción médica.
 
-## Evidencia y situación en Colombia
+## Qué dice la evidencia
 
 La fosfomicina trometamol en dosis única de 3 g tiene eficacia demostrada en cistitis no complicada, con una respuesta clínica y microbiológica comparable a otros antibióticos de varios días.
 
 Su ventaja es la simplicidad del esquema y la baja propensión a resistencia cruzada, aunque la resistencia está aumentando en algunas regiones.
 
 No debe usarse en pielonefritis porque las concentraciones séricas son bajas y no cubren la infección del parénquima renal.
-
-- Colombia: el CUM registra fosfomicina trometamol en granulado para solución oral.
-- Unión Europea: la fosfomicina está autorizada para cistitis no complicada.
-- Estados Unidos: la FDA mantiene etiquetas de fosfomicina trometamol.
-
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
 
 ## Cuándo consultar
 
@@ -162,22 +146,9 @@ No hay una interacción directa grave descrita, pero el alcohol puede empeorar l
 
 Sí, bajo indicación médica y cuando el antibiograma o la situación lo justifican. No la uses por tu cuenta.
 
-### ¿Cuánto tarda en hacer efecto Fosfomicina?
-
-2 a 3 horas  Su efecto se mantiene mientras el medicamento permanece en el cuerpo; la semivida es de 5 a 6 horas. La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Fosfomicina en el embarazo?
-
-- Embarazo: se ha usado para infecciones urinarias con indicación médica; no usar por cuenta propia. - Lactancia: pasa en pequeñas cantidades; se considera compatible en tratamientos cortos, pero consultar. - Fertilidad: no se han descrito efectos adversos.
-
-### ¿Qué efectos secundarios de Fosfomicina son graves?
-
-Las más frecuentes son diarrea, náuseas, dolor abdominal, cefalea y vaginitis. - Frecuentes: diarrea, náuseas, cefalea y candidiasis vaginal. - Poco frecuentes: vómito, dolor abdominal, rash y mareo. - Raras: colitis pseudomembranosa, anafilaxia y alteraciones hematológicas.
-
 ## Artículos relacionados
 
 - [Monografía de Fosfomicina en el vademécum](/vademecum/fosfomicina)
-- [Fosfomicina: para qué sirve](/articulos/fosfomicina-para-que-sirve)
 - [Infección urinaria: síntomas y tratamiento](/articulos/infeccion-urinaria-sintomas-tratamiento)
 - [Antibióticos de uso ambulatorio](/vademecum/antibioticos-de-uso-ambulatorio)
 

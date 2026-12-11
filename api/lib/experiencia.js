@@ -24,9 +24,11 @@
  *  Todo es texto plano: se escapa al dibujar. Para resaltar se admite
  *  **negrita**, y nada más.
  *
- *  Sin dependencias: lo importan la API y el frontend.
+ *  Sin dependencias externas: lo importan la API y el frontend.
  * ============================================================
  */
+
+import { opcionesEnOrden } from './orden-de-opciones.js';
 
 /** Iconos disponibles (nombres de lucide-react). */
 export const ICONOS = [
@@ -267,7 +269,7 @@ export function htmlDeExperiencia(d) {
   }
   if (d.caso) {
     const correcta = d.caso.opciones.find((o) => o.correcta);
-    partes.push(`<section id="caso"><h2>Caso: ${enLinea(d.caso.titulo)}</h2><p>${enLinea(d.caso.contexto)}</p><p><strong>${enLinea(d.caso.pregunta)}</strong></p><ul>${d.caso.opciones.map((o) => `<li>${enLinea(o.texto)}</li>`).join('')}</ul><details><summary>Ver la respuesta</summary><p>${enLinea(correcta.texto)}. ${enLinea(correcta.retro)}</p></details></section>`);
+    partes.push(`<section id="caso"><h2>Caso: ${enLinea(d.caso.titulo)}</h2><p>${enLinea(d.caso.contexto)}</p><p><strong>${enLinea(d.caso.pregunta)}</strong></p><ul>${opcionesEnOrden(d.caso).map((o) => `<li>${enLinea(o.texto)}</li>`).join('')}</ul><details><summary>Ver la respuesta</summary><p>${enLinea(correcta.texto)}. ${enLinea(correcta.retro)}</p></details></section>`);
   }
   if (d.errores?.length) {
     partes.push(`<section id="errores"><h2>Errores frecuentes y cómo evitarlos</h2><ul>${d.errores.map((e) => `<li><strong>${enLinea(e.error)}</strong> ${enLinea(e.correccion)}</li>`).join('')}</ul></section>`);

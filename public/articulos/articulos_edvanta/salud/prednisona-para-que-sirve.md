@@ -2,8 +2,6 @@
 
 La prednisona es el corticoide oral de referencia para tratar enfermedades inflamatorias y autoinmunes. Es un profármaco: el hígado convierte entre el 80 % y el 100 % de la dosis en prednisolona, su forma activa. Se usa como tratamiento sustitutivo en la insuficiencia suprarrenal y, a dosis farmacológicas, en enfermedades reumáticas, asma, dermatosis graves, enfermedad inflamatoria intestinal, síndrome nefrótico y enfermedades hematológicas. Su eficacia viene con un precio conocido: supresión suprarrenal, síndrome de Cushing, hiperglucemia, osteoporosis e infecciones. Por eso, después de un tratamiento prolongado nunca se suspende de golpe, y la retirada sigue un esquema escalonado.
 
-Pertenece al grupo farmacológico de Glucocorticoide sistémico de acción intermedia.
-
 ## ¿Para qué sirve la prednisona?
 
 La prednisona es un corticosteroide sistémico que reduce la inflamación y modula el sistema inmunitario. Se usa en enfermedades inflamatorias, autoinmunes, alergias graves, asma y otras condiciones que requieren un corticoide por vía oral.
@@ -80,14 +78,6 @@ La ficha técnica respalda su uso en un abanico amplio de enfermedades inflamato
 - Colombia: en la consulta del CUM de registros vigentes del 16-nov-2026 aparece 1 registro con el código ATC H02AB07.
 - España: autorizada, entre otros, como Dacortin 2,5 mg, 5 mg y 30 mg comprimidos.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 - Fiebre, tos con flema o infección durante el tratamiento.
@@ -122,18 +112,9 @@ Puede aumentar el apetito y retener líquidos; el efecto varía. Se controlan pe
 
 Con moderación y según la enfermedad; el alcohol puede empeorar la gastritis, la glucosa y el sueño. Consulta.
 
-### ¿Se puede usar Prednisona en el embarazo?
-
-- Embarazo: evaluar riesgo y beneficio; en tratamientos prolongados hay riesgo de retraso del crecimiento intrauterino y de atrofia suprarrenal fetal. - Lactancia: pasa a la leche; con dosis altas se recomienda interrumpir la lactancia.
-
-### ¿Qué efectos secundarios de Prednisona son graves?
-
-Dependen de la dosis y la duración:
-
 ## Artículos relacionados
 
 - [Monografía de Prednisona en el vademécum](/vademecum/prednisona)
-- [Prednisona: para qué sirve y efectos](/articulos/prednisona-para-que-sirve)
 - [Prednisolona: farmacología](/vademecum/prednisolona)
 - [Dexametasona: farmacología](/vademecum/dexametasona)
 - [Corticoides sistémicos](/vademecum/corticoides-sistemicos)

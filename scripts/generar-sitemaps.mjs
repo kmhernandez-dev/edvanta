@@ -54,27 +54,13 @@ const canonicalDe = (html, ruta) => {
   }
 };
 
-/**
- * La fecha que el propio HTML declara como modificación. Si no hay,
- * devuelve null: es mejor no poner `lastmod` que repetir la fecha del
- * build en todas las URLs, porque Google deja de confiar en ella.
- */
-const fechaDeModificacion = (html) => {
-  const meta = /<meta property="(?:article:modified_time|og:updated_time)" content="([^"]+)"/i.exec(html)?.[1];
-  if (meta) return meta.slice(0, 10);
-  for (const bloque of html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)) {
-    try {
-      const datos = JSON.parse(bloque[1]);
-      const nodos = datos['@graph'] || [datos];
-      for (const nodo of nodos) {
-        if (nodo?.dateModified) return String(nodo.dateModified).slice(0, 10);
-      }
-    } catch { /* un JSON-LD inválido no frena el sitemap */ }
-  }
-  return null;
-};
-
 const porUrl = new Map();
+
+/** La fecha más reciente que la página declara en su JSON-LD (dateModified). */
+function fechaDePagina(html) {
+  const fechas = [...String(html).matchAll(/"dateModified":"(\d{4}-\d{2}-\d{2})/g)].map((m) => m[1]).sort();
+  return fechas.at(-1) || null;
+}
 
 for (const { absoluto, relativo } of archivos) {
   const html = readFileSync(absoluto, 'utf8');
@@ -84,7 +70,11 @@ for (const { absoluto, relativo } of archivos) {
   const loc = canonicalDe(html, ruta);
   if (loc === `${SITIO}/` && ruta !== '/') continue;
   if (loc.endsWith('/404')) continue;
-  const lastmod = fechaDeModificacion(html);
+  // lastmod = la fecha real de la página (dateModified de su JSON-LD). Antes
+  // era la fecha del archivo: el día del build en el 100 % de las URL, y
+  // Google deja de confiar en un lastmod que no refleja cambios (chequeo
+  // GEO/SEO, 2-dic-2026). Sin fecha propia, la URL va sin lastmod.
+  const lastmod = fechaDePagina(html);
   if (!porUrl.has(loc)) porUrl.set(loc, { loc, lastmod });
 }
 
@@ -103,7 +93,7 @@ for (const a of VADEMECUM_ARTICULOS_1000) {
 }
 for (const a of ESTUDIANTES_ARTICULOS_1000) coleccionDe.set(a.slug, 'articulos-estudiantes');
 for (const a of ARTICULOS_COMUNIDAD_WEBINARS) coleccionDe.set(a.slug, 'articulos-comunidades');
-const SALUD = ['/vademecum', '/medicamentos', '/salud', '/casos-clinicos', '/examenes', '/enfermedades', '/comunidades', '/contigo', '/levotiroxina', '/nutricion-tiroidea'];
+const SALUD = ['/vademecum', '/medicamentos', '/salud', '/casos-clinicos', '/examenes', '/enfermedades', '/comunidades', '/contigo'];
 const bajo = (ruta, base) => ruta === base || ruta.startsWith(`${base}/`);
 
 const grupos = {

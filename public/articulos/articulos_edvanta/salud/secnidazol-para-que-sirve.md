@@ -11,8 +11,6 @@ El secnidazol es un antibiótico y antiparasitario del grupo de los nitroimidazo
 
 El secnidazol es un nitroimidazol con actividad frente a bacterias anaerobias y protozoos. Su vida media más larga que la del metronidazol permite esquemas de dosis única en vaginosis bacteriana, tricomoniasis, amebiasis y giardiasis. Comparte con el metronidazol la interacción con el alcohol, el riesgo de neuropatía y las precauciones en el embarazo. La atención farmacéutica se centra en la adherencia, la pareja sexual, el alcohol y la identificación de infecciones que requieren otro tratamiento.
 
-Pertenece al grupo farmacológico de Nitroimidazol antiparasitario y antibacteriano.
-
 ## ¿Para qué sirve el secnidazol?
 
 El secnidazol pertenece a la familia del metronidazol y comparte sus indicaciones principales:
@@ -26,6 +24,8 @@ El secnidazol pertenece a la familia del metronidazol y comparte sus indicacione
 No es un antibiótico para infecciones urinarias comunes, faringitis, gripa ni infecciones por virus.
 
 ## Cómo funciona
+
+Dentro del microorganismo, el secnidazol se reduce y forma compuestos reactivos que dañan el ADN. Ese mecanismo funciona en ambientes con poco oxígeno, propios de las bacterias anaerobias y de algunos parásitos.
 
 El secnidazol es un profármaco que se activa por reducción del grupo nitro dentro de microorganismos con metabolismo anaerobio. Los metabolitos reactivos dañan el ADN y otras macromoléculas, e inhiben la síntesis de ácidos nucleicos.
 
@@ -110,10 +110,6 @@ En el embarazo se evita el primer trimestre. En el segundo y el tercero se usa s
 - Lactancia: se excreta en la leche; se debe individualizar y, en algunos casos, suspender la lactancia durante el tratamiento.
 - Fertilidad: no se han descrito efectos relevantes en humanos.
 
-## Cómo actúa
-
-Dentro del microorganismo, el secnidazol se reduce y forma compuestos reactivos que dañan el ADN. Ese mecanismo funciona en ambientes con poco oxígeno, propios de las bacterias anaerobias y de algunos parásitos.
-
 ## Alcohol: la advertencia principal
 
 Al igual que el metronidazol, el secnidazol puede producir una reacción desagradable con el alcohol: mareo, náuseas, vómito, rubor y dolor de cabeza. Evita bebidas alcohólicas, jarabes y enjuagues con alcohol durante el tratamiento y al menos 48 horas después.
@@ -122,7 +118,7 @@ Al igual que el metronidazol, el secnidazol puede producir una reacción desagra
 
 El CUM del INVIMA registra presentaciones de secnidazol, solo y en combinaciones. Compra solo productos con registro sanitario vigente y fórmula médica. La disponibilidad y las presentaciones cambian; verifica el registro antes de dispensar.
 
-## Evidencia y situación en Colombia
+## Qué dice la evidencia
 
 La eficacia del secnidazol en vaginosis bacteriana y tricomoniasis está respaldada por ensayos clínicos y por su uso extendido dentro de la familia de los nitroimidazoles.
 
@@ -130,17 +126,7 @@ La etiqueta de Solosec describe su uso en vaginosis bacteriana en mujeres adulta
 
 La vida media prolongada permite esquemas más cortos, lo que puede mejorar la adherencia, pero no sustituye la evaluación clínica ni el diagnóstico microbiológico.
 
-- Colombia: el CUM registra secnidazol en tabletas y suspensiones; consultar la vigencia y la concentración.
-- Estados Unidos: la FDA aprobó Solosec (secnidazol) para vaginosis bacteriana.
 - La disponibilidad de presentaciones varía entre países; verificar el registro antes de dispensar.
-
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
 
 ## Cuándo consultar
 
@@ -170,22 +156,9 @@ No es el tratamiento habitual de la cistitis. Para ese tema, revisa la guía de 
 
 En la tricomoniasis sí. En la vaginosis bacteriana, sigue la indicación del médico.
 
-### ¿Cuánto tarda en hacer efecto Secnidazol?
-
-Aproximadamente 1 a 2 horas  Su efecto se mantiene mientras el medicamento permanece en el cuerpo; la semivida es de 17 a 29 horas. La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Secnidazol en el embarazo?
-
-- Embarazo: evitar en el primer trimestre. En el segundo y el tercero se usa solo si el beneficio supera el riesgo. - Lactancia: se excreta en la leche; se debe individualizar y, en algunos casos, suspender la lactancia durante el tratamiento. - Fertilidad: no se han descrito efectos relevantes en humanos.
-
-### ¿Qué efectos secundarios de Secnidazol son graves?
-
-Las más frecuentes son náuseas, dolor abdominal, diarrea, estreñimiento, sabor metálico y cefalea. - Frecuentes: náuseas, vómito, diarrea, dolor abdominal, cefalea y candidiasis. - Poco frecuentes: mareo, sequedad de boca, insomnio y erupción cutánea. - Raras: neuropatía periférica, convulsiones, encefalopatía, pancreatitis y reacciones cutáneas graves.
-
 ## Artículos relacionados
 
 - [Monografía de Secnidazol en el vademécum](/vademecum/secnidazol)
-- [Secnidazol: para qué sirve](/articulos/secnidazol-para-que-sirve)
 - [Nitroimidazoles: metronidazol y secnidazol](/articulos/nitroimidazoles-metronidazol-secnidazol)
 - [Antibióticos de uso ambulatorio](/vademecum/antibioticos-de-uso-ambulatorio)
 

@@ -2,8 +2,6 @@
 
 El fluconazol es un antifúngico triazólico que bloquea la síntesis del ergosterol del hongo. Por vía oral se absorbe más del 90 % y tiene una semivida de unas 30 horas, lo que permite tratar la candidiasis vaginal aguda con una sola cápsula de 150 mg. Su ficha técnica abarca desde infecciones graves, como la meningitis criptocócica y la candidiasis invasiva, hasta candidiasis de mucosas, balanitis, candidiasis vaginal recurrente y dermatomicosis. Se elimina por el riñón (80 % sin cambios), por lo que en dosis múltiples se ajusta según el aclaramiento de creatinina. Sus interacciones son el punto crítico: está contraindicado con fármacos que prolongan el QT metabolizados por el CYP3A4 y potencia anticoagulantes.
 
-Pertenece al grupo farmacológico de Antifúngico triazólico sistémico.
-
 ## ¿Para qué sirve el fluconazol?
 
 El fluconazol es un antifúngico oral y sistémico que se usa en infecciones por hongos, sobre todo candidiasis y algunas infecciones por Cryptococcus. No sirve para infecciones bacterianas ni virales.
@@ -80,14 +78,6 @@ El fluconazol inhibe enzimas del hígado que metabolizan otros medicamentos. Eso
 
 Antes de tomarlo, informa todos tus medicamentos, incluidos los de venta libre y las plantas medicinales. Si tomas warfarina, el INR puede cambiar y necesita control. Si tienes enfermedad del hígado o del riñón, la dosis y la vigilancia pueden ser distintas.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 - Erupción extensa, ampollas o fiebre.
@@ -121,22 +111,9 @@ No se recomienda, sobre todo en dosis altas. Consulta siempre antes de usarlo.
 
 Depende de la infección. La candidiasis vaginal puede mejorar en pocos días; las infecciones sistémicas requieren semanas y seguimiento.
 
-### ¿Cuánto tarda en hacer efecto Fluconazol?
-
-0,5 a 1,5 horas en ayunas  Su efecto se mantiene mientras el medicamento permanece en el cuerpo; la semivida es de unas 30 horas. La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Fluconazol en el embarazo?
-
-- Informar a la mujer en edad fértil del posible riesgo para el feto. Tras una dosis única se recomienda esperar una semana (5 a 6 semividas) antes de buscar un embarazo.
-
-### ¿Qué efectos secundarios de Fluconazol son graves?
-
-Frecuentes: cefalea, dolor abdominal, diarrea, náuseas, vómitos, elevación de transaminasas y fosfatasa alcalina y erupción. Se ha notificado DRESS.
-
 ## Artículos relacionados
 
 - [Monografía de Fluconazol en el vademécum](/vademecum/fluconazol)
-- [Fluconazol: para qué sirve y efectos](/articulos/fluconazol-para-que-sirve)
 - [Clotrimazol: farmacología](/vademecum/clotrimazol)
 - [Warfarina: farmacología](/vademecum/warfarina)
 - [Antimicóticos, antivirales y antiparasitarios](/vademecum/antimicoticos-antivirales-y-antiparasitarios)

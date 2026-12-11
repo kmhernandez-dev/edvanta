@@ -8,9 +8,9 @@ La monografía de Atorvastatina es material para profesionales. En una comunidad
 
 ## Resumen de la monografía
 
-La atorvastatina es una estatina de alta intensidad que reduce el colesterol LDL al inhibir la HMG-CoA reductasa y aumentar los receptores LDL hepÃ¡ticos. Tiene evidencia de reducciÃ³n de eventos cardiovasculares en prevenciÃ³n primaria y secundaria. Su manejo exige vigilar sÃ­ntomas musculares, funciÃ³n hepÃ¡tica, interacciones por CYP3A4 y adherencia a largo plazo.
+La atorvastatina es una estatina de alta intensidad que reduce el colesterol LDL al inhibir la HMG-CoA reductasa y aumentar los receptores LDL hepáticos. Tiene evidencia de reducción de eventos cardiovasculares en prevención primaria y secundaria. Su manejo exige vigilar síntomas musculares, función hepática, interacciones por CYP3A4 y adherencia a largo plazo.
 
-**Mecanismo descrito en la monografía:** Inhibe de forma competitiva la HMG-CoA reductasa, reduce la sÃ­ntesis hepÃ¡tica de colesterol y aumenta los receptores LDL, con mayor captaciÃ³n y catabolismo de LDL.
+**Mecanismo descrito en la monografía:** Inhibe de forma competitiva la HMG-CoA reductasa, reduce la síntesis hepática de colesterol y aumenta los receptores LDL, con mayor captación y catabolismo de LDL.
 
 | Marcas | Vías |
 | --- | --- |
@@ -36,9 +36,9 @@ Para una comunidad, lo importante es explicar qué es Atorvastatina, a qué clas
 
 ## Qué puedes explicar
 
-La HMG-CoA reductasa es la enzima limitante de la sÃ­ntesis de colesterol. La atorvastatina la inhibe de forma competitiva y reduce la producciÃ³n hepÃ¡tica de colesterol. Como respuesta, el hepatocito aumenta la expresiÃ³n de receptores LDL en su superficie y capta mÃ¡s LDL del plasma [1].
+La HMG-CoA reductasa es la enzima limitante de la síntesis de colesterol. La atorvastatina la inhibe de forma competitiva y reduce la producción hepática de colesterol. Como respuesta, el hepatocito aumenta la expresión de receptores LDL en su superficie y capta más LDL del plasma [1].
 
-SegÃºn la ficha tÃ©cnica europea, la atorvastatina estÃ¡ indicada en [1]:
+Según la ficha técnica europea, la atorvastatina está indicada en [1]:
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 

@@ -17,7 +17,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const sitio = (process.argv[2] || 'https://edvanta.co').replace(/\/+$/, '');
 const { PALABRA_CLAVE_DE_PROPIOS } = await import(pathToFileURL(path.join(raiz, 'api/lib/seo-cursos-propios.js')).href);
-const archivo = path.join(raiz, 'public/llms.txt');
+const archivo = path.join(raiz, 'public/llms-full.txt');
 const INICIO = '<!-- cursos:inicio (scripts/llms-cursos.mjs) -->';
 const FIN = '<!-- cursos:fin -->';
 

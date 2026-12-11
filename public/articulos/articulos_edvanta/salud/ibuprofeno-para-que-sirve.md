@@ -10,8 +10,6 @@ El ibuprofeno es un antiinflamatorio no esteroideo (AINE) que sirve para aliviar
 
 El ibuprofeno es un AINE indicado para el dolor leve a moderado, la fiebre, la dismenorrea y la inflamación articular. Con 400 mg cada 6 a 8 horas cubre la mayoría de los usos; la dosis máxima es de 2.400 mg al día en adultos. Comparte los riesgos digestivos y renales de los AINE, y a dosis altas se asocia con un pequeño aumento del riesgo trombótico. Puede interferir con el efecto antiagregante del ácido acetilsalicílico a dosis bajas. La atención farmacéutica se centra en la dosis, la duplicidad con productos combinados y las interacciones.
 
-Pertenece al grupo farmacológico de AINE.
-
 ## ¿Para qué sirve el ibuprofeno?
 
 - Dolor de cabeza y migraña leve.
@@ -114,14 +112,6 @@ A dosis analgésicas bajas y por pocos días, el riesgo es menor; el problema ap
 - Colombia: el CUM del INVIMA registra 169 registros sanitarios vigentes que contienen ibuprofeno, solo o en combinación (código ATC M01AE01 para el ibuprofeno solo). Hay tabletas, suspensión oral, cápsulas blandas y solución inyectable. Consulta del 16-nov-2026.
 - España: autorizado en adultos y adolescentes para las indicaciones descritas.
 
-## Errores frecuentes
-
-- **Automedicarse o repetir la dosis antes de tiempo** para buscar un efecto más rápido. Más dosis no significa más beneficio y sí puede significar más riesgo.
-- **Suspenderlo sin consultar** cuando la indicación exige completar un tiempo o un tratamiento. La duración la define el profesional.
-- **No contar los otros productos que toma**: antigripales, suplementos, plantas medicinales y medicamentos de venta libre también interactúan.
-- **Confundir alivio con cura**: si el síntoma mejora, no necesariamente desapareció la causa. Si el problema vuelve o empeora, hay que evaluarlo.
-- **No revisar la técnica de uso** cuando se trata de un inhalador, una crema, gotas o un dispositivo: una técnica incorrecta hace que el medicamento no llegue donde debe.
-
 ## Cuándo consultar
 
 Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
@@ -146,22 +136,9 @@ Es mejor no hacerlo: aumenta el riesgo de irritación gástrica.
 
 Puede elevarla y reducir el efecto de los medicamentos para la hipertensión, sobre todo en uso frecuente.
 
-### ¿Cuánto tarda en hacer efecto Ibuprofeno?
-
-1 a 2 horas  La respuesta completa depende de la indicación y del paciente, así que el seguimiento lo define el profesional.
-
-### ¿Se puede usar Ibuprofeno en el embarazo?
-
-- Primer y segundo trimestre: solo si es estrictamente necesario; desde la semana 20 puede causar oligohidramnios y constricción del ductus arterioso. - Tercer trimestre: contraindicado. - Lactancia: no se recomienda por el riesgo de inhibir la síntesis de prostaglandinas en el neonato.
-
-### ¿Qué efectos secundarios de Ibuprofeno son graves?
-
-Frecuentes: cefalea, mareo, dispepsia, diarrea, náuseas, vómito, dolor abdominal, flatulencia, estreñimiento, fatiga y hemorragia digestiva. - Graves: úlcera y perforación digestiva, reacciones cutáneas graves (síndrome de Stevens-Johnson, DRESS), anafilaxia, meningitis aséptica, alteraciones hematológicas, insuficiencia cardiaca, infarto, insuficiencia renal y lesión hepática.
-
 ## Artículos relacionados
 
 - [Monografía de Ibuprofeno en el vademécum](/vademecum/ibuprofeno)
-- [Ibuprofeno: para qué sirve](/articulos/ibuprofeno-para-que-sirve)
 - [Naproxeno: farmacología](/vademecum/naproxeno)
 - [Medicamentos para el dolor y la inflamación](/vademecum/medicamentos-para-el-dolor-y-la-inflamacion)
 - [Curso gratis: Farmacología del Sistema Nervioso Central](/curso-de-farmacologia-del-sistema-nervioso-central)

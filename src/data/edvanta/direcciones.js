@@ -44,6 +44,9 @@ export const DIRECCIONES_ANTIGUAS = [
   // La puerta de pacientes pasó a Edvanta Contigo
   { antigua: '/pacientes', nueva: '/contigo', tipo: 'página' },
   { antigua: '/pacientes/tiroides', nueva: '/contigo/tiroides', tipo: 'página' },
+  // Repetían, palabra por palabra, /enfermedades/<slug> (auditoría del 2-dic-2026)
+  { antigua: '/levotiroxina', nueva: '/enfermedades/levotiroxina', tipo: 'enfermedad' },
+  { antigua: '/nutricion-tiroidea', nueva: '/enfermedades/nutricion-tiroidea', tipo: 'enfermedad' },
   // Escuelas: su nombre completo, no un recorte
   { antigua: '/escuelas/salud', nueva: '/escuelas/salud-y-farmacia-clinica', tipo: 'escuela' },
   { antigua: '/escuelas/calidad', nueva: '/escuelas/calidad-y-produccion-farmaceutica', tipo: 'escuela' },
