@@ -209,6 +209,13 @@ describe('Edvanta Assist', () => {
   });
 
   it('el resumen de ventas cuenta inscripciones, pagos e ingresos', async () => {
+    // embudo_correos.created_at lo pone la base con la hora real y el pago usa
+    // el reloj de la prueba (AHORA): se fija el correo al día en que Beto
+    // terminó, para que la prueba no dependa de la fecha en que corre.
+    await t.db.query(
+      `UPDATE embudo_correos SET created_at = $1 WHERE correo = 'beto.termino@correo.co' AND plantilla = 'curso-completado'`,
+      [new Date('2026-12-09T11:00:00Z')],
+    );
     await a.post(`/admin/courses/${curso.id}/certificate-payments`, { email: 'beto.termino@correo.co', nota: 'Transferencia del 10 de diciembre' });
     const r = await a.get('/admin/assist/ventas?dias=30');
     expect(r.status).toBe(200);
