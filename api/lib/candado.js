@@ -23,6 +23,9 @@ export const CANDADOS = Object.freeze({
   ARRANQUE: 7_420_001,       // migraciones + direcciones + arranque del aula
   EMBUDO: 7_420_002,         // correos programados del embudo
   LIMPIEZA_SUBIDAS: 7_420_003,
+  CAMPANA: 7_420_004,        // campañas de correo por tandas (lib/aula/campana-gestion-calidad.js)
+  CRM: 7_420_005,            // sincronización del CRM de contactos (lib/aula/crm-contactos.js)
+  CAMPANA_RUTA: 7_420_006,   // campaña de la ruta gratuita a listas importadas (lib/aula/campana-ruta-gratuita.js)
 });
 
 const espera = (ms) => new Promise((r) => setTimeout(r, ms));

@@ -6,6 +6,12 @@
       "runtimeExecutable": "npm",
       "runtimeArgs": ["run", "dev"],
       "port": 5173
+    },
+    {
+      "name": "aula-dev-api",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["api/scripts/aula-dev.js"],
+      "port": 3000
     }
   ]
 }

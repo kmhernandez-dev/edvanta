@@ -317,6 +317,10 @@ Backend runtime:
 - `FROM_EMAIL`
 - `NOTIFY_EMAIL`
 - `ADMIN_TOKEN`
+- `CAMPANA_GESTION_CALIDAD` (empty = off, `simular` = only logs counts per segment, `enviar` = sends in batches), with `CAMPANA_GESTION_CALIDAD_POR_HORA` (50), `CAMPANA_GESTION_CALIDAD_POR_DIA` (80, Bogotá day) and `CAMPANA_GESTION_CALIDAD_TOPE` (500). Marketing email for the quality management course, only to people who opted in (`acepta_novedades`): `api/lib/aula/campana-gestion-calidad.js`, `docs/email-marketing/campana-gestion-calidad/PLAN-Y-TEXTOS.md`.
+- `BAJAS_SECRET` (optional): signs the one-click unsubscribe links (`/api/correos/baja`, table `correos_bajas`). Falls back to `JWT_SECRET`, which is only read.
+- `RESEND_WEBHOOK_SECRET` (optional): Resend webhook signing secret (`whsec_…`). Enables `POST /api/correos/eventos` (delivered, opened, clicked, bounced, complained), which feeds the contacts CRM and suppresses hard bounces and complaints. Without it the endpoint answers 503. Karla pastes it with `set`.
+- `CRM_SINCRONIZACION` (optional): `apagado` stops the hourly CRM sync. Contacts CRM: `api/lib/aula/crm-contactos.js`, migration `203_aula_crm_contactos.sql`, admin page `/aula/admin/contactos`, controlled document `docs/crm/CRM-CONTACTOS-Y-CORREOS.md` (EDV-CRM-001). The CRM stores no health data: patient/caregiver is an audience, never a condition.
 
 Never commit real values.
 

@@ -63,6 +63,24 @@ services:
       # Ventas de guías: el «hottok» de Hotmart (Herramientas → Webhook).
       # Sin él, /api/hotmart/webhook responde 503 y no guarda nada.
       HOTMART_HOTTOK: "${HOTMART_HOTTOK:-}"
+      # Campaña de correo del Curso de Gestión de Calidad, solo para quien
+      # autorizó novedades (api/lib/aula/campana-gestion-calidad.js).
+      # Vacía = apagada; «simular» solo deja conteos en el log; «enviar»
+      # envía por tandas, de 8:00 a 20:00 en Bogotá: tantos por hora, por
+      # día y en total.
+      CAMPANA_GESTION_CALIDAD: "${CAMPANA_GESTION_CALIDAD:-}"
+      CAMPANA_GESTION_CALIDAD_POR_HORA: "${CAMPANA_GESTION_CALIDAD_POR_HORA:-50}"
+      CAMPANA_GESTION_CALIDAD_POR_DIA: "${CAMPANA_GESTION_CALIDAD_POR_DIA:-80}"
+      CAMPANA_GESTION_CALIDAD_TOPE: "${CAMPANA_GESTION_CALIDAD_TOPE:-500}"
+      # Firma de los enlaces de baja de un clic (/api/correos/baja).
+      # Opcional: sin ella se firma con JWT_SECRET.
+      BAJAS_SECRET: "${BAJAS_SECRET:-}"
+      # CRM de contactos (docs/crm/CRM-CONTACTOS-Y-CORREOS.md). El secreto
+      # de firma del webhook de Resend (whsec_…) activa /api/correos/eventos:
+      # entregas, aperturas, clics, rebotes y quejas. Sin él responde 503.
+      # CRM_SINCRONIZACION=apagado detiene la sincronización de cada hora.
+      RESEND_WEBHOOK_SECRET: "${RESEND_WEBHOOK_SECRET:-}"
+      CRM_SINCRONIZACION: "${CRM_SINCRONIZACION:-}"
       CORS_ORIGINS: "http://edvanta.co,https://edvanta.co,http://www.edvanta.co,https://www.edvanta.co"
       SITE_URL: "https://edvanta.co"
       API_URL: "https://edvanta.co"

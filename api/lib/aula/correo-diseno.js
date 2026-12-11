@@ -177,10 +177,13 @@ export function franjaOpciones(sitio, campana, contenido, { certificado = {}, wh
  * El correo completo.
  * @param encabezado [antetítulo, título] de la banda de título (opcional).
  * @param marketing si es un correo de novedades o de venta (lleva enlace de baja).
+ * @param motivo por qué le llega este correo comercial, en texto plano. Debe
+ *   ser verdad para quien lo recibe; sin él: «pediste novedades de Edvanta».
  * @param opciones textos y enlaces de la franja «Tus opciones» ({ certificado, whatsapp }).
  */
 export function cartaCorreo({
   siteUrl, asunto, pre, encabezado, cuerpo, campana, contenido, marketing = false, despedida = 'Cordialmente,', bajaUrl, opciones = {},
+  motivo = 'Recibes este correo porque pediste novedades de Edvanta.',
 }) {
   const sitio = String(siteUrl || 'https://edvanta.co').replace(/\/+$/, '');
 
@@ -206,7 +209,7 @@ export function cartaCorreo({
   <tr><td style="padding:22px 32px 24px;border-top:1px solid ${COLOR.linea};" class="pad" align="center">
     <p style="margin:0 0 6px;${SANS}font-size:13px;line-height:20px;font-weight:700;color:${COLOR.titulo};">Edvanta · Educación farmacéutica</p>
     <p style="margin:0 0 8px;${SANS}font-size:12px;line-height:19px;color:${COLOR.gris};">Certificados verificables en <a href="${sitio}/certificados" style="color:${COLOR.azul};text-decoration:none;">edvanta.co/certificados</a> · Pago del certificado con Mercado Pago</p>
-    <p style="margin:0;${SANS}font-size:12px;line-height:19px;color:${COLOR.gris};">${marketing ? `Recibes este correo porque pediste novedades de Edvanta. <a href="${esc(bajaUrl || `${sitio}/contacto?asunto=baja`)}" style="color:${COLOR.azul};text-decoration:underline;">Dejar de recibirlos</a> · ` : 'Recibes este correo por algo que hiciste en edvanta.co. '}<a href="${sitio}/tratamiento-de-datos" style="color:${COLOR.azul};text-decoration:underline;">Tratamiento de datos</a></p>
+    <p style="margin:0;${SANS}font-size:12px;line-height:19px;color:${COLOR.gris};">${marketing ? `${esc(motivo)} <a href="${esc(bajaUrl || `${sitio}/contacto?asunto=baja`)}" style="color:${COLOR.azul};text-decoration:underline;">Dejar de recibirlos</a> · ` : 'Recibes este correo por algo que hiciste en edvanta.co. '}<a href="${sitio}/tratamiento-de-datos" style="color:${COLOR.azul};text-decoration:underline;">Tratamiento de datos</a></p>
   </td></tr>
 </table></td></tr></table></body></html>`;
 }

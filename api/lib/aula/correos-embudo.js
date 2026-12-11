@@ -503,8 +503,14 @@ export async function enviarCorreoEmbudo(db, mailer, { correo, plantilla, clave 
     );
     if (!rows.length) return false;
     const mensaje = armarCorreo(plantilla, datos);
-    const ok = Boolean(await mailer.send({ to: correo, ...mensaje }));
-    await db.query('UPDATE embudo_correos SET enviado = $2 WHERE id = $1', [rows[0].id, ok]);
+    // El mailer devuelve el id de Resend (o true) si salió: el id une el
+    // envío con sus eventos en el CRM.
+    const enviado = await mailer.send({ to: correo, ...mensaje });
+    const ok = Boolean(enviado);
+    await db.query(
+      'UPDATE embudo_correos SET enviado = $2, resend_id = $3 WHERE id = $1',
+      [rows[0].id, ok, typeof enviado === 'string' ? enviado : null],
+    );
     return ok;
   } catch (err) {
     console.error(JSON.stringify({ level: 'error', msg: 'No salió el correo del embudo', plantilla, error: err.message }));

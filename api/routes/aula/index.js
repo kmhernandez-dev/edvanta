@@ -24,6 +24,7 @@ import { opinionesRouter } from './opiniones.js';
 import { adminModeracionRouter } from './admin-moderacion.js';
 import { adminSolicitudesRouter, solicitudesRouter } from './solicitudes.js';
 import { adminComunidadesRouter, comunidadesRouter } from './comunidades.js';
+import { adminContactosRouter } from './admin-contactos.js';
 import { attachSession, requireAdmin, requireDocente, requireUser } from './middleware.js';
 import { precioPublicoRouter } from './precio-publico.js';
 
@@ -78,6 +79,8 @@ export function createAulaRouter({
   admin.use('/', adminCertificadosRouter(deps));
   admin.use('/', adminSolicitudesRouter(deps));
   admin.use('/', adminComunidadesRouter(deps));
+  // CRM de contactos y correos (docs/crm/CRM-CONTACTOS-Y-CORREOS.md).
+  admin.use('/', adminContactosRouter(deps));
   router.use('/admin', requireAdmin, admin);
 
   router.use((_req, _res, next) => next(notFound('Esta ruta del aula no existe.')));

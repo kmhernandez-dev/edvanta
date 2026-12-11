@@ -28,6 +28,7 @@ import { ToastProvider } from './ui/Toast';
 // se descarga solo cuando un administrador lo abre.
 const Cursos = lazy(() => import('./pages/admin/Cursos'));
 const Seguimiento = lazy(() => import('./pages/admin/Seguimiento'));
+const Contactos = lazy(() => import('./pages/admin/Contactos'));
 // Edvanta Assist: un solo archivo, cargado solo cuando se abre.
 const AssistLayout = lazy(() => import('./pages/admin/Assist'));
 const AssistBandeja = lazy(() => import('./pages/admin/Assist').then((m) => ({ default: m.AssistBandeja })));
@@ -95,6 +96,7 @@ const TITLES = [
   [/^\/aula\/admin\/empresas/, 'Empresas'],
   [/^\/aula\/admin\/grupos/, 'Grupos'],
   [/^\/aula\/admin\/seguimiento/, 'Seguimiento CRM'],
+  [/^\/aula\/admin\/contactos/, 'Contactos y correos'],
   [/^\/aula\/admin\/participantes\/importar/, 'Importar participantes'],
   [/^\/aula\/admin\/participantes/, 'Participantes'],
   [/^\/aula\/admin/, 'Administración'],
@@ -188,6 +190,7 @@ export default function AulaApp() {
             <Route path="participantes/importar" element={<Importar />} />
             <Route path="participantes/:id" element={<ParticipanteDetalle />} />
             <Route path="seguimiento" element={fullPage(<Seguimiento />)} />
+            <Route path="contactos" element={fullPage(<Contactos />)} />
             <Route path="cursos" element={<Cursos />} />
             <Route path="cursos/:id" element={<CursoLayout />}>
               <Route index element={<Contenido />} />

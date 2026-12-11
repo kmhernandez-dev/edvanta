@@ -52,6 +52,11 @@ export const AUDIT_ACTIONS = {
   'assist.servicio': 'Venta de servicio registrada (Assist)',
   'assist.servicio_anular': 'Venta de servicio anulada (Assist)',
   'assist.metas': 'Metas diarias de venta (Assist)',
+  'crm.contacto_corregir': 'Contacto del CRM corregido',
+  'crm.contacto_suprimir': 'Contacto dado de baja por solicitud (CRM)',
+  'crm.exportar': 'Contactos del CRM exportados',
+  'crm.importar': 'Lista de contactos importada al CRM',
+  'crm.campana_prueba': 'Correo de prueba de una campaña',
 };
 
 export async function audit(db, {
